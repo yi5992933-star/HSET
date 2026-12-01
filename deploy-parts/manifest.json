@@ -1,0 +1,126 @@
+{
+  "files": [
+    {
+      "path": "sources/d014.pdf",
+      "size": 21318254,
+      "sha256": "011ff9fa7391bc043b4889f2eafe77ee4ca7ccdc501784f1397b147fba6dd2e2",
+      "parts": [
+        "deploy-parts/d014.part000",
+        "deploy-parts/d014.part001",
+        "deploy-parts/d014.part002",
+        "deploy-parts/d014.part003",
+        "deploy-parts/d014.part004",
+        "deploy-parts/d014.part005",
+        "deploy-parts/d014.part006",
+        "deploy-parts/d014.part007",
+        "deploy-parts/d014.part008",
+        "deploy-parts/d014.part009",
+        "deploy-parts/d014.part010"
+      ]
+    },
+    {
+      "path": "sources/d015.pdf",
+      "size": 51676990,
+      "sha256": "df19fb66d453910cd2b4c705e42cc5f9256ef5a7d4e50659e29894b5d7003c78",
+      "parts": [
+        "deploy-parts/d015.part000",
+        "deploy-parts/d015.part001",
+        "deploy-parts/d015.part002",
+        "deploy-parts/d015.part003",
+        "deploy-parts/d015.part004",
+        "deploy-parts/d015.part005",
+        "deploy-parts/d015.part006",
+        "deploy-parts/d015.part007",
+        "deploy-parts/d015.part008",
+        "deploy-parts/d015.part009",
+        "deploy-parts/d015.part010",
+        "deploy-parts/d015.part011",
+        "deploy-parts/d015.part012",
+        "deploy-parts/d015.part013",
+        "deploy-parts/d015.part014",
+        "deploy-parts/d015.part015",
+        "deploy-parts/d015.part016",
+        "deploy-parts/d015.part017",
+        "deploy-parts/d015.part018",
+        "deploy-parts/d015.part019",
+        "deploy-parts/d015.part020",
+        "deploy-parts/d015.part021",
+        "deploy-parts/d015.part022",
+        "deploy-parts/d015.part023",
+        "deploy-parts/d015.part024"
+      ]
+    },
+    {
+      "path": "sources/d016.pdf",
+      "size": 26440246,
+      "sha256": "4cbb011114e361af1e49058a9eafb80c1a4e0083b0bf1d3e9fb5be9b734eba05",
+      "parts": [
+        "deploy-parts/d016.part000",
+        "deploy-parts/d016.part001",
+        "deploy-parts/d016.part002",
+        "deploy-parts/d016.part003",
+        "deploy-parts/d016.part004",
+        "deploy-parts/d016.part005",
+        "deploy-parts/d016.part006",
+        "deploy-parts/d016.part007",
+        "deploy-parts/d016.part008",
+        "deploy-parts/d016.part009",
+        "deploy-parts/d016.part010",
+        "deploy-parts/d016.part011",
+        "deploy-parts/d016.part012"
+      ]
+    },
+    {
+      "path": "sources/d017.pdf",
+      "size": 19246132,
+      "sha256": "6aed31e8dde4c3b90f25f9dae040cfd5cec1369e438bc39238fb7dcc54fd6d79",
+      "parts": [
+        "deploy-parts/d017.part000",
+        "deploy-parts/d017.part001",
+        "deploy-parts/d017.part002",
+        "deploy-parts/d017.part003",
+        "deploy-parts/d017.part004",
+        "deploy-parts/d017.part005",
+        "deploy-parts/d017.part006",
+        "deploy-parts/d017.part007",
+        "deploy-parts/d017.part008",
+        "deploy-parts/d017.part009"
+      ]
+    },
+    {
+      "path": "sources/d063.pdf",
+      "size": 14299219,
+      "sha256": "fd133b934ca75d077bc989b51a332ea1b5a438947282d1e30bae78df44723042",
+      "parts": [
+        "deploy-parts/d063.part000",
+        "deploy-parts/d063.part001",
+        "deploy-parts/d063.part002",
+        "deploy-parts/d063.part003",
+        "deploy-parts/d063.part004",
+        "deploy-parts/d063.part005",
+        "deploy-parts/d063.part006"
+      ]
+    },
+    {
+      "path": "sources/d064.pdf",
+      "size": 28459492,
+      "sha256": "cbe20101f71532c59f774679a11147ab0a2551673d1e686810f5c5d6ad76357e",
+      "parts": [
+        "deploy-parts/d064.part000",
+        "deploy-parts/d064.part001",
+        "deploy-parts/d064.part002",
+        "deploy-parts/d064.part003",
+        "deploy-parts/d064.part004",
+        "deploy-parts/d064.part005",
+        "deploy-parts/d064.part006",
+        "deploy-parts/d064.part007",
+        "deploy-parts/d064.part008",
+        "deploy-parts/d064.part009",
+        "deploy-parts/d064.part010",
+        "deploy-parts/d064.part011",
+        "deploy-parts/d064.part012",
+        "deploy-parts/d064.part013"
+      ]
+    }
+  ]
+}
