@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f3b">
+  <meta name="description" content="高中英语教资面试离线点读与冲刺练习">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>HSET</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#route"><span>HSET</span></a>
+      <nav aria-label="主要导航">
+        <button class="nav-item active" data-view="route"><span>01</span>今日课程</button>
+        <button class="nav-item" data-view="coach"><span>02</span>学习课程</button>
+        <button class="nav-item" data-view="practice"><span>03</span>英语跟读</button>
+        <button class="nav-item" data-view="timer"><span>04</span>模拟计时</button>
+        <button class="nav-item" data-view="reader"><span>05</span>资料备查</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span>本机学习版<small>进度与收藏保存在此浏览器</small></div>
+    </aside>
+    <main id="main-content">
+      <header class="topbar"><span id="view-kicker">每天学什么已经排好，按顺序完成即可</span><button class="quiet-button" id="help-toggle">怎么用</button></header>
+      <div id="help-panel" class="help-panel" hidden><strong>直接按今日课程学习。</strong>点「开始今天第一节」，直接读本节原文摘录和讲解、听英语、做题；提交答案后点击「下一节」。无需自行挑文件。全部原文件在「资料备查」，仅核对时使用。点读只用于英语原文和课堂话术，中文材料只供阅读。学习记录保存在当前设备，可用「导出学习记录」带到另一台设备。首次联网保存后可离线使用课程；完整原件与扫描图可在首页另行保存。</div>
+      <div id="global-player" class="global-player" hidden><span id="global-audio-status" role="status"></span><button id="global-pause" class="quiet-button">暂停</button><button id="global-stop" class="quiet-button">停止</button></div>
+      <section class="view" id="view-route" aria-label="今日路线"></section>
+      <section class="view" id="view-reader" aria-label="资料备查" hidden>
+        <div class="page-heading"><div><span class="eyebrow">随点随听 · 原文对照</span><h1>资料备查</h1></div><span class="count-pill" id="doc-count">正在载入资料</span></div>
+        <div class="reader-layout">
+          <aside class="library card"><label class="search-field"><span>⌕</span><input id="file-search" type="search" placeholder="搜索文件名、课型或原文" aria-label="搜索资料"></label><select id="group-filter" aria-label="资料分组"><option value="">全部分组</option></select><select id="priority-filter" aria-label="备考优先级"><option value="">全部优先级</option><option value="先练">先练 · 主线资料</option><option value="查漏">查漏 · 定点补充</option><option value="备查">备查 · 用到再看</option></select><div class="library-status" id="library-status"></div><div id="file-list" class="file-list"></div></aside>
+          <article class="document card">
+            <div class="document-heading"><div><span id="document-group" class="eyebrow"></span><h2 id="document-title">选择一份资料开始</h2></div><a id="original-link" class="text-link" target="_blank" rel="noopener" hidden>查看原件 ↗</a></div>
+            <div id="document-meta" class="muted small"></div>
+            <div class="speech-toolbar">
+              <label>点读内容<select id="language-select" aria-label="点读内容"><option value="en">英语原文</option></select></label>
+              <div class="segmented" aria-label="点读方式"><button id="sentence-mode" class="selected" aria-pressed="true">整句</button><button id="word-mode" aria-pressed="false">单词</button></div>
+              <label>声音<select id="voice-select" aria-label="英语声音"></select></label>
+              <label>语速<select id="rate-select" aria-label="朗读语速"><option value="0.65">0.65 慢速</option><option value="0.8" selected>0.8 跟读</option><option value="1">1.0 正常</option><option value="1.1">1.1 稍快</option></select></label>
+              <button class="icon-button" id="page-speak">本页连读</button><button class="icon-button" id="speech-pause">暂停</button><button class="icon-button" id="speech-stop">停止</button>
+            </div>
+            <div id="speech-status" class="speech-status" role="status">点击英文句子听音；切换「单词」后可以点词。</div>
+            <div id="selected-panel" class="selected-panel" hidden><div><span class="eyebrow">刚刚点读</span><p id="selected-text"></p></div><button id="selection-repeat" class="quiet-button">再听一次</button><button id="selection-save" class="primary-button">收藏</button></div>
+            <div class="pagination"><button id="prev-page" class="quiet-button">← 上一页</button><label>第 <input id="page-input" type="number" min="1" value="1" aria-label="当前页码"> / <span id="page-total">0</span> <span id="page-unit">页</span></label><button id="next-page" class="quiet-button">下一页 →</button><button class="quiet-button" id="mark-page">标记已练</button></div>
+            <div id="ocr-warning" class="notice" hidden></div>
+            <div id="page-body" class="page-body"><p class="empty-state">左侧选择文件后，这里会显示可以点读的文字。</p></div>
+            <details id="page-image-details" class="original-preview" hidden><summary>查看本页排版（文字已完整列在上方）</summary><img id="page-image" alt="当前资料页排版" loading="lazy"></details>
+            <div id="document-aliases" class="muted small source-detail"></div>
+          </article>
+        </div>
+      </section>
+      <section class="view" id="view-practice" aria-label="开口训练" hidden></section>
+      <section class="view" id="view-timer" aria-label="模拟计时" hidden></section>
+      <section class="view" id="view-coach" aria-label="学习课程" hidden></section>
+      <footer>先听清，再跟读，最后脱稿说出来。<span>按你的节奏，一次一小节。</span></footer>
+    </main>
+  </div>
+  <script src="source-data.js"></script>
+  <script src="study-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

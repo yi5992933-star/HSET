@@ -1,0 +1,5893 @@
+{
+  "checkedAt": "2026-12-01T10:12:04.986705+08:00",
+  "scope": {
+    "rawFiles": 66,
+    "uniqueDocuments": 65,
+    "duplicateExactCopies": 1,
+    "pdfPages": 626,
+    "renderedWordPages": 96,
+    "pngImages": 20,
+    "totalContentUnits": 742,
+    "nativeTextUnits": 568,
+    "ocrUnits": 174
+  },
+  "coverageChecks": {
+    "allOriginalHashesMatch": true,
+    "allPagesPresent": true,
+    "allPageTextNonempty": true,
+    "allReferencedImagesPresent": true,
+    "pdfImageObjectsCheckedAcrossPages": 626,
+    "wordEmbeddedImageDiagramsOcr": 4,
+    "newImageTextSupplements": 2,
+    "emptyOrUnprocessedUnits": 0
+  },
+  "newSupplements": [
+    {
+      "docId": "d015",
+      "page": 1,
+      "finding": "原文字层图表末段阅读顺序严重错乱",
+      "fix": "保留原提取文字并补充整页OCR和原图"
+    },
+    {
+      "docId": "d022",
+      "page": 1,
+      "finding": "导入三角图内英语问句未包含在原文字层",
+      "fix": "保留文字层并补充图内OCR及图像"
+    }
+  ],
+  "excludedImageObjects": "d022第1至67页重复同一机构水印，以及其他小型水印，不作为正文反复识别；原件完整保留。",
+  "limits": [
+    "全文件与全页覆盖已核对，但OCR和源文件文字层都可能有错字、断行、符号或表格顺序问题。",
+    "未声称全部742个内容单元已逐字人工校对。",
+    "Word分页来自本机文档渲染，不同软件或字体可能略有差异。",
+    "原文件内已有的排印或知识错误不因已提取就视为正确；课程中明确纠正的案例另有说明。"
+  ],
+  "documents": [
+    {
+      "id": "d001",
+      "title": "写作各案",
+      "kind": "pdf",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 687,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 674,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 254,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d002",
+      "title": "写作课试讲参考",
+      "kind": "doc",
+      "pages": 5,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 460,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1558,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1175,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 345,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "text",
+          "characters": 75,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d003",
+      "title": "口语课试讲参考",
+      "kind": "doc",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2055,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1694,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 69,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d004",
+      "title": "句型课程",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [
+        "句型课程.pdf"
+      ],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 627,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 654,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d005",
+      "title": "听力课试讲参考",
+      "kind": "doc",
+      "pages": 4,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1259,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1850,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1171,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 220,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d006",
+      "title": "听说课程",
+      "kind": "pdf",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 856,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 663,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 204,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d007",
+      "title": "词汇课试讲参考",
+      "kind": "doc",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 912,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1361,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d008",
+      "title": "语法课程",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 593,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 566,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d009",
+      "title": "语法课试讲参考",
+      "kind": "doc",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1122,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1575,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 924,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d010",
+      "title": "语音课程",
+      "kind": "pdf",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 586,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 761,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 188,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d011",
+      "title": "语音课试讲参考",
+      "kind": "doc",
+      "pages": 7,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1270,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1886,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1919,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 1072,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "text",
+          "characters": 1036,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 6,
+          "method": "text",
+          "characters": 725,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 7,
+          "method": "text",
+          "characters": 554,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d012",
+      "title": "语音课音标",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 621,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 470,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d013",
+      "title": "阅读课",
+      "kind": "pdf",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 684,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 822,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 78,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d014",
+      "title": "2026上结构化考前8页纸【时政】",
+      "kind": "pdf",
+      "pages": 14,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 1163,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 1755,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1651,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 1316,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 1434,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 1626,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 1471,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 1648,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 1546,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 1344,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 1317,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 1356,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 1532,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 1187,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d015",
+      "title": "【中小学】26上教资面试跟着姜姜学结构化8页纸3.0pdf",
+      "kind": "pdf",
+      "pages": 33,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 2722,
+          "hasPageImage": true,
+          "ocrWarning": "本页原有文字层图表末段阅读顺序错乱，已补充整页OCR；两部分可能重复，图表顺序和错字请对照原图。"
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 1274,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1299,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 1512,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 1173,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 1107,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 1131,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 1477,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 1640,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 1408,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 1127,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 1234,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 1034,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 1358,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 15,
+          "method": "ocr",
+          "characters": 1492,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 16,
+          "method": "ocr",
+          "characters": 1474,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 17,
+          "method": "ocr",
+          "characters": 1523,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 18,
+          "method": "ocr",
+          "characters": 1415,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 19,
+          "method": "ocr",
+          "characters": 1066,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 20,
+          "method": "ocr",
+          "characters": 1445,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 21,
+          "method": "ocr",
+          "characters": 1174,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 22,
+          "method": "ocr",
+          "characters": 1362,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 23,
+          "method": "ocr",
+          "characters": 1127,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 24,
+          "method": "ocr",
+          "characters": 1059,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 25,
+          "method": "ocr",
+          "characters": 654,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 26,
+          "method": "ocr",
+          "characters": 1568,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 27,
+          "method": "ocr",
+          "characters": 993,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 28,
+          "method": "ocr",
+          "characters": 1153,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 29,
+          "method": "ocr",
+          "characters": 1174,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 30,
+          "method": "ocr",
+          "characters": 1491,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 31,
+          "method": "ocr",
+          "characters": 1617,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 32,
+          "method": "ocr",
+          "characters": 1306,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 33,
+          "method": "ocr",
+          "characters": 754,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d016",
+      "title": "【时政】2026上教资面试结构化考前8页纸之时政类3.0版本",
+      "kind": "pdf",
+      "pages": 14,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 1170,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 1732,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1656,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 1322,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 1442,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 1632,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 1476,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 1660,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 1556,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 1356,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 1323,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 1365,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 1539,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 1203,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d017",
+      "title": "姜姜结构化考前8页纸【讲义版】",
+      "kind": "pdf",
+      "pages": 19,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 1251,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 998,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1221,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 1007,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 1586,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 1043,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 1137,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 1330,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 990,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 1405,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 1053,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 1355,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 1117,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 1194,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 15,
+          "method": "ocr",
+          "characters": 1009,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 16,
+          "method": "ocr",
+          "characters": 1028,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 17,
+          "method": "ocr",
+          "characters": 1526,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 18,
+          "method": "ocr",
+          "characters": 1091,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 19,
+          "method": "ocr",
+          "characters": 1514,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d018",
+      "title": "backup_诉冬时 听后 逐字稿(解析版)",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2684,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1771,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d019",
+      "title": "backup_诉冬时 导入模版",
+      "kind": "docx",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1153,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1444,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 246,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d020",
+      "title": "backup_诉冬时 课堂提问用语汇总",
+      "kind": "docx",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 692,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 635,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d021",
+      "title": "backup_语音课PPP（解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2531,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1489,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d022",
+      "title": "backup_2025.05高中英语教资面试真题（黄金三角导入汇总）",
+      "kind": "pdf",
+      "pages": 67,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 657,
+          "hasPageImage": false,
+          "ocrWarning": "本页导入三角图文字已补充OCR，模板中的占位语须按实际教学内容调整。"
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 769,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 877,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 1339,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "text",
+          "characters": 1285,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 6,
+          "method": "text",
+          "characters": 1295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 7,
+          "method": "text",
+          "characters": 1185,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 8,
+          "method": "text",
+          "characters": 1368,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 9,
+          "method": "text",
+          "characters": 1289,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 10,
+          "method": "text",
+          "characters": 1220,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "text",
+          "characters": 1154,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "text",
+          "characters": 1351,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 13,
+          "method": "text",
+          "characters": 1256,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 14,
+          "method": "text",
+          "characters": 1245,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 15,
+          "method": "text",
+          "characters": 1309,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 16,
+          "method": "text",
+          "characters": 1179,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 17,
+          "method": "text",
+          "characters": 1312,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 18,
+          "method": "text",
+          "characters": 1242,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 19,
+          "method": "text",
+          "characters": 1408,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 20,
+          "method": "text",
+          "characters": 1248,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 21,
+          "method": "text",
+          "characters": 1326,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 22,
+          "method": "text",
+          "characters": 1421,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 23,
+          "method": "text",
+          "characters": 1383,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 24,
+          "method": "text",
+          "characters": 1432,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 25,
+          "method": "text",
+          "characters": 1383,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 26,
+          "method": "text",
+          "characters": 1429,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 27,
+          "method": "text",
+          "characters": 1334,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 28,
+          "method": "text",
+          "characters": 1278,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 29,
+          "method": "text",
+          "characters": 1314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 30,
+          "method": "text",
+          "characters": 1352,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 31,
+          "method": "text",
+          "characters": 1149,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 32,
+          "method": "text",
+          "characters": 1491,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 33,
+          "method": "text",
+          "characters": 1194,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 34,
+          "method": "text",
+          "characters": 1226,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 35,
+          "method": "text",
+          "characters": 1235,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 36,
+          "method": "text",
+          "characters": 1378,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 37,
+          "method": "text",
+          "characters": 1279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 38,
+          "method": "text",
+          "characters": 1313,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 39,
+          "method": "text",
+          "characters": 1396,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 40,
+          "method": "text",
+          "characters": 1253,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 41,
+          "method": "text",
+          "characters": 1266,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 42,
+          "method": "text",
+          "characters": 1314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 43,
+          "method": "text",
+          "characters": 1431,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 44,
+          "method": "text",
+          "characters": 1304,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 45,
+          "method": "text",
+          "characters": 1310,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 46,
+          "method": "text",
+          "characters": 1145,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 47,
+          "method": "text",
+          "characters": 1488,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 48,
+          "method": "text",
+          "characters": 1412,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 49,
+          "method": "text",
+          "characters": 1356,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 50,
+          "method": "text",
+          "characters": 1253,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 51,
+          "method": "text",
+          "characters": 1482,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 52,
+          "method": "text",
+          "characters": 1252,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 53,
+          "method": "text",
+          "characters": 1202,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 54,
+          "method": "text",
+          "characters": 1427,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 55,
+          "method": "text",
+          "characters": 1329,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 56,
+          "method": "text",
+          "characters": 1423,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 57,
+          "method": "text",
+          "characters": 1238,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 58,
+          "method": "text",
+          "characters": 1387,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 59,
+          "method": "text",
+          "characters": 1345,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 60,
+          "method": "text",
+          "characters": 1262,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 61,
+          "method": "text",
+          "characters": 1397,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 62,
+          "method": "text",
+          "characters": 1524,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 63,
+          "method": "text",
+          "characters": 1322,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 64,
+          "method": "text",
+          "characters": 1217,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 65,
+          "method": "text",
+          "characters": 1403,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 66,
+          "method": "text",
+          "characters": 1397,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 67,
+          "method": "text",
+          "characters": 501,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d023",
+      "title": "backup_其他课型都是在八大课型的基础上灵活变通，只提供思路，不额外提供逐字稿。",
+      "kind": "docx",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 167,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d024",
+      "title": "backup_写作课PWP(1)",
+      "kind": "docx",
+      "pages": 4,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1250,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1256,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1361,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 382,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d025",
+      "title": "backup_导入 黄金三角",
+      "kind": "docx",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 185,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d026",
+      "title": "backup_诉冬时 教案模版",
+      "kind": "doc",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 744,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 24,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d027",
+      "title": "backup_诉冬时 结构化问题模板",
+      "kind": "docx",
+      "pages": 46,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 265,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 170,
+          "hasPageImage": true,
+          "ocrWarning": "本页含嵌入图表，图中文字由OCR补充；阅读顺序和个别字词请对照原图。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 221,
+          "hasPageImage": true,
+          "ocrWarning": "本页含嵌入图表，图中文字由OCR补充；阅读顺序和个别字词请对照原图。"
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 398,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 200,
+          "hasPageImage": true,
+          "ocrWarning": "本页含嵌入图表，图中文字由OCR补充；阅读顺序和个别字词请对照原图。"
+        },
+        {
+          "page": 6,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 7,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 8,
+          "method": "text",
+          "characters": 280,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 9,
+          "method": "text",
+          "characters": 367,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 10,
+          "method": "text",
+          "characters": 406,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "text",
+          "characters": 311,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "text",
+          "characters": 280,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 13,
+          "method": "text",
+          "characters": 386,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 14,
+          "method": "text",
+          "characters": 426,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 15,
+          "method": "text",
+          "characters": 433,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 16,
+          "method": "text",
+          "characters": 425,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 17,
+          "method": "text",
+          "characters": 470,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 18,
+          "method": "text",
+          "characters": 329,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 19,
+          "method": "text",
+          "characters": 413,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 20,
+          "method": "text",
+          "characters": 421,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 21,
+          "method": "text",
+          "characters": 428,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 22,
+          "method": "text",
+          "characters": 550,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 23,
+          "method": "text",
+          "characters": 460,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 24,
+          "method": "text",
+          "characters": 436,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 25,
+          "method": "text",
+          "characters": 523,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 26,
+          "method": "text",
+          "characters": 418,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 27,
+          "method": "text",
+          "characters": 106,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 28,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 29,
+          "method": "text",
+          "characters": 300,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 30,
+          "method": "text",
+          "characters": 573,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 31,
+          "method": "text",
+          "characters": 498,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 32,
+          "method": "text",
+          "characters": 461,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 33,
+          "method": "text",
+          "characters": 442,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 34,
+          "method": "text",
+          "characters": 517,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 35,
+          "method": "text",
+          "characters": 472,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 36,
+          "method": "text",
+          "characters": 440,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 37,
+          "method": "text",
+          "characters": 499,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 38,
+          "method": "text",
+          "characters": 502,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 39,
+          "method": "text",
+          "characters": 487,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 40,
+          "method": "text",
+          "characters": 446,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 41,
+          "method": "text",
+          "characters": 472,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 42,
+          "method": "text",
+          "characters": 453,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 43,
+          "method": "text",
+          "characters": 497,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 44,
+          "method": "text",
+          "characters": 463,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 45,
+          "method": "ocr",
+          "characters": 235,
+          "hasPageImage": true,
+          "ocrWarning": "本页含嵌入图表，图中文字由OCR补充；阅读顺序和个别字词请对照原图。"
+        },
+        {
+          "page": 46,
+          "method": "text",
+          "characters": 159,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d028",
+      "title": "backup_诉冬时 语篇结构类型(解析版）",
+      "kind": "pdf",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2588,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d029",
+      "title": "backup_诉冬时 语篇衔接知识点(解析版)",
+      "kind": "pdf",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1301,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d030",
+      "title": "backup_诉冬时 语音知识点(解析版)",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2494,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 984,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d031",
+      "title": "backup_诉冬时 读后 逐字稿(解析版)",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2724,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1841,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d032",
+      "title": "backup_词汇课PPP（解析版）",
+      "kind": "pdf",
+      "pages": 4,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2358,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 2635,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1594,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 1411,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d033",
+      "title": "backup_语法常用术语汇总",
+      "kind": "docx",
+      "pages": 4,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1343,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1347,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1401,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 463,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d034",
+      "title": "backup_阅读课PWP（1）",
+      "kind": "docx",
+      "pages": 3,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1283,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1244,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1422,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d035",
+      "title": "写作课PWP（解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2511,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1703,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d036",
+      "title": "口语课PWP（解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2775,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1787,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d037",
+      "title": "听力课PWP(解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2735,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1688,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d038",
+      "title": "语法课PPP（1）",
+      "kind": "docx",
+      "pages": 4,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1263,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1217,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 1286,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 362,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d039",
+      "title": "语法课PPP（解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2302,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1797,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d040",
+      "title": "语篇课 PWP(解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2484,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1909,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d041",
+      "title": "阅读课PWP（解析版）",
+      "kind": "pdf",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 2611,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1337,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d042",
+      "title": "七1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 533,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d043",
+      "title": "七2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 369,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d044",
+      "title": "九",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 490,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d045",
+      "title": "五1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 581,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d046",
+      "title": "五2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 289,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d047",
+      "title": "八1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 557,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d048",
+      "title": "八2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 261,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d049",
+      "title": "六1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 567,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d050",
+      "title": "六2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 304,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d051",
+      "title": "十1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 526,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d052",
+      "title": "十2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 333,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d053",
+      "title": "十一",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 397,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d054",
+      "title": "十三",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 529,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d055",
+      "title": "十二1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 576,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d056",
+      "title": "十二2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 369,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d057",
+      "title": "十五",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 531,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d058",
+      "title": "十四1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 559,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d059",
+      "title": "十四2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 299,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d060",
+      "title": "四1",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 511,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d061",
+      "title": "四2",
+      "kind": "png",
+      "pages": 1,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 421,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d062",
+      "title": "(1)--25年教师资格结构化面试（学生讲义）",
+      "kind": "pdf",
+      "pages": 368,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 35,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 385,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 3,
+          "method": "text",
+          "characters": 372,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "text",
+          "characters": 351,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 5,
+          "method": "text",
+          "characters": 384,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 6,
+          "method": "text",
+          "characters": 341,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 7,
+          "method": "text",
+          "characters": 315,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 8,
+          "method": "text",
+          "characters": 325,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 9,
+          "method": "text",
+          "characters": 306,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 10,
+          "method": "text",
+          "characters": 487,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "text",
+          "characters": 389,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "text",
+          "characters": 281,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 13,
+          "method": "text",
+          "characters": 256,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 14,
+          "method": "text",
+          "characters": 355,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 15,
+          "method": "text",
+          "characters": 315,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 16,
+          "method": "text",
+          "characters": 389,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 17,
+          "method": "text",
+          "characters": 346,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 18,
+          "method": "text",
+          "characters": 356,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 19,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 20,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 21,
+          "method": "text",
+          "characters": 301,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 22,
+          "method": "text",
+          "characters": 442,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 23,
+          "method": "text",
+          "characters": 311,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 24,
+          "method": "text",
+          "characters": 404,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 25,
+          "method": "text",
+          "characters": 346,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 26,
+          "method": "text",
+          "characters": 336,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 27,
+          "method": "text",
+          "characters": 413,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 28,
+          "method": "text",
+          "characters": 381,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 29,
+          "method": "text",
+          "characters": 375,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 30,
+          "method": "text",
+          "characters": 370,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 31,
+          "method": "text",
+          "characters": 320,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 32,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 33,
+          "method": "text",
+          "characters": 408,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 34,
+          "method": "text",
+          "characters": 360,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 35,
+          "method": "text",
+          "characters": 364,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 36,
+          "method": "text",
+          "characters": 425,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 37,
+          "method": "text",
+          "characters": 399,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 38,
+          "method": "text",
+          "characters": 417,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 39,
+          "method": "text",
+          "characters": 368,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 40,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 41,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 42,
+          "method": "text",
+          "characters": 288,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 43,
+          "method": "text",
+          "characters": 348,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 44,
+          "method": "text",
+          "characters": 434,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 45,
+          "method": "text",
+          "characters": 442,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 46,
+          "method": "text",
+          "characters": 233,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 47,
+          "method": "text",
+          "characters": 238,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 48,
+          "method": "text",
+          "characters": 417,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 49,
+          "method": "text",
+          "characters": 326,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 50,
+          "method": "text",
+          "characters": 322,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 51,
+          "method": "text",
+          "characters": 487,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 52,
+          "method": "text",
+          "characters": 277,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 53,
+          "method": "text",
+          "characters": 377,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 54,
+          "method": "text",
+          "characters": 326,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 55,
+          "method": "text",
+          "characters": 301,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 56,
+          "method": "text",
+          "characters": 319,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 57,
+          "method": "text",
+          "characters": 372,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 58,
+          "method": "text",
+          "characters": 383,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 59,
+          "method": "text",
+          "characters": 498,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 60,
+          "method": "text",
+          "characters": 288,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 61,
+          "method": "text",
+          "characters": 292,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 62,
+          "method": "text",
+          "characters": 285,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 63,
+          "method": "text",
+          "characters": 309,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 64,
+          "method": "text",
+          "characters": 354,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 65,
+          "method": "text",
+          "characters": 400,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 66,
+          "method": "text",
+          "characters": 315,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 67,
+          "method": "text",
+          "characters": 309,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 68,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 69,
+          "method": "text",
+          "characters": 362,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 70,
+          "method": "text",
+          "characters": 255,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 71,
+          "method": "text",
+          "characters": 403,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 72,
+          "method": "text",
+          "characters": 344,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 73,
+          "method": "text",
+          "characters": 356,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 74,
+          "method": "text",
+          "characters": 340,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 75,
+          "method": "text",
+          "characters": 335,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 76,
+          "method": "text",
+          "characters": 312,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 77,
+          "method": "text",
+          "characters": 226,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 78,
+          "method": "text",
+          "characters": 344,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 79,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 80,
+          "method": "text",
+          "characters": 312,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 81,
+          "method": "text",
+          "characters": 300,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 82,
+          "method": "text",
+          "characters": 320,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 83,
+          "method": "text",
+          "characters": 329,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 84,
+          "method": "text",
+          "characters": 272,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 85,
+          "method": "text",
+          "characters": 354,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 86,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 87,
+          "method": "text",
+          "characters": 293,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 88,
+          "method": "text",
+          "characters": 258,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 89,
+          "method": "text",
+          "characters": 227,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 90,
+          "method": "text",
+          "characters": 260,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 91,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 92,
+          "method": "text",
+          "characters": 279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 93,
+          "method": "text",
+          "characters": 261,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 94,
+          "method": "text",
+          "characters": 307,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 95,
+          "method": "text",
+          "characters": 279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 96,
+          "method": "text",
+          "characters": 273,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 97,
+          "method": "text",
+          "characters": 337,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 98,
+          "method": "text",
+          "characters": 289,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 99,
+          "method": "text",
+          "characters": 280,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 100,
+          "method": "text",
+          "characters": 311,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 101,
+          "method": "text",
+          "characters": 277,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 102,
+          "method": "text",
+          "characters": 224,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 103,
+          "method": "text",
+          "characters": 223,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 104,
+          "method": "text",
+          "characters": 197,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 105,
+          "method": "text",
+          "characters": 318,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 106,
+          "method": "text",
+          "characters": 283,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 107,
+          "method": "text",
+          "characters": 346,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 108,
+          "method": "text",
+          "characters": 265,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 109,
+          "method": "text",
+          "characters": 300,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 110,
+          "method": "text",
+          "characters": 264,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 111,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 112,
+          "method": "text",
+          "characters": 358,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 113,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 114,
+          "method": "text",
+          "characters": 283,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 115,
+          "method": "text",
+          "characters": 234,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 116,
+          "method": "text",
+          "characters": 296,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 117,
+          "method": "text",
+          "characters": 275,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 118,
+          "method": "text",
+          "characters": 242,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 119,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 120,
+          "method": "text",
+          "characters": 312,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 121,
+          "method": "text",
+          "characters": 286,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 122,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 123,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 124,
+          "method": "text",
+          "characters": 278,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 125,
+          "method": "text",
+          "characters": 266,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 126,
+          "method": "text",
+          "characters": 344,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 127,
+          "method": "text",
+          "characters": 276,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 128,
+          "method": "text",
+          "characters": 294,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 129,
+          "method": "text",
+          "characters": 279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 130,
+          "method": "text",
+          "characters": 384,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 131,
+          "method": "text",
+          "characters": 234,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 132,
+          "method": "text",
+          "characters": 249,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 133,
+          "method": "text",
+          "characters": 331,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 134,
+          "method": "text",
+          "characters": 318,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 135,
+          "method": "text",
+          "characters": 323,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 136,
+          "method": "text",
+          "characters": 491,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 137,
+          "method": "text",
+          "characters": 290,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 138,
+          "method": "text",
+          "characters": 275,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 139,
+          "method": "text",
+          "characters": 246,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 140,
+          "method": "text",
+          "characters": 288,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 141,
+          "method": "text",
+          "characters": 259,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 142,
+          "method": "text",
+          "characters": 292,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 143,
+          "method": "text",
+          "characters": 263,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 144,
+          "method": "text",
+          "characters": 373,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 145,
+          "method": "text",
+          "characters": 360,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 146,
+          "method": "text",
+          "characters": 272,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 147,
+          "method": "text",
+          "characters": 254,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 148,
+          "method": "text",
+          "characters": 364,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 149,
+          "method": "text",
+          "characters": 356,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 150,
+          "method": "text",
+          "characters": 340,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 151,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 152,
+          "method": "text",
+          "characters": 397,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 153,
+          "method": "text",
+          "characters": 229,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 154,
+          "method": "text",
+          "characters": 262,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 155,
+          "method": "text",
+          "characters": 349,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 156,
+          "method": "text",
+          "characters": 378,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 157,
+          "method": "text",
+          "characters": 379,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 158,
+          "method": "text",
+          "characters": 412,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 159,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 160,
+          "method": "text",
+          "characters": 342,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 161,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 162,
+          "method": "text",
+          "characters": 253,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 163,
+          "method": "text",
+          "characters": 279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 164,
+          "method": "text",
+          "characters": 308,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 165,
+          "method": "text",
+          "characters": 258,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 166,
+          "method": "text",
+          "characters": 258,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 167,
+          "method": "text",
+          "characters": 355,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 168,
+          "method": "text",
+          "characters": 395,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 169,
+          "method": "text",
+          "characters": 346,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 170,
+          "method": "text",
+          "characters": 307,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 171,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 172,
+          "method": "text",
+          "characters": 237,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 173,
+          "method": "text",
+          "characters": 301,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 174,
+          "method": "text",
+          "characters": 278,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 175,
+          "method": "text",
+          "characters": 326,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 176,
+          "method": "text",
+          "characters": 323,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 177,
+          "method": "text",
+          "characters": 331,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 178,
+          "method": "text",
+          "characters": 318,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 179,
+          "method": "text",
+          "characters": 271,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 180,
+          "method": "text",
+          "characters": 350,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 181,
+          "method": "text",
+          "characters": 330,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 182,
+          "method": "text",
+          "characters": 271,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 183,
+          "method": "text",
+          "characters": 364,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 184,
+          "method": "text",
+          "characters": 343,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 185,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 186,
+          "method": "text",
+          "characters": 426,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 187,
+          "method": "text",
+          "characters": 393,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 188,
+          "method": "text",
+          "characters": 269,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 189,
+          "method": "text",
+          "characters": 282,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 190,
+          "method": "text",
+          "characters": 302,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 191,
+          "method": "text",
+          "characters": 283,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 192,
+          "method": "text",
+          "characters": 291,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 193,
+          "method": "text",
+          "characters": 324,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 194,
+          "method": "text",
+          "characters": 387,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 195,
+          "method": "text",
+          "characters": 318,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 196,
+          "method": "text",
+          "characters": 329,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 197,
+          "method": "text",
+          "characters": 379,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 198,
+          "method": "text",
+          "characters": 286,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 199,
+          "method": "text",
+          "characters": 278,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 200,
+          "method": "text",
+          "characters": 343,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 201,
+          "method": "text",
+          "characters": 274,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 202,
+          "method": "text",
+          "characters": 324,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 203,
+          "method": "text",
+          "characters": 377,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 204,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 205,
+          "method": "text",
+          "characters": 357,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 206,
+          "method": "text",
+          "characters": 243,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 207,
+          "method": "text",
+          "characters": 286,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 208,
+          "method": "text",
+          "characters": 299,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 209,
+          "method": "text",
+          "characters": 239,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 210,
+          "method": "text",
+          "characters": 318,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 211,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 212,
+          "method": "text",
+          "characters": 269,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 213,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 214,
+          "method": "text",
+          "characters": 252,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 215,
+          "method": "text",
+          "characters": 292,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 216,
+          "method": "text",
+          "characters": 325,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 217,
+          "method": "text",
+          "characters": 276,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 218,
+          "method": "text",
+          "characters": 238,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 219,
+          "method": "text",
+          "characters": 425,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 220,
+          "method": "text",
+          "characters": 292,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 221,
+          "method": "text",
+          "characters": 436,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 222,
+          "method": "text",
+          "characters": 365,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 223,
+          "method": "text",
+          "characters": 405,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 224,
+          "method": "text",
+          "characters": 368,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 225,
+          "method": "text",
+          "characters": 308,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 226,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 227,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 228,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 229,
+          "method": "text",
+          "characters": 316,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 230,
+          "method": "text",
+          "characters": 288,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 231,
+          "method": "text",
+          "characters": 263,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 232,
+          "method": "text",
+          "characters": 291,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 233,
+          "method": "text",
+          "characters": 298,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 234,
+          "method": "text",
+          "characters": 327,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 235,
+          "method": "text",
+          "characters": 279,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 236,
+          "method": "text",
+          "characters": 273,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 237,
+          "method": "text",
+          "characters": 314,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 238,
+          "method": "text",
+          "characters": 260,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 239,
+          "method": "text",
+          "characters": 288,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 240,
+          "method": "text",
+          "characters": 271,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 241,
+          "method": "text",
+          "characters": 285,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 242,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 243,
+          "method": "text",
+          "characters": 283,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 244,
+          "method": "text",
+          "characters": 353,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 245,
+          "method": "text",
+          "characters": 424,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 246,
+          "method": "text",
+          "characters": 336,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 247,
+          "method": "text",
+          "characters": 308,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 248,
+          "method": "text",
+          "characters": 296,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 249,
+          "method": "text",
+          "characters": 340,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 250,
+          "method": "text",
+          "characters": 355,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 251,
+          "method": "text",
+          "characters": 404,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 252,
+          "method": "text",
+          "characters": 386,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 253,
+          "method": "text",
+          "characters": 346,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 254,
+          "method": "text",
+          "characters": 384,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 255,
+          "method": "text",
+          "characters": 416,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 256,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 257,
+          "method": "text",
+          "characters": 389,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 258,
+          "method": "text",
+          "characters": 378,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 259,
+          "method": "text",
+          "characters": 277,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 260,
+          "method": "text",
+          "characters": 430,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 261,
+          "method": "text",
+          "characters": 399,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 262,
+          "method": "text",
+          "characters": 387,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 263,
+          "method": "text",
+          "characters": 265,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 264,
+          "method": "text",
+          "characters": 410,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 265,
+          "method": "text",
+          "characters": 335,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 266,
+          "method": "text",
+          "characters": 417,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 267,
+          "method": "text",
+          "characters": 511,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 268,
+          "method": "text",
+          "characters": 428,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 269,
+          "method": "text",
+          "characters": 409,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 270,
+          "method": "text",
+          "characters": 338,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 271,
+          "method": "text",
+          "characters": 413,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 272,
+          "method": "text",
+          "characters": 349,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 273,
+          "method": "text",
+          "characters": 345,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 274,
+          "method": "text",
+          "characters": 302,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 275,
+          "method": "text",
+          "characters": 431,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 276,
+          "method": "text",
+          "characters": 364,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 277,
+          "method": "text",
+          "characters": 419,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 278,
+          "method": "text",
+          "characters": 342,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 279,
+          "method": "text",
+          "characters": 401,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 280,
+          "method": "text",
+          "characters": 242,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 281,
+          "method": "text",
+          "characters": 319,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 282,
+          "method": "text",
+          "characters": 235,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 283,
+          "method": "text",
+          "characters": 362,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 284,
+          "method": "text",
+          "characters": 282,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 285,
+          "method": "text",
+          "characters": 413,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 286,
+          "method": "text",
+          "characters": 410,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 287,
+          "method": "text",
+          "characters": 331,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 288,
+          "method": "text",
+          "characters": 406,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 289,
+          "method": "text",
+          "characters": 307,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 290,
+          "method": "text",
+          "characters": 300,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 291,
+          "method": "text",
+          "characters": 294,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 292,
+          "method": "text",
+          "characters": 355,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 293,
+          "method": "text",
+          "characters": 479,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 294,
+          "method": "text",
+          "characters": 371,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 295,
+          "method": "text",
+          "characters": 373,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 296,
+          "method": "text",
+          "characters": 239,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 297,
+          "method": "text",
+          "characters": 283,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 298,
+          "method": "text",
+          "characters": 387,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 299,
+          "method": "text",
+          "characters": 309,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 300,
+          "method": "text",
+          "characters": 304,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 301,
+          "method": "text",
+          "characters": 261,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 302,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 303,
+          "method": "text",
+          "characters": 349,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 304,
+          "method": "text",
+          "characters": 272,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 305,
+          "method": "text",
+          "characters": 360,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 306,
+          "method": "text",
+          "characters": 256,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 307,
+          "method": "text",
+          "characters": 304,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 308,
+          "method": "text",
+          "characters": 352,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 309,
+          "method": "text",
+          "characters": 293,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 310,
+          "method": "text",
+          "characters": 359,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 311,
+          "method": "text",
+          "characters": 343,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 312,
+          "method": "text",
+          "characters": 371,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 313,
+          "method": "text",
+          "characters": 365,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 314,
+          "method": "text",
+          "characters": 355,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 315,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 316,
+          "method": "text",
+          "characters": 320,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 317,
+          "method": "text",
+          "characters": 372,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 318,
+          "method": "text",
+          "characters": 427,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 319,
+          "method": "text",
+          "characters": 382,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 320,
+          "method": "text",
+          "characters": 252,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 321,
+          "method": "text",
+          "characters": 345,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 322,
+          "method": "text",
+          "characters": 409,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 323,
+          "method": "text",
+          "characters": 365,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 324,
+          "method": "text",
+          "characters": 336,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 325,
+          "method": "text",
+          "characters": 385,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 326,
+          "method": "text",
+          "characters": 278,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 327,
+          "method": "text",
+          "characters": 319,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 328,
+          "method": "text",
+          "characters": 336,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 329,
+          "method": "text",
+          "characters": 466,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 330,
+          "method": "text",
+          "characters": 293,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 331,
+          "method": "text",
+          "characters": 249,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 332,
+          "method": "text",
+          "characters": 319,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 333,
+          "method": "text",
+          "characters": 308,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 334,
+          "method": "text",
+          "characters": 394,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 335,
+          "method": "text",
+          "characters": 338,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 336,
+          "method": "text",
+          "characters": 374,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 337,
+          "method": "text",
+          "characters": 270,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 338,
+          "method": "text",
+          "characters": 404,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 339,
+          "method": "text",
+          "characters": 349,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 340,
+          "method": "text",
+          "characters": 332,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 341,
+          "method": "text",
+          "characters": 319,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 342,
+          "method": "text",
+          "characters": 327,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 343,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 344,
+          "method": "text",
+          "characters": 365,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 345,
+          "method": "text",
+          "characters": 392,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 346,
+          "method": "text",
+          "characters": 387,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 347,
+          "method": "text",
+          "characters": 297,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 348,
+          "method": "text",
+          "characters": 399,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 349,
+          "method": "text",
+          "characters": 369,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 350,
+          "method": "text",
+          "characters": 285,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 351,
+          "method": "text",
+          "characters": 344,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 352,
+          "method": "text",
+          "characters": 338,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 353,
+          "method": "text",
+          "characters": 295,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 354,
+          "method": "text",
+          "characters": 400,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 355,
+          "method": "text",
+          "characters": 268,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 356,
+          "method": "text",
+          "characters": 271,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 357,
+          "method": "text",
+          "characters": 306,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 358,
+          "method": "text",
+          "characters": 381,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 359,
+          "method": "text",
+          "characters": 321,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 360,
+          "method": "text",
+          "characters": 345,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 361,
+          "method": "text",
+          "characters": 273,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 362,
+          "method": "text",
+          "characters": 396,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 363,
+          "method": "text",
+          "characters": 431,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 364,
+          "method": "text",
+          "characters": 320,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 365,
+          "method": "text",
+          "characters": 313,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 366,
+          "method": "text",
+          "characters": 118,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 367,
+          "method": "text",
+          "characters": 205,
+          "hasPageImage": false,
+          "ocrWarning": ""
+        },
+        {
+          "page": 368,
+          "method": "ocr",
+          "characters": 63,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d063",
+      "title": "高中英语教师资格证面试练习题(1)",
+      "kind": "pdf",
+      "pages": 51,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 22,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 792,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1440,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 250,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 177,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 813,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 644,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 647,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 653,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 426,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 952,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 682,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 797,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 778,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 15,
+          "method": "ocr",
+          "characters": 1104,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 16,
+          "method": "ocr",
+          "characters": 701,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 17,
+          "method": "ocr",
+          "characters": 524,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 18,
+          "method": "ocr",
+          "characters": 423,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 19,
+          "method": "ocr",
+          "characters": 436,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 20,
+          "method": "ocr",
+          "characters": 722,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 21,
+          "method": "ocr",
+          "characters": 1911,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 22,
+          "method": "ocr",
+          "characters": 318,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 23,
+          "method": "ocr",
+          "characters": 651,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 24,
+          "method": "ocr",
+          "characters": 635,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 25,
+          "method": "ocr",
+          "characters": 125,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 26,
+          "method": "ocr",
+          "characters": 1709,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 27,
+          "method": "ocr",
+          "characters": 1186,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 28,
+          "method": "ocr",
+          "characters": 2003,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 29,
+          "method": "ocr",
+          "characters": 3072,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 30,
+          "method": "ocr",
+          "characters": 1867,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 31,
+          "method": "ocr",
+          "characters": 2185,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 32,
+          "method": "ocr",
+          "characters": 769,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 33,
+          "method": "ocr",
+          "characters": 532,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 34,
+          "method": "ocr",
+          "characters": 502,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 35,
+          "method": "ocr",
+          "characters": 661,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 36,
+          "method": "ocr",
+          "characters": 269,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 37,
+          "method": "ocr",
+          "characters": 330,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 38,
+          "method": "ocr",
+          "characters": 1775,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 39,
+          "method": "ocr",
+          "characters": 266,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 40,
+          "method": "ocr",
+          "characters": 985,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 41,
+          "method": "ocr",
+          "characters": 848,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 42,
+          "method": "ocr",
+          "characters": 728,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 43,
+          "method": "ocr",
+          "characters": 733,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 44,
+          "method": "ocr",
+          "characters": 732,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 45,
+          "method": "ocr",
+          "characters": 628,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 46,
+          "method": "ocr",
+          "characters": 456,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 47,
+          "method": "ocr",
+          "characters": 504,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 48,
+          "method": "ocr",
+          "characters": 618,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 49,
+          "method": "ocr",
+          "characters": 766,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 50,
+          "method": "ocr",
+          "characters": 728,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 51,
+          "method": "ocr",
+          "characters": 415,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        }
+      ]
+    },
+    {
+      "id": "d064",
+      "title": "姜姜结构化考前8页纸【背诵版】",
+      "kind": "pdf",
+      "pages": 16,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "characters": 1158,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "characters": 1595,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "characters": 1598,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "characters": 1229,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "characters": 1102,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "characters": 1454,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 7,
+          "method": "ocr",
+          "characters": 1044,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 8,
+          "method": "ocr",
+          "characters": 1334,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 9,
+          "method": "ocr",
+          "characters": 1155,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 10,
+          "method": "ocr",
+          "characters": 1314,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 11,
+          "method": "ocr",
+          "characters": 1217,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 12,
+          "method": "ocr",
+          "characters": 1235,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 13,
+          "method": "ocr",
+          "characters": 1259,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 14,
+          "method": "ocr",
+          "characters": 838,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 15,
+          "method": "ocr",
+          "characters": 1522,
+          "hasPageImage": true,
+          "ocrWarning": "识别置信度较低，请对照原件。"
+        },
+        {
+          "page": 16,
+          "method": "ocr",
+          "characters": 1454,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    },
+    {
+      "id": "d065",
+      "title": "词汇课试讲参考",
+      "kind": "doc",
+      "pages": 2,
+      "originalSha256Matches": true,
+      "aliases": [],
+      "pageChecks": [
+        {
+          "page": 1,
+          "method": "text",
+          "characters": 1013,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        },
+        {
+          "page": 2,
+          "method": "text",
+          "characters": 1248,
+          "hasPageImage": true,
+          "ocrWarning": ""
+        }
+      ]
+    }
+  ]
+}
