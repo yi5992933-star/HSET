@@ -12,6 +12,8 @@
   const key = 'high-english-interview-study-v1';
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (_) { saved = {}; }
+  const savedRate = Number(saved.rate);
+  const rateWasDefault = saved.audioSpeedVersion !== 2 && savedRate === 0.8;
   const courseMigrated = !!study.courseVersion && Object.keys(saved).length > 0 && saved.courseVersion !== study.courseVersion;
   if (courseMigrated) { saved.completed = {}; saved.lessonAnswered = {}; saved.lessonResponses = {}; saved.lesson = 0; }
   const state = {
@@ -24,7 +26,7 @@
     lesson: Number.isInteger(saved.lesson) ? saved.lesson : 0,
     lessonAnswered: saved.lessonAnswered && typeof saved.lessonAnswered === 'object' ? saved.lessonAnswered : {},
     lessonResponses: saved.lessonResponses && typeof saved.lessonResponses === 'object' ? saved.lessonResponses : {},
-    rate: [0.65, 0.8, 1, 1.1].includes(Number(saved.rate)) ? Number(saved.rate) : 0.8,
+    rate: !rateWasDefault && [0.65, 0.8, 1, 1.1].includes(savedRate) ? savedRate : 1,
     language: 'en',
     voiceByLanguage: { en: typeof saved.voiceByLanguage?.en === 'string' ? saved.voiceByLanguage.en : typeof saved.voice === 'string' ? saved.voice : '', zh: typeof saved.voiceByLanguage?.zh === 'string' ? saved.voiceByLanguage.zh : '' },
     voiceChoiceByLanguage: { en: saved.voiceChoiceByLanguage?.en === true || saved.voiceChoice === true, zh: saved.voiceChoiceByLanguage?.zh === true }, mode: 'sentence',
@@ -62,7 +64,7 @@
   }
   function clear(node) { node.replaceChildren(); return node; }
   function persist() {
-    try { localStorage.setItem(key, JSON.stringify({ courseVersion: study.courseVersion, day: state.day, documentId: state.documentId, pages: state.pages, completed: state.completed, practiced: state.practiced, favorites: state.favorites, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses, rate: state.rate, language: 'en', voiceByLanguage: state.voiceByLanguage, voiceChoiceByLanguage: state.voiceChoiceByLanguage })); }
+    try { localStorage.setItem(key, JSON.stringify({ courseVersion: study.courseVersion, day: state.day, documentId: state.documentId, pages: state.pages, completed: state.completed, practiced: state.practiced, favorites: state.favorites, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses, rate: state.rate, audioSpeedVersion: 2, language: 'en', voiceByLanguage: state.voiceByLanguage, voiceChoiceByLanguage: state.voiceChoiceByLanguage })); }
     catch (_) { /* Reading remains available if the browser blocks storage. */ }
   }
   function safeLocalPath(value) {
@@ -639,7 +641,12 @@
       const correct = lesson.correctAnswer === undefined ? null : selectedChoice === String(lesson.correctAnswer);
       state.lessonAnswered[lessonKey] = true;
       state.lessonResponses[lessonKey] = { ...(state.lessonResponses[lessonKey] || {}), choice: selectedChoice, draft: draft.value, correct, submittedAt: new Date().toISOString() };
-      persist(); answer.hidden = false; next.disabled = !hasNext;
+      for (let di = 0; di < days.length; di++) {
+        (days[di].blocks || []).forEach((block, bi) => {
+          if (Array.isArray(block.lessonIds) && block.lessonIds.length && block.lessonIds.every(id => state.lessonAnswered[id] === true)) state.completed[`${di}-${bi}`] = true;
+        });
+      }
+      persist(); renderRoute(); answer.hidden = false; next.disabled = !hasNext;
       feedback.textContent = correct === true ? '选对了。再核对理由，下一节已解锁。' : correct === false ? '这一题需要修正。先看要点，再决定是否继续。' : '已记录本节回答。核对要点后，下一节已解锁。';
       submit.textContent = '重新核对答案';
     }, 'primary-button');

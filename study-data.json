@@ -422,252 +422,252 @@
       "zh": "同学们，早上好。",
       "tip": "简短开始，不背长欢迎词。",
       "id": "p01",
-      "audio": "audio/p01.m4a"
+      "audio": "audio/natural/p01.m4a"
     },
     {
       "en": "Today, we are going to talk about school life.",
       "zh": "今天我们来谈校园生活。",
       "tip": "将school life换成题卡主题。",
       "id": "p02",
-      "audio": "audio/p02.m4a"
+      "audio": "audio/natural/p02.m4a"
     },
     {
       "en": "Look at the title and predict what the passage is about.",
       "zh": "看标题，预测文章内容。",
       "tip": "predict重音在第二音节；不要把预测当最终答案。",
       "id": "p03",
-      "audio": "audio/p03.m4a"
+      "audio": "audio/natural/p03.m4a"
     },
     {
       "en": "Read the passage quickly and find the main idea.",
       "zh": "快速阅读，找出主旨。",
       "tip": "这是任务指令，不要求学生逐词翻译。",
       "id": "p04",
-      "audio": "audio/p04.m4a"
+      "audio": "audio/natural/p04.m4a"
     },
     {
       "en": "Read it again and find evidence for your answer.",
       "zh": "再读一次，找出支持答案的依据。",
       "tip": "evidence是证据；这句可用于追问。",
       "id": "p05",
-      "audio": "audio/p05.m4a"
+      "audio": "audio/natural/p05.m4a"
     },
     {
       "en": "Which sentence supports your answer?",
       "zh": "哪句话支持你的答案？",
       "tip": "比反复问Do you agree更具体。",
       "id": "p06",
-      "audio": "audio/p06.m4a"
+      "audio": "audio/natural/p06.m4a"
     },
     {
       "en": "Work in pairs and compare your answers.",
       "zh": "两人一组，比较答案。",
       "tip": "明确活动方式。",
       "id": "p07",
-      "audio": "audio/p07.m4a"
+      "audio": "audio/natural/p07.m4a"
     },
     {
       "en": "Discuss the question and give two reasons.",
       "zh": "讨论问题，并给出两个理由。",
       "tip": "给出可检验的产出。",
       "id": "p08",
-      "audio": "audio/p08.m4a"
+      "audio": "audio/natural/p08.m4a"
     },
     {
       "en": "Please read after me.",
       "zh": "请跟我读。",
       "tip": "只在需要示范读音时用。",
       "id": "p09",
-      "audio": "audio/p09.m4a"
+      "audio": "audio/natural/p09.m4a"
     },
     {
       "en": "Pay attention to the word stress.",
       "zh": "注意单词重音。",
       "tip": "stress要实际标出来并示范。",
       "id": "p10",
-      "audio": "audio/p10.m4a"
+      "audio": "audio/natural/p10.m4a"
     },
     {
       "en": "You have found the key detail.",
       "zh": "你找到了关键细节。",
       "tip": "具体反馈，避免所有回答都同一句赞扬。",
       "id": "p11",
-      "audio": "audio/p11.m4a"
+      "audio": "audio/natural/p11.m4a"
     },
     {
       "en": "Let us summarize what we have learned.",
       "zh": "我们来总结今天所学。",
       "tip": "summarize重音在第一音节。",
       "id": "p12",
-      "audio": "audio/p12.m4a"
+      "audio": "audio/natural/p12.m4a"
     },
     {
       "en": "Listen once and choose the best title.",
       "zh": "听一遍，选最佳标题。",
       "tip": "听前先交代任务。",
       "id": "p13",
-      "audio": "audio/p13.m4a"
+      "audio": "audio/natural/p13.m4a"
     },
     {
       "en": "Listen again and complete the table.",
       "zh": "再听一次，完成表格。",
       "tip": "第二次任务要比第一次更具体。",
       "id": "p14",
-      "audio": "audio/p14.m4a"
+      "audio": "audio/natural/p14.m4a"
     },
     {
       "en": "What does this word mean in this sentence?",
       "zh": "这个词在本句中是什么意思？",
       "tip": "词义回到语境。",
       "id": "p15",
-      "audio": "audio/p15.m4a"
+      "audio": "audio/natural/p15.m4a"
     },
     {
       "en": "Can you guess its meaning from the context?",
       "zh": "你能根据上下文猜词义吗？",
       "tip": "context重音在第一音节。",
       "id": "p16",
-      "audio": "audio/p16.m4a"
+      "audio": "audio/natural/p16.m4a"
     },
     {
       "en": "Compare these two sentences. What is different?",
       "zh": "比较这两句话，有什么不同？",
       "tip": "观察语言形式与意义。",
       "id": "p17",
-      "audio": "audio/p17.m4a"
+      "audio": "audio/natural/p17.m4a"
     },
     {
       "en": "We use this structure to describe past experiences.",
       "zh": "我们用这个结构描述过去的经历。",
       "tip": "只有语法点确实匹配时才用。",
       "id": "p18",
-      "audio": "audio/p18.m4a"
+      "audio": "audio/natural/p18.m4a"
     },
     {
       "en": "Try again. Look at the verb in this sentence.",
       "zh": "再试一次，看本句动词。",
       "tip": "给学生明确提示。",
       "id": "p19",
-      "audio": "audio/p19.m4a"
+      "audio": "audio/natural/p19.m4a"
     },
     {
       "en": "Your idea is clear. Now check the tense.",
       "zh": "你的意思很清楚，现在检查时态。",
       "tip": "反馈先肯定有效内容，再给改进点。",
       "id": "p20",
-      "audio": "audio/p20.m4a"
+      "audio": "audio/natural/p20.m4a"
     },
     {
       "en": "Use the new words to give advice to a friend.",
       "zh": "用新词给朋友提建议。",
       "tip": "词汇运用需要有情境。",
       "id": "p21",
-      "audio": "audio/p21.m4a"
+      "audio": "audio/natural/p21.m4a"
     },
     {
       "en": "Plan your writing before you start.",
       "zh": "动笔前先列提纲。",
       "tip": "写作课不是让学生直接写完。",
       "id": "p22",
-      "audio": "audio/p22.m4a"
+      "audio": "audio/natural/p22.m4a"
     },
     {
       "en": "Check the content, organization, and language.",
       "zh": "检查内容、结构和语言。",
       "tip": "三条写作评价标准。",
       "id": "p23",
-      "audio": "audio/p23.m4a"
+      "audio": "audio/natural/p23.m4a"
     },
     {
       "en": "How does the second paragraph develop the idea?",
       "zh": "第二段如何展开这个观点？",
       "tip": "语篇课关注组织与作用。",
       "id": "p24",
-      "audio": "audio/p24.m4a"
+      "audio": "audio/natural/p24.m4a"
     },
     {
       "en": "Listen to the difference in intonation.",
       "zh": "听语调有什么不同。",
       "tip": "intonation重音在倒数第二音节；机器读音未必准确表达所需态度。",
       "id": "p25",
-      "audio": "audio/p25.m4a"
+      "audio": "audio/natural/p25.m4a"
     },
     {
       "en": "Which words are linked together?",
       "zh": "哪些词连读了？",
       "tip": "要指出具体边界。",
       "id": "p26",
-      "audio": "audio/p26.m4a"
+      "audio": "audio/natural/p26.m4a"
     },
     {
       "en": "Could you explain why you chose this answer?",
       "zh": "能解释为什么选这个答案吗？",
       "tip": "引导学生解释理由。",
       "id": "p27",
-      "audio": "audio/p27.m4a"
+      "audio": "audio/natural/p27.m4a"
     },
     {
       "en": "Please speak clearly so that everyone can hear you.",
       "zh": "请说清楚，让每个人都能听见。",
       "tip": "自己也按这个标准说。",
       "id": "p28",
-      "audio": "audio/p28.m4a"
+      "audio": "audio/natural/p28.m4a"
     },
     {
       "en": "Let me correct that.",
       "zh": "我来更正一下。",
       "tip": "口误时简短纠正后继续。",
       "id": "p29",
-      "audio": "audio/p29.m4a"
+      "audio": "audio/natural/p29.m4a"
     },
     {
       "en": "For homework, revise your writing using the checklist.",
       "zh": "作业是根据检查表修改作文。",
       "tip": "作业必须和课堂目标相连。",
       "id": "p30",
-      "audio": "audio/p30.m4a"
+      "audio": "audio/natural/p30.m4a"
     },
     {
       "en": "The aim of this activity is to help students find evidence.",
       "zh": "这个活动旨在帮助学生寻找证据。",
       "tip": "答辩例句；按自己的活动改最后一部分。",
       "id": "p31",
-      "audio": "audio/p31.m4a"
+      "audio": "audio/natural/p31.m4a"
     },
     {
       "en": "I would give a simpler example and ask the student to try again.",
       "zh": "我会给一个更简单的例子，再请学生尝试。",
       "tip": "回答学生不理解时的处理，接着举真实例子。",
       "id": "p32",
-      "audio": "audio/p32.m4a"
+      "audio": "audio/natural/p32.m4a"
     },
     {
       "en": "I would check whether students can use the structure in a new situation.",
       "zh": "我会检查学生能否在新情境运用这个结构。",
       "tip": "说明如何评价学习效果。",
       "id": "p33",
-      "audio": "audio/p33.m4a"
+      "audio": "audio/natural/p33.m4a"
     },
     {
       "en": "I need to make the instructions shorter and clearer.",
       "zh": "我需要把指令说得更简短清楚。",
       "tip": "答辩反思要落到具体可改动作。",
       "id": "p34",
-      "audio": "audio/p34.m4a"
+      "audio": "audio/natural/p34.m4a"
     },
     {
       "en": "Could you please repeat the question?",
       "zh": "请您重复一下问题好吗？",
       "tip": "没听清时礼貌确认，不假装听懂。",
       "id": "p35",
-      "audio": "audio/p35.m4a"
+      "audio": "audio/natural/p35.m4a"
     },
     {
       "en": "Thank you. That is the end of my lesson.",
       "zh": "谢谢，我的试讲结束。",
       "tip": "面向考官结束；课堂环节结束也可用See you next time。",
       "id": "p36",
-      "audio": "audio/p36.m4a"
+      "audio": "audio/natural/p36.m4a"
     }
   ],
   "lessons": [
@@ -710,13 +710,13 @@
           "en": "Let me check the requirements first.",
           "zh": "先核对题卡要求。",
           "tip": "",
-          "audio": "audio/course/dcd6d307412a1865.m4a"
+          "audio": "audio/natural/course/dcd6d307412a1865.m4a"
         },
         {
           "en": "Today, we will practise linking sounds.",
           "zh": "今天练连读。",
           "tip": "",
-          "audio": "audio/course/2e520474a1bf0a97.m4a"
+          "audio": "audio/natural/course/2e520474a1bf0a97.m4a"
         }
       ],
       "question": "My father题卡要求讲解连读，哪种安排最贴题？",
@@ -777,73 +777,73 @@
           "en": "Good morning, everyone.",
           "zh": "同学们早上好。",
           "tip": "",
-          "audio": "audio/course/f3e2211d21232f39.m4a"
+          "audio": "audio/natural/course/f3e2211d21232f39.m4a"
         },
         {
           "en": "Today, we are going to talk about films.",
           "zh": "今天谈电影。",
           "tip": "",
-          "audio": "audio/course/5d4ca6d4e95c42de.m4a"
+          "audio": "audio/natural/course/5d4ca6d4e95c42de.m4a"
         },
         {
           "en": "What kind of films do you like?",
           "zh": "你喜欢什么类型的电影？",
           "tip": "",
-          "audio": "audio/course/eacedaf248728301.m4a"
+          "audio": "audio/natural/course/eacedaf248728301.m4a"
         },
         {
           "en": "Look at the title and predict what the passage is about.",
           "zh": "看标题，预测内容。",
           "tip": "",
-          "audio": "audio/course/f12080e1b48a277f.m4a"
+          "audio": "audio/natural/course/f12080e1b48a277f.m4a"
         },
         {
           "en": "Read the passage quickly and find the main idea.",
           "zh": "快速阅读，找主旨。",
           "tip": "",
-          "audio": "audio/course/07b6457648e047d7.m4a"
+          "audio": "audio/natural/course/07b6457648e047d7.m4a"
         },
         {
           "en": "Read it again and find evidence for your answer.",
           "zh": "再读并找依据。",
           "tip": "",
-          "audio": "audio/course/2d80c47c30d0d4e4.m4a"
+          "audio": "audio/natural/course/2d80c47c30d0d4e4.m4a"
         },
         {
           "en": "Which sentence supports your answer?",
           "zh": "哪句话支持你的答案？",
           "tip": "",
-          "audio": "audio/course/fbac3b8493f21c32.m4a"
+          "audio": "audio/natural/course/fbac3b8493f21c32.m4a"
         },
         {
           "en": "Work in pairs and compare your answers.",
           "zh": "两人比较答案。",
           "tip": "",
-          "audio": "audio/course/934982897bf85b15.m4a"
+          "audio": "audio/natural/course/934982897bf85b15.m4a"
         },
         {
           "en": "Can you guess its meaning from the context?",
           "zh": "能根据语境猜意思吗？",
           "tip": "",
-          "audio": "audio/course/2ab2f873b48690f3.m4a"
+          "audio": "audio/natural/course/2ab2f873b48690f3.m4a"
         },
         {
           "en": "Your answer is partly correct. Look at the last paragraph.",
           "zh": "部分正确，再看最后一段。",
           "tip": "",
-          "audio": "audio/course/6e00d51c491e6a8e.m4a"
+          "audio": "audio/natural/course/6e00d51c491e6a8e.m4a"
         },
         {
           "en": "You have found the key detail.",
           "zh": "找到了关键细节。",
           "tip": "",
-          "audio": "audio/course/46e11f9f73bed1a0.m4a"
+          "audio": "audio/natural/course/46e11f9f73bed1a0.m4a"
         },
         {
           "en": "Let us summarize what we have learned.",
           "zh": "总结所学。",
           "tip": "",
-          "audio": "audio/course/64d3c0e281930625.m4a"
+          "audio": "audio/natural/course/64d3c0e281930625.m4a"
         }
       ],
       "question": "哪个指令最完整？",
@@ -906,37 +906,37 @@
           "en": "What is the passage mainly about?",
           "zh": "文章主要讲什么？",
           "tip": "",
-          "audio": "audio/course/80c1ab3f28108040.m4a"
+          "audio": "audio/natural/course/80c1ab3f28108040.m4a"
         },
         {
           "en": "What happens after the sword is stolen?",
           "zh": "剑被偷后发生什么？",
           "tip": "",
-          "audio": "audio/course/a77a2ee7c2f679e6.m4a"
+          "audio": "audio/natural/course/a77a2ee7c2f679e6.m4a"
         },
         {
           "en": "Which words show Xiulian’s character?",
           "zh": "哪些词表现秀莲的性格？",
           "tip": "",
-          "audio": "audio/course/85057eecdc48fa37.m4a"
+          "audio": "audio/natural/course/85057eecdc48fa37.m4a"
         },
         {
           "en": "The writer describes her as brave, good and strong.",
           "zh": "作者把她描写为勇敢、善良、坚强。",
           "tip": "",
-          "audio": "audio/course/1b7dc52235a7e9f8.m4a"
+          "audio": "audio/natural/course/1b7dc52235a7e9f8.m4a"
         },
         {
           "en": "Would you recommend the film? Give one detail from the text.",
           "zh": "会推荐吗？用一处文本细节说明。",
           "tip": "",
-          "audio": "audio/course/51e5d33d00be2b1c.m4a"
+          "audio": "audio/natural/course/51e5d33d00be2b1c.m4a"
         },
         {
           "en": "Graceful means moving smoothly and beautifully.",
           "zh": "graceful指动作流畅优美。",
           "tip": "",
-          "audio": "audio/course/129cb137da1e73bb.m4a"
+          "audio": "audio/natural/course/129cb137da1e73bb.m4a"
         }
       ],
       "question": "本题读后活动，哪个更好？",
@@ -963,7 +963,7 @@
         {
           "title": "本次材料 可点击英文听读",
           "text": "Film Review: Crouching Tiger, Hidden Dragon\nMartial arts films are often enjoyable but they are seldom great art. Now, to everyone's surprise, Ang Lee, director of a number of excellent films, has made a martial arts film called Crouching Tiger, Hidden Dragon. The result is a masterpiece.\nThe film belongs to a type of Chinese story called wuxia. These stories tell of nineteenth-century martial arts masters with unusual abilities. Wuxia films are popular in China, and they are now popular in the West too.\nThe story takes place in the early 1800s in China. A man and a woman, Li Mubai played by Chow Yun-fat and Yu Xiulian played by Michelle Yeoh, both masters of the martial arts, are in love with each other. But Xiulian had a fiancé who has died. Because this fiancé was a good friend of Mubai, Mubai feels that he cannot marry Xiulian. When someone steals Xiulian's sword, Mubai and Xiulian try to get it back. The action takes place on Peking rooftops, and in places as far away as the deserts of western China. As in the old wuxia stories, characters leap through the air every now and then, with beautiful, graceful movements, while audiences shout in surprise.\nUnusually, it is the female characters that interest us most. Brave, good and strong, Xiulian is the character we care about most. Beautiful Zhang Ziyi plays the part of Yu Jiaolong, a young woman who is not as good as she seems. The fight scenes between Jiaolong and Xiulian are some of the most exciting moments in modern cinema. But one cannot forget the wonderful Chow Yun-fat, who is as good with a sword as he is with a gun. His romantic scenes with Yu Xiulian are very moving, as their eyes show all the love that they must not express in words. Films like this rarely reach the cinema. Go and see Crouching Tiger, Hidden Dragon. It will make your heart leap with excitement at its beauty.",
-          "audio": "audio/materials/11487751b81d489e.m4a"
+          "audio": "audio/natural/materials/11487751b81d489e.m4a"
         }
       ],
       "sourceExcerpt": "The result is a masterpiece. / …with beautiful, graceful movements…",
@@ -1008,25 +1008,25 @@
           "en": "The writer’s opinion is positive.",
           "zh": "作者评价是正面的。",
           "tip": "",
-          "audio": "audio/course/74d513b35f47daae.m4a"
+          "audio": "audio/natural/course/74d513b35f47daae.m4a"
         },
         {
           "en": "You have found an exciting detail.",
           "zh": "你找到了一个精彩细节。",
           "tip": "",
-          "audio": "audio/course/9c2f69ae5053e2ff.m4a"
+          "audio": "audio/natural/course/9c2f69ae5053e2ff.m4a"
         },
         {
           "en": "Can you describe the movements with one word from the text?",
           "zh": "能用文中一个词描述这些动作吗？",
           "tip": "",
-          "audio": "audio/course/c41bc3606d50c722.m4a"
+          "audio": "audio/natural/course/c41bc3606d50c722.m4a"
         },
         {
           "en": "Write three sentences to recommend a film, and give one reason.",
           "zh": "用三句推荐电影并给一条理由。",
           "tip": "",
-          "audio": "audio/course/e9e9d9fecd7456aa.m4a"
+          "audio": "audio/natural/course/e9e9d9fecd7456aa.m4a"
         }
       ],
       "question": "第一轮发现导入太长、核心词没教，第二轮怎样改？",
@@ -1093,13 +1093,13 @@
           "en": "Let me correct that.",
           "zh": "我来更正一下。",
           "tip": "",
-          "audio": "audio/course/3d912fb4336e92b0.m4a"
+          "audio": "audio/natural/course/3d912fb4336e92b0.m4a"
         },
         {
           "en": "Thank you for trying. Let us look at this sentence again.",
           "zh": "谢谢你的尝试，我们再看这个句子。",
           "tip": "",
-          "audio": "audio/course/74fe6827b20ee350.m4a"
+          "audio": "audio/natural/course/74fe6827b20ee350.m4a"
         }
       ],
       "question": "家长质疑教学时，哪个第一步更合适？",
@@ -1154,13 +1154,13 @@
           "en": "Which sentence supports your answer?",
           "zh": "哪句话支持答案？",
           "tip": "",
-          "audio": "audio/course/fbac3b8493f21c32.m4a"
+          "audio": "audio/natural/course/fbac3b8493f21c32.m4a"
         },
         {
           "en": "Graceful means moving smoothly and beautifully.",
           "zh": "graceful意为动作流畅优美。",
           "tip": "",
-          "audio": "audio/course/129cb137da1e73bb.m4a"
+          "audio": "audio/natural/course/129cb137da1e73bb.m4a"
         }
       ],
       "question": "哪种做法最能检验自己会了？",
@@ -1215,25 +1215,25 @@
           "en": "Read the passage quickly and find the main idea.",
           "zh": "快速阅读并找出主旨。",
           "tip": "quickly服务于主旨阅读；不要同时布置大量细节。",
-          "audio": "audio/course/07b6457648e047d7.m4a"
+          "audio": "audio/natural/course/07b6457648e047d7.m4a"
         },
         {
           "en": "Which words support your answer?",
           "zh": "哪些词支持你的答案？",
           "tip": "support在这里是提供依据。",
-          "audio": "audio/course/8db569513cfd23b9.m4a"
+          "audio": "audio/natural/course/8db569513cfd23b9.m4a"
         },
         {
           "en": "Work in pairs and give one reason.",
           "zh": "两人合作，并给出一个理由。",
           "tip": "清楚说产出：一个理由。",
-          "audio": "audio/course/1232b189e5d8fb61.m4a"
+          "audio": "audio/natural/course/1232b189e5d8fb61.m4a"
         },
         {
           "en": "You found the word masterpiece. It shows a very positive opinion.",
           "zh": "你找到了masterpiece，这表明很正面的评价。",
           "tip": "具体反馈要指出学生做对了什么。",
-          "audio": "audio/course/ab9fe9e5291af103.m4a"
+          "audio": "audio/natural/course/ab9fe9e5291af103.m4a"
         }
       ],
       "question": "复习昨天的阅读课时，哪种做法更能检验你是否会独立试讲？",
@@ -1294,31 +1294,31 @@
           "en": "Which boys are from Class One?",
           "zh": "哪些男孩来自一班？",
           "tip": "用问题引出修饰语，不先堆术语。",
-          "audio": "audio/course/4f7c425a1e531bce.m4a"
+          "audio": "audio/natural/course/4f7c425a1e531bce.m4a"
         },
         {
           "en": "The words after boys tell us which boys we mean.",
           "zh": "boys后面的词告诉我们具体指哪些男孩。",
           "tip": "先用大白话，再命名relative clause。",
-          "audio": "audio/course/985412ac0bc7b0b9.m4a"
+          "audio": "audio/natural/course/985412ac0bc7b0b9.m4a"
         },
         {
           "en": "Who refers to the boys and acts as the subject of the clause.",
           "zh": "who指代这些男孩，在从句中作主语。",
           "tip": "subject指句子成分主语。",
-          "audio": "audio/course/09ef5121d4f423d6.m4a"
+          "audio": "audio/natural/course/09ef5121d4f423d6.m4a"
         },
         {
           "en": "For people, we can use who or that in these examples.",
           "zh": "在这些例句中，指人可用who或that。",
           "tip": "特意保留in these examples，避免说成无条件万能规则。",
-          "audio": "audio/course/ec6922e460ce524d.m4a"
+          "audio": "audio/natural/course/ec6922e460ce524d.m4a"
         },
         {
           "en": "We do not need they because who is already the subject.",
           "zh": "这里不需要they，因为who已经是主语。",
           "tip": "这是具体纠错反馈。",
-          "audio": "audio/course/e71ee7807ac2b0a9.m4a"
+          "audio": "audio/natural/course/e71ee7807ac2b0a9.m4a"
         }
       ],
       "question": "哪一句适合作为本题的正确教学例句？",
@@ -1380,25 +1380,25 @@
           "en": "Look at these two sentences. What do they have in common?",
           "zh": "看这两句，它们有什么共同点？",
           "tip": "接着等学生找关系，不能提问后马上自答所有内容。",
-          "audio": "audio/course/e261d0afac8be824.m4a"
+          "audio": "audio/natural/course/e261d0afac8be824.m4a"
         },
         {
           "en": "Combine the two sentences without changing the meaning.",
           "zh": "在不改变意思的前提下合并两句。",
           "tip": "明确产出与约束。",
-          "audio": "audio/course/8ba0d719e9925b79.m4a"
+          "audio": "audio/natural/course/8ba0d719e9925b79.m4a"
         },
         {
           "en": "Use a relative clause to describe a student in our club.",
           "zh": "用一个定语从句描述社团的一位同学。",
           "tip": "任务比无语境机械造句更具体。",
-          "audio": "audio/course/d95836fd6b11bf57.m4a"
+          "audio": "audio/natural/course/d95836fd6b11bf57.m4a"
         },
         {
           "en": "I used examples first to help students notice the pattern.",
           "zh": "我先用例句，帮助学生发现规律。",
           "tip": "答辩必须对应你刚才真实做过的活动。",
-          "audio": "audio/course/2e460a35ac22c3a4.m4a"
+          "audio": "audio/natural/course/2e460a35ac22c3a4.m4a"
         }
       ],
       "question": "复盘发现你一直解释who、which的中文意思，却没有学生需要完成的任务。优先改哪一处？",
@@ -1460,31 +1460,31 @@
           "en": "The result is a masterpiece.",
           "zh": "结果是一部杰作。",
           "tip": "masterpiece重音在前；跟读整句。",
-          "audio": "audio/course/1932eb0efc60229d.m4a"
+          "audio": "audio/natural/course/1932eb0efc60229d.m4a"
         },
         {
           "en": "The characters leap through the air.",
           "zh": "人物腾空跳跃。",
           "tip": "leap在此是跳跃。",
-          "audio": "audio/course/67b23101c993474d.m4a"
+          "audio": "audio/natural/course/67b23101c993474d.m4a"
         },
         {
           "en": "They make beautiful, graceful movements.",
           "zh": "他们做出优美而轻盈的动作。",
           "tip": "注意形容词修饰movements。",
-          "audio": "audio/course/d5a698b03625e7ea.m4a"
+          "audio": "audio/natural/course/d5a698b03625e7ea.m4a"
         },
         {
           "en": "The final scene is very moving.",
           "zh": "最后一幕很感人。",
           "tip": "此处moving不是正在移动。",
-          "audio": "audio/course/93b1b85784bb59e2.m4a"
+          "audio": "audio/natural/course/93b1b85784bb59e2.m4a"
         },
         {
           "en": "Which words show the writer’s opinion?",
           "zh": "哪些词表明作者的观点？",
           "tip": "让词汇理解回到阅读目标。",
-          "audio": "audio/course/9686b526cf342a0f.m4a"
+          "audio": "audio/natural/course/9686b526cf342a0f.m4a"
         }
       ],
       "question": "在romantic scenes are very moving这个语境中，moving最合理的意思是什么？",
@@ -1545,31 +1545,31 @@
           "en": "What is the passage mainly about?",
           "zh": "文章主要讲什么？",
           "tip": "预期答案是影评，而非仅电影名字。",
-          "audio": "audio/course/80c1ab3f28108040.m4a"
+          "audio": "audio/natural/course/80c1ab3f28108040.m4a"
         },
         {
           "en": "What does masterpiece tell us about the writer’s opinion?",
           "zh": "masterpiece说明作者什么态度？",
           "tip": "让词义直接服务于理解。",
-          "audio": "audio/course/cd2ddd9a188dd23a.m4a"
+          "audio": "audio/natural/course/cd2ddd9a188dd23a.m4a"
         },
         {
           "en": "Moving means making us feel strong emotions in this sentence.",
           "zh": "本句moving表示使人产生强烈情感。",
           "tip": "简单英语释义，避免只报中文。",
-          "audio": "audio/course/73030de0066ab2b8.m4a"
+          "audio": "audio/natural/course/73030de0066ab2b8.m4a"
         },
         {
           "en": "Give one piece of evidence for your opinion.",
           "zh": "给出一处支持你观点的证据。",
           "tip": "要求一处具体依据。",
-          "audio": "audio/course/73117f8b798f44be.m4a"
+          "audio": "audio/natural/course/73117f8b798f44be.m4a"
         },
         {
           "en": "Enjoyable is a positive word, but masterpiece is a much stronger judgment.",
           "zh": "enjoyable是正面词，masterpiece则是更强的评价。",
           "tip": "这是完成快时的辨析升级。",
-          "audio": "audio/course/32f8d09e4bf07027.m4a"
+          "audio": "audio/natural/course/32f8d09e4bf07027.m4a"
         }
       ],
       "question": "你抽到第28页原题，下面哪套课堂安排最贴合要求？",
@@ -1631,25 +1631,25 @@
           "en": "Why did you teach moving in context?",
           "zh": "你为什么结合语境教moving？",
           "tip": "先解释词的多义性，再指向本段证据。",
-          "audio": "audio/course/c6055cfda85ffdbf.m4a"
+          "audio": "audio/natural/course/c6055cfda85ffdbf.m4a"
         },
         {
           "en": "The context helps students infer the meaning instead of guessing randomly.",
           "zh": "语境帮助学生推断词义，而不是随意猜。",
           "tip": "inference是有依据的判断。",
-          "audio": "audio/course/c5e2b13d7c764169.m4a"
+          "audio": "audio/natural/course/c5e2b13d7c764169.m4a"
         },
         {
           "en": "I would check understanding with a short sentence-combining task.",
           "zh": "我会用一个简短的合句任务检查理解。",
           "tip": "说清检查方式。",
-          "audio": "audio/course/98a4101ca6cd8918.m4a"
+          "audio": "audio/natural/course/98a4101ca6cd8918.m4a"
         },
         {
           "en": "I would give support first and remove it when students are ready.",
           "zh": "我会先提供支架，等学生准备好后撤掉。",
           "tip": "要能举出你用的具体支架。",
-          "audio": "audio/course/1fe4ef88147d2cf4.m4a"
+          "audio": "audio/natural/course/1fe4ef88147d2cf4.m4a"
         }
       ],
       "question": "家长说孩子背词很多却仍读不懂文章，哪种回应更有效？",
@@ -1707,37 +1707,37 @@
           "en": "Listen for the main idea.",
           "zh": "听主旨。",
           "tip": "main idea /meɪn aɪˈdɪə/",
-          "audio": "audio/course/7b74881073da6336.m4a"
+          "audio": "audio/natural/course/7b74881073da6336.m4a"
         },
         {
           "en": "Listen again and complete the table.",
           "zh": "再听一次，完成表格。",
           "tip": "先给具体任务",
-          "audio": "audio/course/5a739c431586b73e.m4a"
+          "audio": "audio/natural/course/5a739c431586b73e.m4a"
         },
         {
           "en": "What evidence did you hear?",
           "zh": "你听到了什么证据？",
           "tip": "evidence /ˈevɪdəns/",
-          "audio": "audio/course/c11571611a2e14aa.m4a"
+          "audio": "audio/natural/course/c11571611a2e14aa.m4a"
         },
         {
           "en": "Work in pairs and make a dialogue.",
           "zh": "两人一组编对话。",
           "tip": "dialogue /ˈdaɪəlɒɡ/",
-          "audio": "audio/course/6904fdffc955725e.m4a"
+          "audio": "audio/natural/course/6904fdffc955725e.m4a"
         },
         {
           "en": "Give one reason for your opinion.",
           "zh": "为你的观点给一个理由。",
           "tip": "opinion /əˈpɪnjən/",
-          "audio": "audio/course/63a2c75eef4944fd.m4a"
+          "audio": "audio/natural/course/63a2c75eef4944fd.m4a"
         },
         {
           "en": "Use the expressions in a new situation.",
           "zh": "在新情境用这些表达。",
           "tip": "不是只复述模板",
-          "audio": "audio/course/786ef82a9eeb3ff1.m4a"
+          "audio": "audio/natural/course/786ef82a9eeb3ff1.m4a"
         }
       ],
       "question": "“听懂并填信息表”和“用句型和理由完成对话”分别更贴近哪两类课的核心产出？",
@@ -1813,37 +1813,37 @@
           "en": "What is Mrs Chen like?",
           "zh": "Mrs Chen 是什么样的老师？",
           "tip": "strict /strɪkt/",
-          "audio": "audio/course/007559ddc20cb21a.m4a"
+          "audio": "audio/natural/course/007559ddc20cb21a.m4a"
         },
         {
           "en": "Find one piece of evidence.",
           "zh": "找一条证据。",
           "tip": "piece of evidence为固定搭配",
-          "audio": "audio/course/7816fe38501940e0.m4a"
+          "audio": "audio/natural/course/7816fe38501940e0.m4a"
         },
         {
           "en": "Most students appreciate her.",
           "zh": "大多数学生欣赏她。",
           "tip": "appreciate /əˈpriːʃieɪt/",
-          "audio": "audio/course/399bd05e50d84bfd.m4a"
+          "audio": "audio/natural/course/399bd05e50d84bfd.m4a"
         },
         {
           "en": "Her teaching is organized and clear.",
           "zh": "她的教学有条理且清楚。",
           "tip": "organized /ˈɔːɡənaɪzd/",
-          "audio": "audio/course/83fdfc8ccbb945c5.m4a"
+          "audio": "audio/natural/course/83fdfc8ccbb945c5.m4a"
         },
         {
           "en": "Although she is strict, students respect her.",
           "zh": "虽然她严格，学生仍尊重她。",
           "tip": "Although引导让步",
-          "audio": "audio/course/0389cb551c6f90f9.m4a"
+          "audio": "audio/natural/course/0389cb551c6f90f9.m4a"
         },
         {
           "en": "What makes you think so?",
           "zh": "你为什么这样判断？",
           "tip": "追问证据",
-          "audio": "audio/course/652967067869e932.m4a"
+          "audio": "audio/natural/course/652967067869e932.m4a"
         }
       ],
       "question": "Mrs Chen听力材料中，哪一项能作为“most students appreciate her”的直接理由？",
@@ -1878,7 +1878,7 @@
         {
           "title": "原材料全文（校对版）",
           "text": "I'd guess that Mrs. Chen is almost sixty. She's very strict - we don't dare to say a word unless she asks us to. She is\nalso very serious and doesn't smile much. When she asks you to do something, you do it immediately. There are a few\nstudents in our class who keep coming to class late but they are always on time for Mrs. Chen's lessons. Some of our\nclass don't like her, but most of us really appreciate her because her teaching is so well organized and clear. And a few\nstudents even admit liking her! During scientific experiments, she explains exactly what is happening and as a result my\nwork is improving.\n校对说明：原提取文字must of us按语义应为most of us；本页展示改正后的朗读文本。题卡要求朗读、板书、设计理解关键信息的听力活动、英文试讲、10分钟。",
-          "audio": "audio/materials/d0188298b103efa4.m4a"
+          "audio": "audio/natural/materials/d0188298b103efa4.m4a"
         }
       ]
     },
@@ -1913,37 +1913,37 @@
           "en": "Could you tell me how to get to the museum?",
           "zh": "你能告诉我如何去博物馆吗？",
           "tip": "museum /mjuˈziːəm/",
-          "audio": "audio/course/8e5c2797faa231bd.m4a"
+          "audio": "audio/natural/course/8e5c2797faa231bd.m4a"
         },
         {
           "en": "You can take the underground.",
           "zh": "你可以乘地铁。",
           "tip": "underground /ˈʌndəɡraʊnd/",
-          "audio": "audio/course/00d93bb4d6f12561.m4a"
+          "audio": "audio/natural/course/00d93bb4d6f12561.m4a"
         },
         {
           "en": "In New York, people also say subway.",
           "zh": "在纽约人们也说subway。",
           "tip": "subway /ˈsʌbweɪ/",
-          "audio": "audio/course/99bd7d6c0cb86b86.m4a"
+          "audio": "audio/natural/course/99bd7d6c0cb86b86.m4a"
         },
         {
           "en": "I would choose a taxi because...",
           "zh": "我会选出租车，因为……",
           "tip": "choose /tʃuːz/",
-          "audio": "audio/course/f4ac18f7981da3aa.m4a"
+          "audio": "audio/natural/course/f4ac18f7981da3aa.m4a"
         },
         {
           "en": "The words have a similar meaning.",
           "zh": "这些词意思相近。",
           "tip": "similar /ˈsɪmələ/",
-          "audio": "audio/course/7876a2c8af637728.m4a"
+          "audio": "audio/natural/course/7876a2c8af637728.m4a"
         },
         {
           "en": "Tell us your choice and one reason.",
           "zh": "告诉我们你的选择和一个理由。",
           "tip": "输出要求要具体",
-          "audio": "audio/course/7542e03cd313db69.m4a"
+          "audio": "audio/natural/course/7542e03cd313db69.m4a"
         }
       ],
       "question": "对第16页英美英语材料，哪项最能完成“口语课”？",
@@ -1979,7 +1979,7 @@
         {
           "title": "真实输入全文",
           "text": "British and American English are different in many ways. The first and most obvious way is in the vocabulary. There\nare hundreds of different words which are not used on the other side of the Atlantic, or which are used with a different\nmeaning. Some of these words are well known-Americans drive automobiles down freeways and fill up with gas; the\nBritish drive cars along motorways and fill up with petrol. As a tourist, you will need to use the underground in London\nor the subway in New York, or maybe you will prefer to get around the town by taxi (British) or cab (American)",
-          "audio": "audio/materials/1d279dfb3c96c1f2.m4a"
+          "audio": "audio/natural/materials/1d279dfb3c96c1f2.m4a"
         }
       ]
     },
@@ -2030,37 +2030,37 @@
           "en": "May I come in?",
           "zh": "我可以进来吗？",
           "tip": "May I后接动词原形",
-          "audio": "audio/course/3c3abc5ef8ce6253.m4a"
+          "audio": "audio/natural/course/3c3abc5ef8ce6253.m4a"
         },
         {
           "en": "Could you please shut the door?",
           "zh": "请你关上门好吗？",
           "tip": "Could you please后接动词原形",
-          "audio": "audio/course/ea2a02f941053357.m4a"
+          "audio": "audio/natural/course/ea2a02f941053357.m4a"
         },
         {
           "en": "Can I use your computer?",
           "zh": "我可以用你的电脑吗？",
           "tip": "use /juːz/",
-          "audio": "audio/course/485d6db6b3ff3200.m4a"
+          "audio": "audio/natural/course/485d6db6b3ff3200.m4a"
         },
         {
           "en": "Sorry, not right now.",
           "zh": "抱歉，现在不行。",
           "tip": "拒绝后给原因更自然",
-          "audio": "audio/course/68922e5eb8e079ae.m4a"
+          "audio": "audio/natural/course/68922e5eb8e079ae.m4a"
         },
         {
           "en": "You can use my MP3 player.",
           "zh": "你可以用我的MP3播放器。",
           "tip": "替代方案",
-          "audio": "audio/course/da0410504793e21e.m4a"
+          "audio": "audio/natural/course/da0410504793e21e.m4a"
         },
         {
           "en": "Make a request and respond politely.",
           "zh": "提出请求并礼貌回应。",
           "tip": "request /rɪˈkwest/",
-          "audio": "audio/course/f39d16ab130b5701.m4a"
+          "audio": "audio/natural/course/f39d16ab130b5701.m4a"
         }
       ],
       "question": "你想请同伴关门，第46页目标语言中哪句最贴切？",
@@ -2118,37 +2118,37 @@
           "en": "What is Mrs Chen like?",
           "zh": "Mrs Chen 是什么样的老师？",
           "tip": "strict /strɪkt/",
-          "audio": "audio/course/007559ddc20cb21a.m4a"
+          "audio": "audio/natural/course/007559ddc20cb21a.m4a"
         },
         {
           "en": "Find one piece of evidence.",
           "zh": "找一条证据。",
           "tip": "piece of evidence为固定搭配",
-          "audio": "audio/course/7816fe38501940e0.m4a"
+          "audio": "audio/natural/course/7816fe38501940e0.m4a"
         },
         {
           "en": "Most students appreciate her.",
           "zh": "大多数学生欣赏她。",
           "tip": "appreciate /əˈpriːʃieɪt/",
-          "audio": "audio/course/399bd05e50d84bfd.m4a"
+          "audio": "audio/natural/course/399bd05e50d84bfd.m4a"
         },
         {
           "en": "Her teaching is organized and clear.",
           "zh": "她的教学有条理且清楚。",
           "tip": "organized /ˈɔːɡənaɪzd/",
-          "audio": "audio/course/83fdfc8ccbb945c5.m4a"
+          "audio": "audio/natural/course/83fdfc8ccbb945c5.m4a"
         },
         {
           "en": "Although she is strict, students respect her.",
           "zh": "虽然她严格，学生仍尊重她。",
           "tip": "Although引导让步",
-          "audio": "audio/course/0389cb551c6f90f9.m4a"
+          "audio": "audio/natural/course/0389cb551c6f90f9.m4a"
         },
         {
           "en": "What makes you think so?",
           "zh": "你为什么这样判断？",
           "tip": "追问证据",
-          "audio": "audio/course/652967067869e932.m4a"
+          "audio": "audio/natural/course/652967067869e932.m4a"
         }
       ],
       "question": "听力模拟中你原拟问“为什么迟到生在Mrs Chen课上不迟到”，但原文没有直接说明原因，怎样改更严谨？",
@@ -2184,7 +2184,7 @@
         {
           "title": "题卡与材料可直接用",
           "text": "题卡：朗读段落；适当板书；设计理解关键信息的听力活动；英文试讲；10分钟。材料全文：\nI'd guess that Mrs. Chen is almost sixty. She's very strict - we don't dare to say a word unless she asks us to. She is\nalso very serious and doesn't smile much. When she asks you to do something, you do it immediately. There are a few\nstudents in our class who keep coming to class late but they are always on time for Mrs. Chen's lessons. Some of our\nclass don't like her, but most of us really appreciate her because her teaching is so well organized and clear. And a few\nstudents even admit liking her! During scientific experiments, she explains exactly what is happening and as a result my\nwork is improving.\n校对：most of us代替原提取must of us。",
-          "audio": "audio/materials/bda7dddb3fdfb2b3.m4a"
+          "audio": "audio/natural/materials/bda7dddb3fdfb2b3.m4a"
         }
       ]
     },
@@ -2235,37 +2235,37 @@
           "en": "I will stay calm and protect the class order.",
           "zh": "我会保持冷静，维护课堂秩序。",
           "tip": "stay calm /steɪ kɑːm/",
-          "audio": "audio/course/11416356ce8cea24.m4a"
+          "audio": "audio/natural/course/11416356ce8cea24.m4a"
         },
         {
           "en": "I will talk with the student after class.",
           "zh": "我会课后和学生沟通。",
           "tip": "after class连读",
-          "audio": "audio/course/d182a8e0a1288ad5.m4a"
+          "audio": "audio/natural/course/d182a8e0a1288ad5.m4a"
         },
         {
           "en": "I will find out the reason.",
           "zh": "我会了解原因。",
           "tip": "find out固定搭配",
-          "audio": "audio/course/b6f7836e4528febe.m4a"
+          "audio": "audio/natural/course/b6f7836e4528febe.m4a"
         },
         {
           "en": "I will reflect on my teaching.",
           "zh": "我会反思教学。",
           "tip": "reflect /rɪˈflekt/",
-          "audio": "audio/course/683e52aefaebf670.m4a"
+          "audio": "audio/natural/course/683e52aefaebf670.m4a"
         },
         {
           "en": "This activity gives students a chance to speak.",
           "zh": "这个活动给学生表达机会。",
           "tip": "chance /tʃɑːns/",
-          "audio": "audio/course/eda8f9ba6e0e4846.m4a"
+          "audio": "audio/natural/course/eda8f9ba6e0e4846.m4a"
         },
         {
           "en": "I chose it because...",
           "zh": "我选择它是因为……",
           "tip": "答辩开头句",
-          "audio": "audio/course/ddd36bd7b47ed21a.m4a"
+          "audio": "audio/natural/course/ddd36bd7b47ed21a.m4a"
         }
       ],
       "question": "对“学生说不喜欢你的课并直接要走”的结构化题，下列哪条顺序最稳妥？",
@@ -2341,37 +2341,37 @@
           "en": "What is the event?",
           "zh": "活动是什么？",
           "tip": "event /ɪˈvent/",
-          "audio": "audio/course/0d99e4e23ba290d9.m4a"
+          "audio": "audio/natural/course/0d99e4e23ba290d9.m4a"
         },
         {
           "en": "Where and when will it take place?",
           "zh": "它将在何地何时举行？",
           "tip": "take place固定短语",
-          "audio": "audio/course/f6574759e1abc032.m4a"
+          "audio": "audio/natural/course/f6574759e1abc032.m4a"
         },
         {
           "en": "Children under 12 can take part.",
           "zh": "12岁以下儿童可以参加。",
           "tip": "under 12",
-          "audio": "audio/course/086387e61ca1fd3d.m4a"
+          "audio": "audio/natural/course/086387e61ca1fd3d.m4a"
         },
         {
           "en": "Write a short notice.",
           "zh": "写一则简短通知。",
           "tip": "notice /ˈnəʊtɪs/",
-          "audio": "audio/course/b4a60cdf8585b322.m4a"
+          "audio": "audio/natural/course/b4a60cdf8585b322.m4a"
         },
         {
           "en": "Check the target readers.",
           "zh": "检查目标读者。",
           "tip": "target readers",
-          "audio": "audio/course/664ae64ba6f618fa.m4a"
+          "audio": "audio/natural/course/664ae64ba6f618fa.m4a"
         },
         {
           "en": "Does your notice include all four details?",
           "zh": "你的通知包含四个细节吗？",
           "tip": "include /ɪnˈkluːd/",
-          "audio": "audio/course/060a69156b5c09ca.m4a"
+          "audio": "audio/natural/course/060a69156b5c09ca.m4a"
         }
       ],
       "question": "哪份通知准确保留第39页全部原卡信息？",
@@ -2450,37 +2450,37 @@
           "en": "Who are you writing to?",
           "zh": "你写给谁？",
           "tip": "purpose /ˈpɜːpəs/",
-          "audio": "audio/course/a5103189d9f76b35.m4a"
+          "audio": "audio/natural/course/a5103189d9f76b35.m4a"
         },
         {
           "en": "What is your purpose?",
           "zh": "你的写作目的是什么？",
           "tip": "purpose重音第一音节",
-          "audio": "audio/course/52fae8cccd8d47bf.m4a"
+          "audio": "audio/natural/course/52fae8cccd8d47bf.m4a"
         },
         {
           "en": "Write a first draft.",
           "zh": "写初稿。",
           "tip": "draft /drɑːft/",
-          "audio": "audio/course/9467ec3130744e94.m4a"
+          "audio": "audio/natural/course/9467ec3130744e94.m4a"
         },
         {
           "en": "Check your work with the list.",
           "zh": "按清单检查。",
           "tip": "check /tʃek/",
-          "audio": "audio/course/8e10f4829c612eff.m4a"
+          "audio": "audio/natural/course/8e10f4829c612eff.m4a"
         },
         {
           "en": "Give one strength and one suggestion.",
           "zh": "说一个优点和一个建议。",
           "tip": "suggestion /səˈdʒestʃən/",
-          "audio": "audio/course/833599087d83a0be.m4a"
+          "audio": "audio/natural/course/833599087d83a0be.m4a"
         },
         {
           "en": "Please revise one sentence now.",
           "zh": "现在请修改一句。",
           "tip": "revise /rɪˈvaɪz/",
-          "audio": "audio/course/37aa6a64b2de146e.m4a"
+          "audio": "audio/natural/course/37aa6a64b2de146e.m4a"
         }
       ],
       "question": "下列哪项最能把写作评价变成学习活动？",
@@ -2556,37 +2556,37 @@
           "en": "What stereotype does the first sentence create?",
           "zh": "第一句制造了什么刻板印象？",
           "tip": "stereotype /ˈsteriətaɪp/",
-          "audio": "audio/course/a12a5ed6a2aab69a.m4a"
+          "audio": "audio/natural/course/a12a5ed6a2aab69a.m4a"
         },
         {
           "en": "What fact challenges the stereotype?",
           "zh": "什么事实挑战了这个刻板印象？",
           "tip": "challenge /ˈtʃælɪndʒ/",
-          "audio": "audio/course/b65ab0a9c771050b.m4a"
+          "audio": "audio/natural/course/b65ab0a9c771050b.m4a"
         },
         {
           "en": "How has coffee culture changed?",
           "zh": "咖啡文化如何变化？",
           "tip": "culture /ˈkʌltʃə/",
-          "audio": "audio/course/6e442efe1d7df72b.m4a"
+          "audio": "audio/natural/course/6e442efe1d7df72b.m4a"
         },
         {
           "en": "Look at the arrow on the board.",
           "zh": "看黑板上的箭头。",
           "tip": "arrow /ˈærəʊ/",
-          "audio": "audio/course/7ad6802c5460690f.m4a"
+          "audio": "audio/natural/course/7ad6802c5460690f.m4a"
         },
         {
           "en": "Use evidence from paragraph three.",
           "zh": "使用第三段证据。",
           "tip": "paragraph /ˈpærəɡrɑːf/",
-          "audio": "audio/course/85030a64645c93b5.m4a"
+          "audio": "audio/natural/course/85030a64645c93b5.m4a"
         },
         {
           "en": "The text moves from ... to ...",
           "zh": "文章从……推进到……",
           "tip": "moves from意群",
-          "audio": "audio/course/9fb3e0932faea484.m4a"
+          "audio": "audio/natural/course/9fb3e0932faea484.m4a"
         }
       ],
       "question": "British coffee culture 语篇课的核心板书，哪项最合适？",
@@ -2620,7 +2620,7 @@
         {
           "title": "原文全文（用于当场读题）",
           "text": "Stereotypes might suggest that British people only drink strong tea from fine china cups with their little fingers\nextended or pints of amber lager at their local pub- but the 70 million cups of coffee consumed in the UK each day tell a\ndifferent story.\nA cursory glance down your local high street will prove that we are now a nation of coffee addicts. Commuters\ndown espressos to treat exhaustion at station platforms, and soup-bowl-sized lattes are nursed at countless cafes. We\nhave moved from a nation of tea drinkers and occasional instant coffee drinkers to a nation of coffee lovers and even\ncoffee geeks,says Jeffrey Young, the chairman of the Allegra Foundation food organization behind UK Coffee Week,\nwhich runs from 11 to 17April.\nThe company first marked the occasion in 2011 in order to raise money for clean water and sanitation in coffee-\ngrowing communities around the world, which are often in developing countries. In the past 15 years, chain stores\nincluding Costa and Cafe Nero have occupied every nook and cranny of the high street, familiarizing the British palette\nwith the drink and making it eager to explore more flavours. Chic artisan coffee shops serving beans from around the\nworld have since popped up in their wake, and the UK is now in the midst of what is known as the third wave coffee\nmovement\n校对提醒：最后段palette原稿可能应用palate（味觉）。“70 million cups”“11–17 April”是所给材料中的历史表述，本课只分析材料信息，不把它们宣称为2026年英国实时统计。",
-          "audio": "audio/materials/fe3393d1736bc554.m4a"
+          "audio": "audio/natural/materials/fe3393d1736bc554.m4a"
         }
       ],
       "sourceExcerpt": "…70 million cups of coffee consumed in the UK each day tell a different story. / …third wave coffee movement."
@@ -2672,37 +2672,37 @@
           "en": "Listen and notice the link.",
           "zh": "听并注意连读。",
           "tip": "notice /ˈnəʊtɪs/",
-          "audio": "audio/course/b91e75aad03d8673.m4a"
+          "audio": "audio/natural/course/b91e75aad03d8673.m4a"
         },
         {
           "en": "Say it as one phrase.",
           "zh": "把它作为一个意群说。",
           "tip": "phrase /freɪz/",
-          "audio": "audio/course/c1cfd4f6abf4ed8e.m4a"
+          "audio": "audio/natural/course/c1cfd4f6abf4ed8e.m4a"
         },
         {
           "en": "Does the voice show interest?",
           "zh": "声音表达兴趣吗？",
           "tip": "interest /ˈɪntrəst/",
-          "audio": "audio/course/7c0151503a0b08f9.m4a"
+          "audio": "audio/natural/course/7c0151503a0b08f9.m4a"
         },
         {
           "en": "Try a falling intonation.",
           "zh": "试试降调。",
           "tip": "intonation /ˌɪntəˈneɪʃən/",
-          "audio": "audio/course/623538d4890e5ce0.m4a"
+          "audio": "audio/natural/course/623538d4890e5ce0.m4a"
         },
         {
           "en": "Repeat after me.",
           "zh": "跟我重复。",
           "tip": "repeat /rɪˈpiːt/",
-          "audio": "audio/course/0dd7de7a32b7e253.m4a"
+          "audio": "audio/natural/course/0dd7de7a32b7e253.m4a"
         },
         {
           "en": "Now use it in a new situation.",
           "zh": "现在在新情境中使用。",
           "tip": "situation /ˌsɪtʃuˈeɪʃən/",
-          "audio": "audio/course/f230244814474bbf.m4a"
+          "audio": "audio/natural/course/f230244814474bbf.m4a"
         }
       ],
       "question": "关于语音教学，哪项最能体现“教会学生使用”？",
@@ -2782,37 +2782,37 @@
           "en": "You have twenty minutes to prepare.",
           "zh": "你有20分钟备课。",
           "tip": "prepare /prɪˈpeə/",
-          "audio": "audio/course/cc28e9a738b10f7d.m4a"
+          "audio": "audio/natural/course/cc28e9a738b10f7d.m4a"
         },
         {
           "en": "Please look at the task requirements.",
           "zh": "请看题卡要求。",
           "tip": "requirement /rɪˈkwaɪəmənt/",
-          "audio": "audio/course/ae20487307b2f9bc.m4a"
+          "audio": "audio/natural/course/ae20487307b2f9bc.m4a"
         },
         {
           "en": "What will students be able to do?",
           "zh": "学生学完能做什么？",
           "tip": "be able to",
-          "audio": "audio/course/1762e8ac7a6710fe.m4a"
+          "audio": "audio/natural/course/1762e8ac7a6710fe.m4a"
         },
         {
           "en": "Let’s check the answer together.",
           "zh": "我们一起核对答案。",
           "tip": "together /təˈɡeðə/",
-          "audio": "audio/course/93b6bb4f70925574.m4a"
+          "audio": "audio/natural/course/93b6bb4f70925574.m4a"
         },
         {
           "en": "Your answer is clear, but add one detail.",
           "zh": "你的答案清楚，但加一个细节。",
           "tip": "feedback句型",
-          "audio": "audio/course/883c7ac05f41e7bd.m4a"
+          "audio": "audio/natural/course/883c7ac05f41e7bd.m4a"
         },
         {
           "en": "That brings us to the end of the lesson.",
           "zh": "这就到本节课结尾。",
           "tip": "结尾自然",
-          "audio": "audio/course/ab415c74460beea6.m4a"
+          "audio": "audio/natural/course/ab415c74460beea6.m4a"
         }
       ],
       "question": "完整试讲后，复盘最先看哪三项？",
@@ -2884,37 +2884,37 @@
           "en": "First, read the requirements.",
           "zh": "第一步，读题卡要求。",
           "tip": "requirements复数",
-          "audio": "audio/course/6940d752caa415cc.m4a"
+          "audio": "audio/natural/course/6940d752caa415cc.m4a"
         },
         {
           "en": "Circle the key teaching point.",
           "zh": "圈出核心教学点。",
           "tip": "teaching point",
-          "audio": "audio/course/0a6f852d3f7f2557.m4a"
+          "audio": "audio/natural/course/0a6f852d3f7f2557.m4a"
         },
         {
           "en": "Give students a chance to use English.",
           "zh": "给学生使用英语的机会。",
           "tip": "chance",
-          "audio": "audio/course/435001c5d6beb192.m4a"
+          "audio": "audio/natural/course/435001c5d6beb192.m4a"
         },
         {
           "en": "Please support your answer with evidence.",
           "zh": "请用证据支持答案。",
           "tip": "support /səˈpɔːt/",
-          "audio": "audio/course/cd2973a06d69096d.m4a"
+          "audio": "audio/natural/course/cd2973a06d69096d.m4a"
         },
         {
           "en": "I will improve this part next time.",
           "zh": "下次我会改进这一部分。",
           "tip": "improve /ɪmˈpruːv/",
-          "audio": "audio/course/4183176019273ca5.m4a"
+          "audio": "audio/natural/course/4183176019273ca5.m4a"
         },
         {
           "en": "Thank you for your answer.",
           "zh": "谢谢你的回答。",
           "tip": "自然反馈",
-          "audio": "audio/course/a16f210e7e208aa1.m4a"
+          "audio": "audio/natural/course/a16f210e7e208aa1.m4a"
         }
       ],
       "question": "考前最后一次抽取练习，下面哪项最值得保留？",
@@ -2974,13 +2974,13 @@
           "en": "Which sentence supports your answer?",
           "zh": "哪句话支持答案？",
           "tip": "",
-          "audio": "audio/course/fbac3b8493f21c32.m4a"
+          "audio": "audio/natural/course/fbac3b8493f21c32.m4a"
         },
         {
           "en": "I would check whether students can use the language in a new situation.",
           "zh": "检查学生能否迁移使用。",
           "tip": "",
-          "audio": "audio/course/140acf0fce05ab97.m4a"
+          "audio": "audio/natural/course/140acf0fce05ab97.m4a"
         }
       ],
       "question": "现在最合理的复习方式是？",
@@ -3043,25 +3043,25 @@
           "en": "What was the problem?",
           "zh": "问题具体是什么？",
           "tip": "",
-          "audio": "audio/course/9a0cc634d2a0b8c7.m4a"
+          "audio": "audio/natural/course/9a0cc634d2a0b8c7.m4a"
         },
         {
           "en": "The clause explains the content of the decision.",
           "zh": "从句解释决定的内容。",
           "tip": "",
-          "audio": "audio/course/e6f9e09b3c08f171.m4a"
+          "audio": "audio/natural/course/e6f9e09b3c08f171.m4a"
         },
         {
           "en": "Does the clause have a complete structure?",
           "zh": "从句结构完整吗？",
           "tip": "",
-          "audio": "audio/course/51b8a54c7b0eacf3.m4a"
+          "audio": "audio/natural/course/51b8a54c7b0eacf3.m4a"
         },
         {
           "en": "Our group made the decision that we would start a reading club.",
           "zh": "我们组决定开阅读俱乐部。",
           "tip": "",
-          "audio": "audio/course/b3dfe038cc1a7d9f.m4a"
+          "audio": "audio/natural/course/b3dfe038cc1a7d9f.m4a"
         }
       ],
       "question": "The news that he reported surprised us. 本例that的作用是？",
@@ -3124,25 +3124,25 @@
           "en": "Who are you writing for?",
           "zh": "你写给谁看？",
           "tip": "",
-          "audio": "audio/course/1dc31cb883a3786c.m4a"
+          "audio": "audio/natural/course/1dc31cb883a3786c.m4a"
         },
         {
           "en": "Organize your ideas before you write.",
           "zh": "先组织观点再写。",
           "tip": "",
-          "audio": "audio/course/c3b4b9b1540b68b2.m4a"
+          "audio": "audio/natural/course/c3b4b9b1540b68b2.m4a"
         },
         {
           "en": "Check the content, organization, and language.",
           "zh": "检查内容、组织和语言。",
           "tip": "",
-          "audio": "audio/course/0d42ef935d6c558c.m4a"
+          "audio": "audio/natural/course/0d42ef935d6c558c.m4a"
         },
         {
           "en": "You have included the main places. Now add one reason for your recommendation.",
           "zh": "已写主要地点，现在加推荐理由。",
           "tip": "",
-          "audio": "audio/course/357964c09beffddb.m4a"
+          "audio": "audio/natural/course/357964c09beffddb.m4a"
         }
       ],
       "question": "哪个活动体现了指导仿写？",
@@ -3205,25 +3205,25 @@
           "en": "Listen to the sentence as a whole first.",
           "zh": "先听完整句。",
           "tip": "",
-          "audio": "audio/course/ffdc9728bff4d9e6.m4a"
+          "audio": "audio/natural/course/ffdc9728bff4d9e6.m4a"
         },
         {
           "en": "Keep words that belong together in one group.",
           "zh": "相关词放在同一意群。",
           "tip": "",
-          "audio": "audio/course/44774be603a2be95.m4a"
+          "audio": "audio/natural/course/44774be603a2be95.m4a"
         },
         {
           "en": "Where would you make a short pause?",
           "zh": "哪里作短停？",
           "tip": "",
-          "audio": "audio/course/9a88b6b509a24181.m4a"
+          "audio": "audio/natural/course/9a88b6b509a24181.m4a"
         },
         {
           "en": "Explain one choice and read the sentence again.",
           "zh": "解释一处划分，再读句子。",
           "tip": "",
-          "audio": "audio/course/4a680da722004cc3.m4a"
+          "audio": "audio/natural/course/4a680da722004cc3.m4a"
         }
       ],
       "question": "Which grouping is more sensible?",
@@ -3282,19 +3282,19 @@
           "en": "I spent too long on the introduction.",
           "zh": "导入用了太长时间。",
           "tip": "",
-          "audio": "audio/course/f5ba4d111d16a6b8.m4a"
+          "audio": "audio/natural/course/f5ba4d111d16a6b8.m4a"
         },
         {
           "en": "Next time, I would leave more time for students to practise.",
           "zh": "下次留更多时间给学生练习。",
           "tip": "",
-          "audio": "audio/course/4e47e96aa20abad3.m4a"
+          "audio": "audio/natural/course/4e47e96aa20abad3.m4a"
         },
         {
           "en": "I need to check whether students understand the task.",
           "zh": "需要检查学生是否理解任务。",
           "tip": "",
-          "audio": "audio/course/3322347e01596fa3.m4a"
+          "audio": "audio/natural/course/3322347e01596fa3.m4a"
         }
       ],
       "question": "哪条反思最具体？",
@@ -3353,25 +3353,25 @@
           "en": "Let me correct that.",
           "zh": "更正一下。",
           "tip": "",
-          "audio": "audio/course/3d912fb4336e92b0.m4a"
+          "audio": "audio/natural/course/3d912fb4336e92b0.m4a"
         },
         {
           "en": "Could you please repeat the question?",
           "zh": "请重复问题好吗？",
           "tip": "",
-          "audio": "audio/course/9ee5eec9606f1ef9.m4a"
+          "audio": "audio/natural/course/9ee5eec9606f1ef9.m4a"
         },
         {
           "en": "Let us look at this example.",
           "zh": "看这个例子。",
           "tip": "",
-          "audio": "audio/course/1a083854d07b4cd6.m4a"
+          "audio": "audio/natural/course/1a083854d07b4cd6.m4a"
         },
         {
           "en": "Thank you. That is the end of my lesson.",
           "zh": "谢谢，试讲结束。",
           "tip": "",
-          "audio": "audio/course/eaca57cf120dba19.m4a"
+          "audio": "audio/natural/course/eaca57cf120dba19.m4a"
         }
       ],
       "question": "考前最后仍有一个常用词读不稳，怎样做最合理？",
