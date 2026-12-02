@@ -124,7 +124,7 @@
     if (!('serviceWorker' in navigator) || !window.isSecureContext) { updateOfflineText('当前打开方式不支持离线安装；公开 HTTPS 网站首次联网打开后才能保存离线课程。'); return; }
     navigator.serviceWorker.addEventListener('message', event => {
       const data = event.data || {};
-      if (data.type === 'CORE_READY') updateOfflineText('课程、英文资料文字和课程示范音频已保存，可离线打开。');
+      if (data.type === 'CORE_READY') updateOfflineText('课程和英文资料文字已保存。要离线听全部音频，请点击下方保存按钮。');
       if (data.type === 'READER_PROGRESS' || data.type === 'READER_DONE') {
         readerDownloadText = `跟读音频已保存 ${data.done}/${data.total} 段${data.failed ? `，${data.failed} 段可重试` : ''}`;
         $$('.reader-download-status').forEach(node => { node.textContent = readerDownloadText; });

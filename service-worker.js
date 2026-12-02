@@ -1,20 +1,18 @@
 'use strict';
-const VERSION = 'hset-offline-20261202-study';
+const VERSION = 'hset-offline-20261202-study2';
 const CORE = `${VERSION}-core`;
 const MATERIALS = 'hset-offline-materials-v1';
 const READER_AUDIO = `${VERSION}-audio`;
+const COURSE_AUDIO = 'hset-offline-course-audio-v1';
 const CORE_ASSETS = ['./', './index.html', './styles.css', './app.js', './source-data.js', './study-data.js', './reader-data.js', './audio/reader/index.js', './audio/reader/words.js', './audio/reader/course.js', './audio/reader/files.json', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './offline-materials.json', './offline-core.json'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CORE);
   const refresh = path => new Request(new URL(path, self.registration.scope), { cache: 'reload' });
   await cache.addAll(CORE_ASSETS.map(refresh));
-  const manifest = await (await fetch('./offline-core.json', {cache:'no-store'})).json();
-  const additional = Array.isArray(manifest.files) ? manifest.files.map(item => typeof item === 'string' ? item : item.url) : [];
-  await cache.addAll(additional.map(refresh));
   self.skipWaiting();
 })()));
 self.addEventListener('activate', event => event.waitUntil((async () => {
-  for (const key of await caches.keys()) if (key.startsWith('hset-offline-') && ![CORE, MATERIALS, READER_AUDIO].includes(key)) await caches.delete(key);
+  for (const key of await caches.keys()) if (key.startsWith('hset-offline-') && ![CORE, MATERIALS, READER_AUDIO, COURSE_AUDIO].includes(key)) await caches.delete(key);
   await self.clients.claim();
   const clients = await self.clients.matchAll();
   clients.forEach(client => client.postMessage({type:'CORE_READY'}));
@@ -47,6 +45,8 @@ self.addEventListener('fetch', event => {
     const range = event.request.headers.get('Range');
     url.hash = '';
     const readerTrack = /\/audio\/reader\/.+\.m4a$/.test(url.pathname);
+    const courseTrack = /\/audio\/natural\/.+\.m4a$/.test(url.pathname);
+    const audioCache = readerTrack ? READER_AUDIO : courseTrack ? COURSE_AUDIO : '';
     if (event.request.mode === 'navigate') {
       try {
         const live = await fetch(event.request, {cache:'no-cache'});
@@ -56,9 +56,9 @@ self.addEventListener('fetch', event => {
     const cached = await caches.match(url.href, {ignoreSearch: true});
     if (cached) return range ? readCachedRange(cached, range) : cached;
     try {
-      const response = await fetch(readerTrack ? url.href : event.request);
-      if (readerTrack && response.ok) {
-        try { await (await caches.open(READER_AUDIO)).put(url.href, response.clone()); }
+      const response = await fetch(audioCache ? url.href : event.request);
+      if (audioCache && response.ok) {
+        try { await (await caches.open(audioCache)).put(url.href, response.clone()); }
         catch (_) { /* Audio can still play if device storage is full. */ }
         return range ? readCachedRange(response, range) : response;
       }
@@ -75,7 +75,10 @@ self.addEventListener('fetch', event => {
 });
 self.addEventListener('message', event => {
   const source = event.source;
-  if (event.data?.type === 'STATUS') source?.postMessage({type:'CORE_READY'});
+  if (event.data?.type === 'STATUS') {
+    source?.postMessage({type:'CORE_READY'});
+    event.waitUntil(saveCourseAudio());
+  }
   const reader = event.data?.type === 'CACHE_READER';
   if (!reader && event.data?.type !== 'CACHE_MATERIALS') return;
   event.waitUntil((async () => {
@@ -83,14 +86,20 @@ self.addEventListener('message', event => {
     const manifestUrl = reader ? './audio/reader/files.json' : './offline-materials.json';
     const manifestResponse = await caches.match(manifestUrl) || await fetch(manifestUrl);
     const manifest = await manifestResponse.json();
+    if (reader) {
+      const course = await (await caches.match('./offline-core.json')).json();
+      manifest.files.push(...course.files);
+      manifest.bytes += course.files.reduce((sum, item) => sum + (item.bytes || 0), 0);
+    }
     const prefix = reader ? 'READER' : 'MATERIAL';
     let done = 0; let bytes = 0; let failed = 0;
     for (const item of manifest.files) {
       try {
-        if (!await cache.match(item.url)) {
+        const destination = item.url.startsWith('audio/natural/') ? await caches.open(COURSE_AUDIO) : cache;
+        if (!await destination.match(item.url)) {
           const response = await fetch(item.url);
           if (!response.ok) throw new Error(String(response.status));
-          await cache.put(item.url, response);
+          await destination.put(item.url, response);
         }
         done++; bytes += item.bytes;
       } catch (_) { failed++; }
@@ -99,3 +108,22 @@ self.addEventListener('message', event => {
     source?.postMessage({type:`${prefix}_DONE`,done,total:manifest.files.length,bytes,totalBytes:manifest.bytes,failed});
   })());
 });
+let courseAudioDownload;
+function saveCourseAudio() {
+  if (!courseAudioDownload) courseAudioDownload = (async () => {
+    const cache = await caches.open(COURSE_AUDIO);
+    const manifest = await (await caches.match('./offline-core.json')).json();
+    const queue = [...manifest.files];
+    await Promise.all(Array.from({length: 4}, async () => {
+      while (queue.length) {
+        const item = queue.shift();
+        try {
+          if (await cache.match(item.url)) continue;
+          const response = await fetch(item.url);
+          if (response.ok) await cache.put(item.url, response);
+        } catch (_) { /* Available tracks remain usable and missing ones can be retried. */ }
+      }
+    }));
+  })().catch(() => {}).finally(() => { courseAudioDownload = null; });
+  return courseAudioDownload;
+}
