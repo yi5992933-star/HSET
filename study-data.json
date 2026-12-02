@@ -1,21 +1,22 @@
 {
   "overview": {
-    "title": "今天学什么",
-    "subtitle": "材料已经拆解成学习卡。按顺序看讲解、听英语、做练习，提交答案后点击下一节。",
+    "title": "12月2日起：四天完成八课型与结构化",
+    "subtitle": "每天六项不同任务：学具体材料、开口试讲、做结构化与答辩，再按间隔闭卷复测。",
     "examTime": "12月6日 7:30（你提供的时间；进入候考室时段以准考证为准）",
-    "availableHours": "每天4至5小时，共21小时30分。",
-    "notice": "12月1日4小时、2日4小时、3日4小时30分、4日5小时、5日4小时。任务内含复习和实操；休息另计。",
+    "availableHours": "12月2日至5日每天240分钟，剩余必做16小时；12月1日作为基础存档保留。",
+    "notice": "不假设你已学过12月1日。今天从流程与审题开始，随后练阅读、语法、词汇及结构化。每天240分钟为净学习时间；休息另计，最后两天不靠熬夜加新材料。",
     "notes": [
-      "课程依据你提供的材料整合，原稿错误在讲解中辨析；练习采用已有题卡及配套教学设计。",
-      "原文件全部放在资料备查。日常学习按课程进行，无需自行挑文件。",
-      "7:30的具体含义以准考证进入候考室时间为准；备课20分钟，面试约5＋10＋5分钟。"
+      "每天都含独立的结构化任务，不用结构化的题量去替代英语试讲。结构化与答辩按八维评分综合评定，没有另行固定官方百分比。",
+      "八课型覆盖阅读、词汇、语法、听力、口语、写作、语篇和语音；功能表达另在口语/语法运用任务里训练。",
+      "原30张卡和已有英语音频全部保留；日常从当前日期的6项任务开始，昨日基础卡为补课存档，不必倒回读完整资料夹。",
+      "7:30的具体含义和进入候考室安排按本人准考证核对；备课20分钟与约5＋10＋5面试分开。"
     ],
     "spacedReview": [
-      "每块新内容结束：合上材料，用1至2分钟说出流程／规则／关键句，立即纠正。",
-      "当天稍后：不看稿再讲一遍关键段；次日先闭卷抽查，再看原稿补缺。",
-      "隔2至3天：换材料做迁移；考前一天用完整模拟再检验。",
-      "能顺利复述的内容缩短复习；卡住、读错、讲错的内容进入次日错词错句清单。不要只重看或连续机械听十遍。",
-      "这是根据间隔效应和提取练习设计的实用安排，并非每个人都遵循同一条遗忘曲线或固定遗忘百分比。"
+      "关键点学习约10分钟后，先离开原答案做另一项任务，再闭卷说规则、例句或处理行动；每次只抽2—4个代表问题。",
+      "当天最后一节做混合回忆，优先找不出来、读不稳、讲错的内容；次日第一节先提取再看答案。",
+      "12月2日所学在12月5日做真正间隔3天的提取；12月3—4日内容在考前可行的2天/1天点复测，不伪称都完成了3天。",
+      "所有复测计入每日240分钟，抽错项而非每次把所有问题重做。能稳定提取就减少重复，把时间用于陌生题卡迁移。",
+      "本安排依据间隔学习与提取练习，不声称每个人按同一固定遗忘百分比变化。"
     ],
     "rubric": [
       {
@@ -86,76 +87,20 @@
         "detail": "围绕教学内容、设计或表现追问；听清语言要求，具体解释与反思。"
       }
     ],
-    "kicker": "12月1日至5日"
+    "kicker": "12月2日至5日 · 4天 × 每天4小时"
   },
   "days": [
     {
-      "id": "day1",
-      "date": "2026-12-01",
-      "title": "从零入门 讲成一节阅读课",
-      "totalMinutes": 240,
-      "blocks": [
-        {
-          "title": "先看题卡 教对内容",
-          "minutes": 20,
-          "task": "看见一篇文章，先看“基本要求”。这张题卡主要教连读，不是把故事当阅读课讲完。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l1"
-          ]
-        },
-        {
-          "title": "把12句课堂英语练到能用",
-          "minutes": 35,
-          "task": "课堂英语是你组织活动的工具，像交通指示牌：让学生知道去哪里、做什么、交什么结果。短而准确的指令比长篇欢迎词有用。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l2"
-          ]
-        },
-        {
-          "title": "阅读课 读懂 卧虎藏龙 的教学主线",
-          "minutes": 60,
-          "task": "这两处分别承载作者评价和动作描写。阅读教学要让学生据此解释观点，并会在语境中使用词汇。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l3"
-          ]
-        },
-        {
-          "title": "两轮试讲 让阅读课真的讲得出来",
-          "minutes": 70,
-          "task": "教案是路线图，开口试讲才是走路。先走一遍才能发现卡词、绕路和漏站；一直抄地图不会自动会走。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l4"
-          ]
-        },
-        {
-          "title": "结构化 四种情境用具体行动回答",
-          "minutes": 35,
-          "task": "结构化像值班老师现场处理事：先处理眼前最需要做的事，再了解原因，再改进跟进。每题矛盾不同，不能拿同一段大道理到处套。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l5"
-          ]
-        },
-        {
-          "title": "当天闭卷回忆 明天只复习卡点",
-          "minutes": 20,
-          "task": "复习像查消防通道：要亲自走一下，才知道哪处堵住。看稿觉得熟，不能证明合上后说得出。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
-          "lessonIds": [
-            "d1-l6"
-          ]
-        }
-      ],
-      "review": "今天末次闭卷回忆；12月2日、4日、5日会安排复现。",
-      "shortTitle": "4小时 · 6节"
-    },
-    {
+      "id": "day2",
       "date": "2026-12-02",
-      "title": "语法与词汇 让讲解有内容",
+      "title": "从零进入：阅读、语法、词汇＋结构化",
+      "coverage": [
+        "阅读",
+        "语法",
+        "词汇",
+        "结构化",
+        "答辩"
+      ],
       "lessonIds": [
         "d2-l1",
         "d2-l2",
@@ -166,254 +111,533 @@
       ],
       "blocks": [
         {
+          "id": "day2-block1",
+          "title": "从零进场：考试流程、审题与一节阅读课",
           "minutes": 30,
-          "title": "闭卷找回昨天的阅读课",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "分清题卡任务，并写阅读主旨题与证据题各1道及答案。",
+          "doneCriteria": "闭卷说对20＋5/10/5；1分钟说明PWP具体任务；四条指令至少3条可独立说。",
           "lessonIds": [
             "d2-l1"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
-          "minutes": 35,
+          "id": "day2-block2",
           "title": "把定语从句讲明白",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "minutes": 35,
+          "task": "完成3组规则判断、填空纠错与社团介绍；规范who/which/that例句。",
+          "doneCriteria": "四道基础题说明依据；两句独立表达无重复主语；人/物选择仅用于本次限定性例句。",
           "lessonIds": [
             "d2-l2"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
-          "minutes": 45,
+          "id": "day2-block3",
           "title": "语法题卡限时试讲一轮",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "minutes": 45,
+          "task": "20分钟备课＋10分钟语法试讲＋15分钟回听、重讲、答辩。",
+          "doneCriteria": "有实际10分钟录音、板书、具体纠错与独立应用；不朗读who that并列错误。",
           "lessonIds": [
             "d2-l3"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
-          "minutes": 30,
+          "id": "day2-block4",
           "title": "在影评语境里教会四个词",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "minutes": 30,
+          "task": "在影评语境解释4词，做语境判断并口头推荐电影。",
+          "doneCriteria": "四词词义搭配正确；至少两词用于有理由的推荐；不把moving误解为在移动。",
           "lessonIds": [
             "d2-l4"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
-          "minutes": 45,
+          "id": "day2-block5",
           "title": "阅读题里落实词汇教学",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "minutes": 45,
+          "task": "用第28页做20分钟备课＋10分钟阅读试讲＋15分钟纠错。",
+          "doneCriteria": "阅读主旨/态度/依据及重点词教学齐全，板书支持任务。",
           "lessonIds": [
             "d2-l5"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
+          "id": "day2-block6",
+          "title": "结构化55分钟：六题口答＋三问答辩＋晚间复习",
           "minutes": 55,
-          "title": "结构化应对与真实答辩",
-          "task": "按本节已给材料和分段时间完成理解、开口与自测；先作答再核对，不另选文件。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "六题各思考30秒＋答约90秒；三题重答，三问英语答辩，晚间闭卷复习。",
+          "doneCriteria": "6题均有独立口答；3题能指出并改正缺失行动；答辩能引用本节真实设计。",
           "lessonIds": [
             "d2-l6"
-          ]
+          ],
+          "category": "结构化与答辩"
         }
       ],
-      "review": "先闭卷提取12月1日阅读课；今天的语法、词汇和结构化错项在12月3日开头、12月5日混合模拟再次提取。复习计入每日240分钟。",
-      "id": "day2",
       "totalMinutes": 240,
-      "shortTitle": "4小时 · 6节"
+      "shortTitle": "4小时 · 6节",
+      "review": "每节在约10分钟后短测；当天最后一节闭卷回收；次日先提取再核对。12月2日内容在12月5日做3天提取；较晚内容在考前可行时点复测，不假称满3天。",
+      "readyPractice": [
+        {
+          "id": "day2-ready-1",
+          "title": "第22页：定语从句规范例句",
+          "lessonId": "d2-l2",
+          "minutes": 7,
+          "includedInLesson": true,
+          "instruction": "圈先行词、从句和从句主语；用两句介绍英语社团。",
+          "material": "The boys who are playing football are from Class One.",
+          "questions": [
+            {
+              "id": "d2-l2-practice-1",
+              "prompt": "标出The boys who are playing football are from Class One.的先行词、从句与从句主语。",
+              "answer": "先行词boys；从句who are playing football；who指boys并作从句主语。不能再加they。"
+            },
+            {
+              "id": "d2-l2-practice-2",
+              "prompt": "填空并解释：The girl ___ is carrying a camera is my sister. / This is a film ___ makes me think.",
+              "answer": "who/that；which/that。均是本次训练的限定性从句，关系词作主语；实际句子只选一个关系词。"
+            }
+          ],
+          "output": "四道基础题说明依据；两句独立表达无重复主语；人/物选择仅用于本次限定性例句。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        },
+        {
+          "id": "day2-ready-2",
+          "title": "第28页：影评词义与证据",
+          "lessonId": "d2-l4",
+          "minutes": 6,
+          "includedInLesson": true,
+          "instruction": "解释两词怎样支持作者评价，再推荐一部影片。",
+          "material": "The result is a masterpiece. His romantic scenes with Yu Xiulian are very moving.",
+          "questions": [
+            {
+              "id": "d2-l4-practice-1",
+              "prompt": "从masterpiece/leap/graceful/moving选词：The speech brought tears to my eyes. It was very ___. / The dancers made ___ movements.",
+              "answer": "moving；graceful。tears指情感效果；movements指动作的优美，不是只凭中文对号。"
+            },
+            {
+              "id": "d2-l4-practice-2",
+              "prompt": "Is every enjoyable film a masterpiece? 用英语说明两者程度差异。",
+              "answer": "No. Enjoyable means pleasant to watch, but masterpiece is a much stronger judgment about quality。"
+            }
+          ],
+          "output": "四词词义搭配正确；至少两词用于有理由的推荐；不把moving误解为在移动。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        }
+      ]
     },
     {
       "id": "day3",
       "date": "2026-12-03",
-      "title": "听力、口语与功能语言",
-      "totalMinutes": 270,
+      "title": "听力、口语、功能表达＋结构化",
+      "coverage": [
+        "听力",
+        "口语",
+        "功能语言",
+        "结构化",
+        "答辩",
+        "全流程模拟"
+      ],
+      "lessonIds": [
+        "d3-l1",
+        "d3-l2",
+        "d3-l3",
+        "d3-l4",
+        "d3-l5",
+        "d3-l6"
+      ],
       "blocks": [
         {
+          "id": "day3-block1",
+          "title": "隔日闭卷：阅读、定语从句、词汇与课堂指令",
+          "minutes": 25,
+          "task": "闭卷找回昨日PWP、关系词与4条指令，再分清听力/口语终点。",
+          "doneCriteria": "先答后查；列出不超过3项需补问题，并能立即重答。",
           "lessonIds": [
             "d3-l1"
           ],
-          "minutes": 30,
-          "title": "隔日提取：先回忆旧课，再分清听力与口语",
-          "task": "闭卷复习阅读/功能句三题，核对后口头分清听力与口语终点，完成6句点读与脱稿复述。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day3-block2",
+          "title": "听力40分钟：Mrs Chen关键信息与证据",
+          "minutes": 40,
+          "task": "用Mrs Chen做两轮听取任务和证据表；设计听后两句评价。",
+          "doneCriteria": "特点—证据—效果至少填3项；解释并纠正must/most。",
           "lessonIds": [
             "d3-l2"
           ],
-          "minutes": 50,
-          "title": "听力课：用 Mrs Chen 练“关键信息表”",
-          "task": "用第49页Mrs Chen材料完成Character/Evidence/Attitude三栏和答案核对。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day3-block3",
+          "title": "口语40分钟：英美词汇与旅行信息差",
+          "minutes": 40,
+          "task": "五组英美词配对；伦敦/纽约角色信息差两轮；报告与反馈。",
+          "doneCriteria": "有交换角色的两轮口答，问得出信息，能用具体标准评价。",
           "lessonIds": [
             "d3-l3"
           ],
-          "minutes": 50,
-          "title": "口语课：英美词汇差异，练旅游信息沟通",
-          "task": "用第16页英美英语全文配词汇，完成伦敦和纽约两张角色卡，交换角色并脱稿报告。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day3-block4",
+          "title": "功能表达35分钟：请求、许可与得体拒绝",
+          "minutes": 35,
+          "task": "辨请求与许可，完成电脑借用和图书馆两组角色任务。",
+          "doneCriteria": "May/Can I与Could you角色正确；拒绝有理由和替代安排。",
           "lessonIds": [
             "d3-l4"
           ],
-          "minutes": 50,
-          "title": "功能语言：把第46页语法对话改成可用的请求活动",
-          "task": "用第46页对话的May I/Can I/Could you please做配对、情境卡和自由输出。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day3-block5",
+          "title": "全流程55分钟：听力试讲＋结构化＋答辩",
+          "minutes": 55,
+          "task": "20＋5＋10＋5全流程，另15分钟回听与闭卷提取。",
+          "doneCriteria": "两遍听力目标不同；有信息表答案、证据评价、板书和听后输出。",
           "lessonIds": [
             "d3-l5"
           ],
-          "minutes": 40,
-          "title": "听力整课模拟：Mrs Chen 关键信息与证据",
-          "task": "固定用Mrs Chen第49页，20分钟备课＋10分钟连续试讲＋10分钟回看，完成信息表与证据评价。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day3-block6",
+          "title": "结构化45分钟：六题实答＋旧题复现＋三问答辩",
+          "minutes": 45,
+          "task": "六题新情境口答＋两道旧题复答＋三问英语答辩，最后回忆当天语言。",
+          "doneCriteria": "安全题先求助与保护；沟通题落实行动；答辩对应表格和信息差。",
           "lessonIds": [
             "d3-l6"
           ],
-          "minutes": 50,
-          "title": "结构化与答辩：用“先处理—再沟通—后反思”说清楚",
-          "task": "练课堂突发题60—90秒；再回答Why did you choose group discussion?并回听。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "结构化与答辩"
         }
       ],
-      "shortTitle": "4小时30分 · 6节"
+      "totalMinutes": 240,
+      "shortTitle": "4小时 · 6节",
+      "review": "每节在约10分钟后短测；当天最后一节闭卷回收；次日先提取再核对。12月2日内容在12月5日做3天提取；较晚内容在考前可行时点复测，不假称满3天。",
+      "readyPractice": [
+        {
+          "id": "day3-ready-1",
+          "title": "第49页：Mrs Chen信息表",
+          "lessonId": "d3-l2",
+          "minutes": 9,
+          "includedInLesson": true,
+          "instruction": "将特点、证据、效果分别填入表格，并给一句评价。",
+          "material": "Some students are always on time for her lessons; her teaching is organized and clear.",
+          "questions": [
+            {
+              "id": "d3-l2-practice-1",
+              "prompt": "第一次听只答：Who is described and what is she like? 第二次听填表：strict/organized and clear各对应哪条材料证据或效果？",
+              "answer": "Mrs Chen；strict and serious，但多数学生appreciate her。strict→迟到学生在她课上准时；organized and clear→解释实验清楚，my work is improving。不能把听力第二遍仍设成同一个泛问。"
+            },
+            {
+              "id": "d3-l2-practice-2",
+              "prompt": "Do all students dislike Mrs Chen? 给一句材料依据。原稿must of us应怎样处理？",
+              "answer": "No. Some do not like her, but most appreciate her。原稿must of us为语义不通处，教学规范示范应为most of us；不把错词背进课堂。"
+            }
+          ],
+          "output": "特点—证据—效果至少填3项；解释并纠正must/most。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        },
+        {
+          "id": "day3-ready-2",
+          "title": "第16页：英美词与旅行问答",
+          "lessonId": "d3-l3",
+          "minutes": 9,
+          "includedInLesson": true,
+          "instruction": "做伦敦与纽约两轮角色问答，交换角色再报告。",
+          "material": "underground / subway; motorway / freeway; petrol / gas",
+          "questions": [
+            {
+              "id": "d3-l3-practice-1",
+              "prompt": "配对英国词与美国词：car, motorway, petrol, underground, taxi。",
+              "answer": "automobile, freeway, gas, subway, cab（按材料配对；现实用法可能交叉，不说成另一地区绝不会使用）。"
+            },
+            {
+              "id": "d3-l3-practice-2",
+              "prompt": "A要在London乘地铁去博物馆；B掌握underground与购票信息。换到New York再用subway/cab。设计两句问答且给出信息差。",
+              "answer": "A: How can I get to the museum? B: You can take the underground. 再加入确有必要询问的一条信息，如站点或票务；不得捏造实际路线，可在角色卡写课堂虚构站名。"
+            }
+          ],
+          "output": "有交换角色的两轮口答，问得出信息，能用具体标准评价。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        }
+      ]
     },
     {
       "id": "day4",
       "date": "2026-12-04",
-      "title": "写作、语篇、语音与综合彩排",
-      "totalMinutes": 300,
+      "title": "写作、语篇、语音＋结构化",
+      "coverage": [
+        "写作",
+        "语篇",
+        "语音",
+        "结构化",
+        "答辩",
+        "全流程模拟"
+      ],
+      "lessonIds": [
+        "d4-l1",
+        "d4-l2",
+        "d4-l3",
+        "d4-l4",
+        "d4-l5",
+        "d4-l6"
+      ],
       "blocks": [
         {
+          "id": "day4-block1",
+          "title": "写作入门25分钟：读懂GOOD NEWS并回忆昨日",
+          "minutes": 25,
+          "task": "先复习昨日三点，再核对GOOD NEWS四要素、年龄和频率。",
+          "doneCriteria": "说对under12与every Saturday；不捏造原题未给的信息。",
           "lessonIds": [
             "d4-l1"
           ],
-          "minutes": 30,
-          "title": "写作课：GOOD NEWS 的体裁与信息转化",
-          "task": "先闭卷回忆昨日三题，再把GOOD NEWS四项信息改成通知，完成under12/every Saturday两道辨析。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day4-block2",
+          "title": "写作40分钟：PWP、通知成稿与修改",
+          "minutes": 40,
+          "task": "写45—65词改编通知，按三维评价修改，10分钟展示写作过程。",
+          "doneCriteria": "有原稿和修改稿；反馈包含一项有依据优点、一项立即可改建议。",
           "lessonIds": [
             "d4-l2"
           ],
-          "minutes": 60,
-          "title": "写作课：把真实写作活动做成 PWP",
-          "task": "用PWP压缩演示写作活动，完成自评、互评和立即修改。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day4-block3",
+          "title": "语篇45分钟：coffee文章的组织与作用",
+          "minutes": 45,
+          "task": "解释coffee三段的功能关系，画结构并10分钟全英演示。",
+          "doneCriteria": "有结构图与两个证据问题；四功能节点不误说成四段；不逐句翻译代替语篇。",
           "lessonIds": [
             "d4-l3"
           ],
-          "minutes": 60,
-          "title": "语篇课：用 British coffee culture 教段落关系",
-          "task": "用第3页文章做段落关系板书和三个证据问题，全英开口。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day4-block4",
+          "title": "语音50分钟：连读、语调与迁移",
+          "minutes": 50,
+          "task": "辨两组连读，录兴趣/冷淡两版，10分钟语音段并用新句迁移。",
+          "doneCriteria": "有可听的对比示范；辨认、模仿、迁移都出现；不是只报规则名。",
           "lessonIds": [
             "d4-l4"
           ],
-          "minutes": 60,
-          "title": "语音课：连读与语调都要让学生听见、说出",
-          "task": "用第2页和第35页材料示范、辨认、模仿、迁移，录音对比。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day4-block5",
+          "title": "完整45分钟：写作题卡彩排与五维检查",
+          "minutes": 45,
+          "task": "第39页写作：20分钟备课＋5规定问题＋10试讲＋5答辩＋5反馈。",
+          "doneCriteria": "朗读、板书、体裁结构、写作练习、评价修改逐项有证据。",
           "lessonIds": [
             "d4-l5"
           ],
-          "minutes": 60,
-          "title": "综合模拟：20分钟备课＋10分钟高中英语试讲",
-          "task": "固定用GOOD NEWS，20分钟备课＋10分钟试讲＋10分钟回看＋10分钟修正＋5分钟答辩＋5分钟列复测项。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "课程与实操"
         },
         {
+          "id": "day4-block6",
+          "title": "结构化35分钟：六题实答＋两题重答＋晚间复习",
+          "minutes": 35,
+          "task": "六道结构化口答，最弱两题重答；两问答辩和晚间混合回忆。",
+          "doneCriteria": "六题均实答；保护学生、具体评价、活动组织有区别，不能一套话答所有题。",
           "lessonIds": [
             "d4-l6"
           ],
-          "minutes": 30,
-          "title": "考前回收：错词、题卡、评分动作一次提取",
-          "task": "闭卷说流程、读5个错词、圈一张题卡四类要求，安排12月5日模拟和休息。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。"
+          "category": "结构化与答辩"
         }
       ],
-      "shortTitle": "5小时 · 6节"
+      "totalMinutes": 240,
+      "shortTitle": "4小时 · 6节",
+      "review": "每节在约10分钟后短测；当天最后一节闭卷回收；次日先提取再核对。12月2日内容在12月5日做3天提取；较晚内容在考前可行时点复测，不假称满3天。",
+      "readyPractice": [
+        {
+          "id": "day4-ready-1",
+          "title": "第39页：通知与修改",
+          "lessonId": "d4-l2",
+          "minutes": 12,
+          "includedInLesson": true,
+          "instruction": "先不添新事实还原信息；再按课堂改编条件写英语角通知并修改。",
+          "material": "GOOD NEWS! Swimming Competitions / Red Lake / 11:30 every Saturday / Children under 12",
+          "questions": [
+            {
+              "id": "d4-l2-practice-1",
+              "prompt": "为本校英语角写45—65词通知，课堂改编条件：周五16:30、school library、高中学生；含活动和参与指令。",
+              "answer": "课程改编范例：Good news! Our English Corner will take place in the school library at 4:30 p.m. this Friday. All senior high school students are welcome. We will share school stories and practise asking follow-up questions in pairs. Please bring one question you would like to discuss. 以信息齐、顺序清、表达正确评价，不强求与范例逐字相同。"
+            },
+            {
+              "id": "d4-l2-practice-2",
+              "prompt": "同伴作文信息齐全，但没有清楚的参与指令；给一句反馈并让其立即修改。",
+              "answer": "You have included the time and place. Now add one sentence telling students what to bring or do. 修改可为Please bring one question to discuss。不能只圈语法错误或只说Good。"
+            }
+          ],
+          "output": "有原稿和修改稿；反馈包含一项有依据优点、一项立即可改建议。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        },
+        {
+          "id": "day4-ready-2",
+          "title": "第2/35页：连读与语调",
+          "lessonId": "d4-l4",
+          "minutes": 9,
+          "includedInLesson": true,
+          "instruction": "标连读边界并录两版语调，用新情境迁移。",
+          "material": "heard a tune / told us / Yes? (showing interest) / Yes? (totally uninterested)",
+          "questions": [
+            {
+              "id": "d4-l4-practice-1",
+              "prompt": "heard a tune / told us / local dances：哪两组符合辅音末尾接元音开头？说明实际音，而非只看字母。",
+              "answer": "heard的/d/接a的/ə/；told的/d/接us的/ʌ/。local dances词界不属于本条规则。one of也可用/n/接元音。"
+            },
+            {
+              "id": "d4-l4-practice-2",
+              "prompt": "把Yes?各读成表示兴趣和完全不感兴趣两版，再用一句话说明学生该注意什么。",
+              "answer": "对比音高变化、重音和能量并结合上下文判断态度；不是把所有升调绝对等同于兴趣。需录两版并回听，文字答案不能证明已示范正确。"
+            }
+          ],
+          "output": "有可听的对比示范；辨认、模仿、迁移都出现；不是只报规则名。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        }
+      ]
     },
     {
       "id": "day5",
       "date": "2026-12-05",
-      "title": "三轮全流程模拟 定点纠错后收拢",
-      "totalMinutes": 240,
+      "title": "三次全流程模拟＋结构化复答与收拢",
+      "coverage": [
+        "八课型混合提取",
+        "语法模拟",
+        "写作模拟",
+        "语音模拟",
+        "结构化",
+        "答辩"
+      ],
+      "lessonIds": [
+        "d5-l1",
+        "d5-l2",
+        "d5-l3",
+        "d5-l4",
+        "d5-l5",
+        "d5-l6"
+      ],
       "blocks": [
         {
+          "id": "day5-block1",
           "title": "十二题混合抽查 找最后的漏洞",
           "minutes": 20,
-          "task": "考前抽查像出发前检查行李：确认关键东西都在，缺什么补什么，不把所有行李再买一遍。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "十二题闭卷混合抽查；不熟的最多3项立即回看重答。",
+          "doneCriteria": "八课型各说一项具体学生产出，不仅背缩写。",
           "lessonIds": [
             "d5-l1"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
+          "id": "day5-block2",
           "title": "模拟一 Cloning 同位语从句",
           "minutes": 40,
-          "task": "模拟像一次正式彩排：从审题到答辩连续走，不在讲到一半时翻答案。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "Cloning同位语从句：20＋5＋10＋5独立模拟。",
+          "doneCriteria": "内容/结构区分正确；有朗读与应用；不把所有that从句都判同位语。",
           "lessonIds": [
             "d5-l2"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
+          "id": "day5-block3",
           "title": "模拟二 Paris 指导仿写",
           "minutes": 40,
-          "task": "仿写像学做一道菜后换食材：借结构和表达方式，写自己的城市，不能只把Paris换成人名。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "Paris指导仿写：20＋5＋10＋5独立模拟。",
+          "doneCriteria": "分析组织、提供支架、城市写作与修改齐全；不只说Now write。",
           "lessonIds": [
             "d5-l3"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
+          "id": "day5-block4",
           "title": "模拟三 意群与停顿",
           "minutes": 40,
-          "task": "意群像把一句话装成几包有意义的行李：相关词放一起，边界处短停，听者才不费力。不是每个单词都停，也不是标点唯一决定。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "意群停顿：20＋5＋10＋5独立模拟。",
+          "doneCriteria": "有自然与逐词停顿对比、听辨、解释及新句迁移；不把相关词拆散。",
           "lessonIds": [
             "d5-l4"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
+          "id": "day5-block5",
           "title": "三轮复盘 只修六处高影响问题",
           "minutes": 60,
-          "task": "复盘像医生看检查结果：对症处理，不因为某处出错就把所有东西重做。每轮只修两个真正影响学生理解的地方。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "三轮各20分钟：听证据、定位两错、重讲、再抽查。",
+          "doneCriteria": "每轮修正两项有实际影响的问题，共6项；不抄整篇稿。",
           "lessonIds": [
             "d5-l5"
-          ]
+          ],
+          "category": "课程与实操"
         },
         {
-          "title": "考前收拢 四十分钟后停止新增",
+          "id": "day5-block6",
+          "title": "结构化与收拢40分钟：四题复答＋三问答辩",
           "minutes": 40,
-          "task": "考前最后一段像起飞前收妥行李：确认关键动作能完成，然后让自己有精力赴考。继续塞新材料会挤掉已学内容的稳定提取。",
-          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "task": "四道结构化旧题＋三问答辩＋最后英语提取和到场准备。",
+          "doneCriteria": "独立开口稳定；证件/路线/候考时段确认；按时停止新增学习。",
           "lessonIds": [
             "d5-l6"
-          ]
+          ],
+          "category": "结构化与答辩"
         }
       ],
-      "review": "混合复现前四天；对错项定点重讲，不再通读所有文件。",
-      "shortTitle": "4小时 · 6节"
+      "totalMinutes": 240,
+      "shortTitle": "4小时 · 6节",
+      "review": "每节在约10分钟后短测；当天最后一节闭卷回收；次日先提取再核对。12月2日内容在12月5日做3天提取；较晚内容在考前可行时点复测，不假称满3天。",
+      "readyPractice": [
+        {
+          "id": "day5-ready-1",
+          "title": "第36页：同位语从句模拟",
+          "lessonId": "d5-l2",
+          "minutes": 40,
+          "includedInLesson": true,
+          "instruction": "先独立模拟，再判断that在从句中的作用。",
+          "material": "the problem that she later developed a serious lung disease; the decision that Dolly should be put to sleep",
+          "questions": [
+            {
+              "id": "d5-l2-practice-1",
+              "prompt": "按第36页及本卡要求完成20分钟备课→规定问题5分钟→试讲10分钟→答辩5分钟。先独立完成，再看解析。",
+              "answer": "根据本卡现有“模拟后核对/参考/答辩”检查具体内容；不以读完解析冒充完成模拟。录音、板书与一项学生独立任务是本轮证据。"
+            }
+          ],
+          "output": "内容/结构区分正确；有朗读与应用；不把所有that从句都判同位语。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        },
+        {
+          "id": "day5-ready-2",
+          "title": "第48页：指导仿写模拟",
+          "lessonId": "d5-l3",
+          "minutes": 40,
+          "includedInLesson": true,
+          "instruction": "分析组织方式，写另一城市并用检查表改一处。",
+          "material": "Paris: general introduction→places→local features",
+          "questions": [
+            {
+              "id": "d5-l3-practice-1",
+              "prompt": "按第48页及本卡要求完成20分钟备课→规定问题5分钟→试讲10分钟→答辩5分钟。先独立完成，再看解析。",
+              "answer": "根据本卡现有“模拟后核对/参考/答辩”检查具体内容；不以读完解析冒充完成模拟。录音、板书与一项学生独立任务是本轮证据。"
+            }
+          ],
+          "output": "分析组织、提供支架、城市写作与修改齐全；不只说Now write。",
+          "criteria": "任务在对应学习卡时长内完成，不额外叠加时间。"
+        }
+      ]
     }
   ],
   "phrases": [
@@ -740,7 +964,10 @@
         "官方中学面试大纲；d063 PDF第2、3、36、39页"
       ],
       "sourceExcerpt": "My father 基本要求：(1)要有板书；(2)试讲十分钟左右；(3)要有互动环节；(4)讲解语音连读。",
-      "takeaway": "看见一篇文章，先看“基本要求”。这张题卡主要教连读，不是把故事当阅读课讲完。"
+      "takeaway": "看见一篇文章，先看“基本要求”。这张题卡主要教连读，不是把故事当阅读课讲完。",
+      "excerptAudioLines": [
+        "My father"
+      ]
     },
     {
       "id": "d1-l2",
@@ -967,7 +1194,11 @@
         }
       ],
       "sourceExcerpt": "The result is a masterpiece. / …with beautiful, graceful movements…",
-      "takeaway": "这两处分别承载作者评价和动作描写。阅读教学要让学生据此解释观点，并会在语境中使用词汇。"
+      "takeaway": "这两处分别承载作者评价和动作描写。阅读教学要让学生据此解释观点，并会在语境中使用词汇。",
+      "excerptAudioLines": [
+        "The result is a masterpiece.",
+        "with beautiful, graceful movements"
+      ]
     },
     {
       "id": "d1-l4",
@@ -1187,27 +1418,31 @@
     {
       "id": "d2-l1",
       "day": 2,
-      "title": "闭卷找回昨天的阅读课",
+      "title": "从零进场：考试流程、审题与一节阅读课",
       "minutes": 30,
       "core": "复习像查快递：先凭记忆说出包裹在哪一步，再核对记录。先看一遍稿再说，测到的常是眼熟；合上稿说，才知道你能不能独立上课。今天只修昨天真实卡住的地方。",
       "importance": "★核心考点：本节训练直接服务于高中英语面试的教学内容、语言表达与课堂实施。评分是全过程综合评价，不把某个环节单独折算成固定分值。",
       "exam": "考官可能给新的文章。你要把昨天的PWP流程迁移过去，并用具体问题、答案和板书落实题卡要求。",
       "details": [
         {
-          "heading": "0至8分钟 不看稿复述",
-          "body": "先用2分钟说：题卡要求、Pre-reading、While-reading、Post-reading分别做什么。再用3分钟说出《Crouching Tiger, Hidden Dragon》的一道主旨题、一道细节题和答案，最后3分钟对照下文查漏。答案：主旨可问What is the passage mainly about? → It is a review of Crouching Tiger, Hidden Dragon. 细节可问Why does Mubai feel that he cannot marry Xiulian? → Because her late fiancé was his good friend. 原汇编印有cannot may，此处教学示范按语义修正为cannot marry，不跟读错句。"
+          "heading": "0—6分钟 先知道自己要完成什么",
+          "body": "备课20分钟，随后通常是规定问题约5分钟、试讲10分钟、答辩约5分钟。7:30是你提供的安排，进入候考室时间、地点与证件按准考证核对。试讲是直接面向假想学生教学，不是向考官介绍教学设想。拿到题卡先圈：教学内容、必须动作、语言、时长。My father第2页要求连读；British coffee culture第3页要求语篇；不能因为都是文章就一律讲阅读。"
         },
         {
-          "heading": "8至16分钟 把问题和证据连起来",
-          "body": "闭卷回答：作者推荐这部电影吗？文中masterpiece、moving以及结尾Go and see...支持推荐。任务不能只问Do you like films?；可让学生选一个具体判断并找原句支持。用60秒重讲：先提问→给阅读任务→学生作答→追问依据→具体反馈。学生答masterpiece时可说You found the word masterpiece. It shows a very positive opinion.，不要只重复Good。"
+          "heading": "6—13分钟 先读一段能用于教学的材料",
+          "body": "来自第28页影评不同位置的训练摘录：The result is a masterpiece. Characters leap through the air with beautiful, graceful movements. His romantic scenes with Yu Xiulian are very moving. 先认识masterpiece（杰作）、leap（跳跃）、graceful（优美的）、moving（感人的）。这是摘录，不冒充原文连续段落。题卡要求阅读课、重点词汇、板书。"
         },
         {
-          "heading": "16至24分钟 三条课堂指令提取",
-          "body": "先只看中文说英语：①快速读并找主旨；②指出支持你答案的词；③两人讨论并给一个理由。参考英语在本节下方。每条先独立说，再听一句、跟读两次、放下页面再说。已会的直接升级：把主旨任务换成作者态度任务，不重复背整段开场。"
+          "heading": "13—20分钟 阅读PWP不是三个空标题",
+          "body": "Pre-reading：看Film Review标题，预测体裁。While-reading第一遍问What is the passage mainly about?→A review of Crouching Tiger, Hidden Dragon；第二遍问How does the writer feel?→Positive，并找masterpiece或结尾推荐作证。Post-reading：用两句话向同伴推荐影片，并说一个材料中的理由。板书：Film review→opinion→evidence。"
         },
         {
-          "heading": "24至30分钟 形成今天的修正单",
-          "body": "用4分钟重讲昨天最不顺的1分钟段落，录音后听一次；最后2分钟只记3项：一个内容错误、一个读音问题、一个教学动作。没有错就给自己换一道问题并完整说出预期回答，不用重复抄稿。今天结束前会再次抽查这3项。"
+          "heading": "20—26分钟 只练四条能立即用的英语",
+          "body": "点读本卡已有四句。每句听一遍、跟读两遍，再看中文独立说。把Read the passage quickly...接到主旨任务，把Which words support your answer?接到作者态度任务。不是孤立背句子；最后用60秒串起任务、答案和具体反馈。"
+        },
+        {
+          "heading": "26—30分钟 约10分钟后的第一次提取",
+          "body": "合上材料，说出备课与面试时长；判断My father为何不能上成普通阅读；说出阅读课一主旨题、一证据题与答案。今天第一次接触就按下面答案查漏；已经学过12月1日卡则直接做闭卷提取，把省下的时间用于60秒脱稿教学。"
         }
       ],
       "englishPractice": [
@@ -1257,7 +1492,72 @@
       "sources": [
         "资料 第28页（文件页序）",
         "资料 第1页（文件页序）"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d2-l1-practice-1",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "备课是否包含在5＋10＋5内？My father要求“讲解连读”，主要时间教什么？",
+          "answer": "不包含。20分钟备课另计；后续约20分钟面试。主要时间示范连读、让学生辨认模仿并在短句运用，故事理解只服务语音目标。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l1-practice-2",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "用这段影评设计一题主旨、一题态度，并各给答案；最后给一条具体反馈。",
+          "answer": "主旨：What is the passage mainly about?→A film review。态度：How does the writer feel? Which word supports it?→Positive; masterpiece。反馈可说You found the word masterpiece. It shows a very positive opinion。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "takeaway": "今天从流程和审题进入，随后亲自做阅读、语法、词汇、结构化与答辩；不以昨日已学为前提。",
+      "retrievalSchedule": [
+        {
+          "id": "d2-l1-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "不看稿说20＋5/10/5，并给阅读主旨和证据问题。",
+          "answer": "备课另20分钟；主旨a film review；态度positive并举masterpiece等证据。",
+          "withinLessonId": "d2-l1"
+        },
+        {
+          "id": "d2-l1-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "不看稿说20＋5/10/5，并给阅读主旨和证据问题。",
+          "answer": "备课另20分钟；主旨a film review；态度positive并举masterpiece等证据。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l1-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "不看稿说20＋5/10/5，并给阅读主旨和证据问题。",
+          "answer": "备课另20分钟；主旨a film review；态度positive并举masterpiece等证据。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l1-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "不看稿说20＋5/10/5，并给阅读主旨和证据问题。",
+          "answer": "备课另20分钟；主旨a film review；态度positive并举masterpiece等证据。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d2-l2",
@@ -1343,7 +1643,83 @@
         "资料 第22页（文件页序）",
         "资料 第1页（文件页序）"
       ],
-      "sourceExcerpt": "The boys who that are playing football are from Class One.（原稿把可替换关系词并排印出，教学时用who或that，不把两词同时连用。）"
+      "sourceExcerpt": "The boys who that are playing football are from Class One.（原稿把可替换关系词并排印出，教学时用who或that，不把两词同时连用。）",
+      "practiceTasks": [
+        {
+          "id": "d2-l2-practice-1",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "标出The boys who are playing football are from Class One.的先行词、从句与从句主语。",
+          "answer": "先行词boys；从句who are playing football；who指boys并作从句主语。不能再加they。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l2-practice-2",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "填空并解释：The girl ___ is carrying a camera is my sister. / This is a film ___ makes me think.",
+          "answer": "who/that；which/that。均是本次训练的限定性从句，关系词作主语；实际句子只选一个关系词。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l2-practice-3",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "改错The students who likes films are welcome.；再为英语社团介绍一个人和一件物。",
+          "answer": "likes→like，who指复数students。例：Our club needs students who enjoy telling stories. We will watch films that show different cultures。表达须内容成立，无重复主语。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d2-l2-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "说出boys与who的关系；改The boys who they are...。",
+          "answer": "boys为先行词，who作从句主语；删they。",
+          "withinLessonId": "d2-l2"
+        },
+        {
+          "id": "d2-l2-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "说出boys与who的关系；改The boys who they are...。",
+          "answer": "boys为先行词，who作从句主语；删they。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l2-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "说出boys与who的关系；改The boys who they are...。",
+          "answer": "boys为先行词，who作从句主语；删they。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l2-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "说出boys与who的关系；改The boys who they are...。",
+          "answer": "boys为先行词，who作从句主语；删they。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。",
+      "excerptAudioLines": [
+        "The boys who are playing football are from Class One."
+      ]
     },
     {
       "id": "d2-l3",
@@ -1423,7 +1799,71 @@
         "资料 第22页（文件页序）",
         "资料 第1页（文件页序）",
         "资料 第2页（文件页序）"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d2-l3-practice-1",
+          "type": "performance",
+          "minutes": 30,
+          "prompt": "在纸上20分钟备课，再10分钟全英试讲：第22页定语从句。必须出现观察、归纳、纠错、独立表达与板书。",
+          "answer": "板书people→who/that；things→which/that；noun＋relative clause。讲清关系词在本题作主语；含一个删重复they的纠错和两句社团介绍。",
+          "criteria": "实际录满一轮；重点准确、题卡动作齐全、有可核对产出；不靠拉长开场占时。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l3-practice-2",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "答辩：Why did you use examples before giving the rule? 如果学生仍不会，具体怎么支持？",
+          "answer": "To help students notice how the clause describes a noun. 先给两个短句让学生合并，再逐步撤去支架；最后换新人物/物品检查。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d2-l3-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "不看教案说语法课的观察、纠错与独立表达各一项。",
+          "answer": "比较名词后的从句；删重复主语；社团人/物两句介绍。",
+          "withinLessonId": "d2-l3"
+        },
+        {
+          "id": "d2-l3-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "不看教案说语法课的观察、纠错与独立表达各一项。",
+          "answer": "比较名词后的从句；删重复主语；社团人/物两句介绍。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l3-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "不看教案说语法课的观察、纠错与独立表达各一项。",
+          "answer": "比较名词后的从句；删重复主语；社团人/物两句介绍。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l3-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "不看教案说语法课的观察、纠错与独立表达各一项。",
+          "answer": "比较名词后的从句；删重复主语；社团人/物两句介绍。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d2-l4",
@@ -1508,7 +1948,80 @@
       "sources": [
         "资料 第28页（文件页序）",
         "资料 第1页（文件页序）"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d2-l4-practice-1",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "从masterpiece/leap/graceful/moving选词：The speech brought tears to my eyes. It was very ___. / The dancers made ___ movements.",
+          "answer": "moving；graceful。tears指情感效果；movements指动作的优美，不是只凭中文对号。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l4-practice-2",
+          "type": "oral",
+          "minutes": 3,
+          "prompt": "Is every enjoyable film a masterpiece? 用英语说明两者程度差异。",
+          "answer": "No. Enjoyable means pleasant to watch, but masterpiece is a much stronger judgment about quality。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l4-practice-3",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "不用模板复述，给朋友写2—3句电影推荐，至少用两个目标词并给一个具体理由。",
+          "answer": "可答I recommend this film because its final scene is moving. The dancers make graceful movements。只在确有依据时称masterpiece；不要求夸大所有电影。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d2-l4-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "解释moving与masterpiece，并用一个新语境造句。",
+          "answer": "moving为感人的；masterpiece为杰作，评价更强；新句搭配合理。",
+          "withinLessonId": "d2-l4"
+        },
+        {
+          "id": "d2-l4-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "解释moving与masterpiece，并用一个新语境造句。",
+          "answer": "moving为感人的；masterpiece为杰作，评价更强；新句搭配合理。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l4-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "解释moving与masterpiece，并用一个新语境造句。",
+          "answer": "moving为感人的；masterpiece为杰作，评价更强；新句搭配合理。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l4-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "解释moving与masterpiece，并用一个新语境造句。",
+          "answer": "moving为感人的；masterpiece为杰作，评价更强；新句搭配合理。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d2-l5",
@@ -1594,36 +2107,104 @@
         "资料 第28页（文件页序）",
         "资料 第1页（文件页序）",
         "资料 第2页（文件页序）"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d2-l5-practice-1",
+          "type": "performance",
+          "minutes": 30,
+          "prompt": "按第28页题卡20分钟备课＋10分钟试讲：阅读任务中落实masterpiece与moving的教学，适当板书。",
+          "answer": "应有主旨a film review、态度positive、词汇语境与证据、推荐影片的输出。不能只讲四词中文或逐句翻译。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l5-practice-2",
+          "type": "oral",
+          "minutes": 3,
+          "prompt": "学生答“作者喜欢电影”，但说不出依据。用一句追问＋一句反馈继续教学。",
+          "answer": "Which words support your answer? 回答masterpiece后反馈其高度正面评价。不要立即代替学生把所有答案说完。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d2-l5-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "阅读题卡为何不能只讲四个词？说任务与答案。",
+          "answer": "必须落实阅读理解；主旨/态度/证据与应用要出现，词汇为理解服务。",
+          "withinLessonId": "d2-l5"
+        },
+        {
+          "id": "d2-l5-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "阅读题卡为何不能只讲四个词？说任务与答案。",
+          "answer": "必须落实阅读理解；主旨/态度/证据与应用要出现，词汇为理解服务。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l5-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "阅读题卡为何不能只讲四个词？说任务与答案。",
+          "answer": "必须落实阅读理解；主旨/态度/证据与应用要出现，词汇为理解服务。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l5-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "阅读题卡为何不能只讲四个词？说任务与答案。",
+          "answer": "必须落实阅读理解；主旨/态度/证据与应用要出现，词汇为理解服务。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d2-l6",
       "day": 2,
-      "title": "结构化应对与真实答辩",
+      "title": "结构化55分钟：六题口答＋三问答辩＋晚间复习",
       "minutes": 55,
       "core": "结构化像接诊：先处理眼前的紧急情况，再了解原因，最后决定跟进措施。不能每个病人都只说“我会开班会”。答辩像说明治疗方案，要解释你刚才真做过的教学。",
       "importance": "★核心考点：本节训练直接服务于高中英语面试的教学内容、语言表达与课堂实施。评分是全过程综合评价，不把某个环节单独折算成固定分值。",
       "exam": "规定问题约5分钟通常涉及2题；答辩约5分钟可能追问你的设计、学科内容和改进。下面练习题为依据原资料情境改写的训练题，不冒称本次考场原题。",
       "details": [
         {
-          "heading": "0至8分钟 先拆一道人际沟通题",
-          "body": "练习题：一位家长说孩子背了很多单词还是读不懂文章，认为你的方法无效，你怎么办？先用2分钟列要点，再口答约90秒，其余时间核对。参考主线：耐心听取并询问具体困难；查看孩子做过的题与课堂表现，区分词义、句法、推断或阅读策略困难；用一小段材料示范如何联系语境与句子结构；提出可执行的短期练习与观察点，约定反馈；反思自己的教学并调整。不要先断定家长刁难，也不要只让家长多监督。"
+          "heading": "0—12分钟 六题独立口答",
+          "body": "下面六道改编题每题思考约30秒、回答约90秒，先录音后看要点。依次覆盖课堂冲突、尊重学生、家长沟通、不会的问题、同事建议、教师职责。回答必须回应本题矛盾，不把所有题统一结尾为开班会。"
         },
         {
-          "heading": "8至20分钟 同题重答与迁移",
-          "body": "先对上一题重答90秒，只保留回应题干的措施。再练：学生在语法课上说“我记不住这么多规则，不想学”，怎么办？参考：先接住情绪，降低当下任务负担，如用两句短句合并一个句子；观察卡点并给最小提示；完成后反馈具体进步；课后沟通并以少量间隔练习巩固，反思是否一次塞入太多规则。每题按思考30秒、回答90秒、回听1分钟安排，剩余时间重说最空泛的措施。"
+          "heading": "12—24分钟 按证据核对",
+          "body": "每题用约2分钟核对：是否先处理紧迫问题、是否尊重且不贴标签、是否有具体行动、是否有反馈与跟进。这里四项是练习检查表，不是官方独立分值。把缺失的一项写成能实际说出口的句子。"
         },
         {
-          "heading": "20至35分钟 两题一组 5分钟模拟",
-          "body": "一组包含①家长质疑背词无效；②学生公开说语法没用。先各看题30秒，再在总5分钟内依次回答，保留考官提问与思考所需余量。之后用5分钟检查是否有当下处理、了解原因、针对措施、跟进；再用5分钟将最弱的一题重答。原模板中若出现把学生投诉视为不妥、对不了解原因的学生贴标签等说法，不照背；应尊重学生表达与合理监督。"
+          "heading": "24—30分钟 重答最差三题",
+          "body": "每题约2分钟再答一次，比较是否新增具体行动。不要把整篇参考答案背长；同一原则可迁移，情境处理不可复制。"
         },
         {
-          "heading": "35至47分钟 两道英语答辩",
-          "body": "每题先独立说45至60秒，再听下方参考并修正。Q1 Why did you teach moving in context? 参考Because it has different meanings. The scene and the characters’ feelings help students infer that it means emotionally touching here. Q2 How would you improve your grammar lesson? 参考I would check whether students can explain the role of who, then give a short combining task before the final speaking activity. 不说自己课堂中并未做过的活动；如你没有最后口语任务，就改成实际任务。"
+          "heading": "30—39分钟 三道英语答辩",
+          "body": "Why did you use examples before giving the rule? / How would you support a weaker student? / What would you improve in your lesson? 每问用约1分钟先答，再用2分钟核对本节真实依据并改说一次。参考：发现从句作用；给两句合并支架再撤除；缩短指令并增加有依据的反馈。"
         },
         {
-          "heading": "47至55分钟 回收今天的记忆",
-          "body": "闭卷用2分钟说定语从句三条关键规则，再用2分钟用moving与masterpiece各造一句，并给“词义由语境决定”的理由；再用2分钟重说昨天的三条课堂指令。最后2分钟记录最多5项次日复习：只收真实错项。明天开头先提取今天的语法、词汇和应对措施，再读稿。"
+          "heading": "39—49分钟 当晚混合提取",
+          "body": "不看稿说阅读PWP和一个证据问题、PPP和一个定语从句、moving与masterpiece的语境、四条课堂指令。答不出时看对应短段后立即重答；把明日清单控制在5项。"
+        },
+        {
+          "heading": "49—55分钟 确认现实准备",
+          "body": "核对准考证与12月6日进入候考室的时段和地点；选出明日首先复测的3个词。今天没完成的任务按内容证据记录，不把勾选当作通过。"
         }
       ],
       "englishPractice": [
@@ -1671,35 +2252,133 @@
       "answer": "选B。先了解证据，才能选择适当措施；词汇、句法、推理、策略都可能影响阅读，不能仅凭“背了很多词”断言原因。答辩也同样要用本节的真实设计作依据，并提出可执行的改进。",
       "answerExplanation": "选B。先了解证据，才能选择适当措施；词汇、句法、推理、策略都可能影响阅读，不能仅凭“背了很多词”断言原因。答辩也同样要用本节的真实设计作依据，并提出可执行的改进。",
       "sources": [
-        "资料 第5页（文件页序）",
-        "资料 第6页（文件页序）",
-        "资料 第41页（文件页序）"
-      ]
+        "姜姜结构化考前8页纸【讲义版】（教育实践/沟通主题）",
+        "backup_诉冬时 结构化问题模板（分类与处理框架）"
+      ],
+      "practiceTasks": [
+        {
+          "id": "d2-l6-practice-1",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生在英语课上说“这些东西没用”，带头起哄，你怎么办？",
+          "answer": "先稳定课堂、简短确认疑问并给当前可完成任务，避免公开争执；课后了解是不理解、缺乏目标还是其他原因；用真实使用情境说明价值，调整支架与活动；约定参与目标，观察后续变化。不能当场贴“不爱学习”标签。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l6-practice-2",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生迟到，其他同学起哄嘲笑，你怎么办？",
+          "answer": "先制止嘲笑，保障迟到学生尊严并尽快恢复教学；课后分别了解迟到与起哄原因；帮助制定到课办法，向班级澄清相互尊重的规则；持续观察。不能把当众羞辱当作教育。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l6-practice-3",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "家长说“只要分数，不要让孩子做小组讨论”，你怎样沟通？",
+          "answer": "先倾听具体担忧并说明共同目标；用一次真实任务的产出和评价标准解释讨论怎样支持语言运用与学习；了解孩子是否分工不清、参与不足；约定可观察指标与复看时间，改进低效活动。不能把家长归为不懂教育。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l6-practice-4",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生提出一个你当场不会回答的英语问题，你怎么办？",
+          "answer": "坦诚确认问题，先判断是否影响当前关键学习；可引导学生用已知依据尝试，但不编答案；承诺课后查可靠资料/请教后在明确时间反馈；将问题与依据带回课堂。不能说“课后再说”后无下文。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l6-practice-5",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "同事指出你总是讲、学生没机会说，你如何处理？",
+          "answer": "感谢具体提醒，询问例证并回看教学；核对教师讲解、学生任务和产出；删重复解释，加入有目标的独立表达与反馈；请同事再观察一次比较改进。不能一口否认或只说虚心接受。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d2-l6-practice-6",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "有人说“教师把知识讲明白就够了”，你怎么看？",
+          "answer": "知识准确是基本职责，但还需尊重学生、培养学习能力和责任感；结合一次语言活动说明知识与育人怎样共同落实，例如讨论须有证据并尊重不同意见；反思自己的课堂评价与支持。避免只喊口号或贬低知识教学。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        }
+      ],
+      "structuredQuestionCount": 6,
+      "section": "结构化与答辩",
+      "sourceNote": "以下是依据本次资料情境与处理框架改编的练习题，参考要点由课程整理，不是官方标准答案或本次考场原题。",
+      "retrievalSchedule": [
+        {
+          "id": "d2-l6-review-10m",
+          "stage": "10m",
+          "date": "2026-12-02",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "抽家长质疑与课堂起哄各一题，说最先行动与后续。",
+          "answer": "分别先倾听/核实具体担忧并给学习证据，或稳定现场/尊重学生；均有跟进。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l6-review-evening",
+          "stage": "evening",
+          "date": "2026-12-02",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "抽家长质疑与课堂起哄各一题，说最先行动与后续。",
+          "answer": "分别先倾听/核实具体担忧并给学习证据，或稳定现场/尊重学生；均有跟进。",
+          "withinLessonId": "d2-l6"
+        },
+        {
+          "id": "d2-l6-review-next",
+          "stage": "next-day",
+          "date": "2026-12-03",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "抽家长质疑与课堂起哄各一题，说最先行动与后续。",
+          "answer": "分别先倾听/核实具体担忧并给学习证据，或稳定现场/尊重学生；均有跟进。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d2-l6-review-3d",
+          "stage": "three-day",
+          "date": "2026-12-05",
+          "when": "间隔3天，在12月5日混合提取或相关模拟中复测",
+          "minutes": 2,
+          "prompt": "抽家长质疑与课堂起哄各一题，说最先行动与后续。",
+          "answer": "分别先倾听/核实具体担忧并给学习证据，或稳定现场/尊重学生；均有跟进。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l1",
       "day": 3,
-      "title": "隔日提取：先回忆旧课，再分清听力与口语",
-      "minutes": 30,
+      "title": "隔日闭卷：阅读、定语从句、词汇与课堂指令",
+      "minutes": 25,
       "core": "像先清点仓库再接新货：先从记忆里拿出阅读、词汇、语法的旧流程，找到缺口，今天再增加听力与口语。",
       "importance": "★核心考点：教学实施35分（内容呈现、提问、节奏）＋教学设计10分。",
       "exam": "本节是备考提取训练。听力课重点是学生从声音获取信息；口语课重点是学生用语言表达意义。两者可结合，但中心任务要服从题卡。",
       "details": [
         {
-          "heading": "先做这三道闭卷题，暂不看答案",
-          "body": "①把“导入、读细节、预测、抓主旨、输出、总结”排成一次阅读教学的顺序。②教学“could you please”时，学生只背了汉语意思，下一步该给哪类练习？③把“Look at the board / Work in pairs / Give one reason”译成中文并脱稿再说英文。用6分钟完成，再用4分钟核对。"
+          "heading": "0—9分钟 昨日内容先不看稿",
+          "body": "三题各用约2分钟口答再用3分钟核对：①阅读PWP各给一个具体任务；②在The girl who is carrying a camera is my sister中圈先行词、从句主语；③moving为何在影评中是感人。答案分别是预测/主旨证据/推荐；girl与who；romantic scenes及情感语境。完全不会则回看昨日对应卡后立刻重答，不从头通读。"
         },
         {
-          "heading": "答案与纠正",
-          "body": "①导入→预测→抓主旨→读细节→输出→总结；这是通用训练顺序，可按题卡调整，不是官方唯一模板。②给校园具体情境，让学生向同伴请求做事并得到回应，例如“Could you please close the window?” / “Sure.”③看黑板／两人合作／给一个理由。若忘了流程，闭卷再排一次，不能只看答案。"
+          "heading": "9—16分钟 把指令说成动作",
+          "body": "随机看中文说四句：快速读找主旨；再听填表；两人比较答案；指出支持答案的句子。可用已有英语示范，先独立尝试。每次漏词只改该句，再完整说一次。"
         },
         {
-          "heading": "今天先分清两个终点",
-          "body": "听力课的可检查终点：听完填出信息、选对主旨、按顺序复述；口语课的终点：学生用句型和理由完成对话或报告。d037标题下部分写Pre-reading、reading，属模板混用，本课程改为Pre-listening、listening；d036结尾写listening skills，也要按口语目标改成speaking expressions。"
-        },
-        {
-          "heading": "30分钟实际安排",
-          "body": "闭卷三题6分钟→核对并只补不会处4分钟→点读下面6句并听一次、跟说一次、看中文说一次8分钟→把Mrs Chen题卡要求和口语题卡要求口头对比6分钟→合上页面用1分钟说今天区别、再读错句3次6分钟。后续小节遇到已会句直接略过，节省的时间用于试讲。"
+          "heading": "16—25分钟 分清今天三种终点",
+          "body": "听力课先让学生从声音获取信息；口语课要有需要交换的信息和可听见的表达产出；第46页功能表达要在请求与许可场景中恰当说话。口头给三种课各一条学生任务，并说明交什么结果。"
         }
       ],
       "englishPractice": [
@@ -1768,13 +2447,77 @@
         "高中英语教师资格证面试练习题(1) 第46页（文件页序）"
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d3-l1-practice-1",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "闭卷填充：people→___；things→___。再解释关系词做主语时为何不能加they。",
+          "answer": "本题限定性例句people→who/that；things→which/that；关系词已作主语，重复they会多一个主语。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l1-practice-2",
+          "type": "oral",
+          "minutes": 3,
+          "prompt": "把“再听一次完成表格”和“给一个支持答案的句子”分别用英语说出。",
+          "answer": "Listen again and complete the table. / Which sentence supports your answer? 允许意思准确的同义表达。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d3-l1-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "给阅读、听力、口语各一项不同的学生产出。",
+          "answer": "证据判断；声音信息表；有信息交换与回应的对话。",
+          "withinLessonId": "d3-l1"
+        },
+        {
+          "id": "d3-l1-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "给阅读、听力、口语各一项不同的学生产出。",
+          "answer": "证据判断；声音信息表；有信息交换与回应的对话。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l1-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "给阅读、听力、口语各一项不同的学生产出。",
+          "answer": "证据判断；声音信息表；有信息交换与回应的对话。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l1-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "给阅读、听力、口语各一项不同的学生产出。",
+          "answer": "证据判断；声音信息表；有信息交换与回应的对话。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l2",
       "day": 3,
-      "title": "听力课：用 Mrs Chen 练“关键信息表”",
-      "minutes": 50,
+      "title": "听力40分钟：Mrs Chen关键信息与证据",
+      "minutes": 40,
       "core": "关键信息表像给长对话装抽屉：人物、态度、证据各进一个格子，学生听到信息就放进去，最后用证据说判断。",
       "importance": "★核心考点：教学实施35分中的内容准确10、启发性提问4、节奏方法7。",
       "exam": "高中听力题卡常要求“针对材料设计理解关键信息的听力活动”。试讲必须展示问题、记录方式、核对和过程评价。",
@@ -1804,8 +2547,8 @@
           "body": "主旨B。Age guess: sixty；strict and serious；always on time；well organized and clear；improving。不是所有人：some students don’t like her，but most appreciate her。可说：“You chose B. Good. The passage gives both her personality and its effect on students.” 学生把all说成most时，用原句“Some of our class don’t like her”追问后让其重说。 年龄前有“I’d guess”，属于作者估计，不把“她实际已经将近60岁”当已核实事实。"
         },
         {
-          "heading": "50分钟如何练",
-          "body": "读题和听前预测5分钟→教师/点读完整输入两遍并独立完成题10分钟→核对答案和改三条指令8分钟→闭卷录制5分钟听中教学片段7分钟→回听、重说“most/some”及评价5分钟→设计并讲出2分钟听后报告任务7分钟→不看稿复述信息表8分钟。模仿输入可用点读；它不是你真实发音达标的证明。"
+          "heading": "本节40分钟 实做顺序",
+          "body": "5分钟读材料并明确任务→第一次听/自读抓人物总体特点5分钟→第二次填Character/Evidence/Effect表8分钟→核对并追问证据7分钟→设计听后学生交流并演示8分钟→约10分钟后的闭卷回忆4分钟→纠正3分钟。此处是教师备考练习，不能用“默读”替代正式听力教学中的听取。"
         }
       ],
       "englishPractice": [
@@ -1880,13 +2623,86 @@
           "text": "I'd guess that Mrs. Chen is almost sixty. She's very strict - we don't dare to say a word unless she asks us to. She is\nalso very serious and doesn't smile much. When she asks you to do something, you do it immediately. There are a few\nstudents in our class who keep coming to class late but they are always on time for Mrs. Chen's lessons. Some of our\nclass don't like her, but most of us really appreciate her because her teaching is so well organized and clear. And a few\nstudents even admit liking her! During scientific experiments, she explains exactly what is happening and as a result my\nwork is improving.\n校对说明：原提取文字must of us按语义应为most of us；本页展示改正后的朗读文本。题卡要求朗读、板书、设计理解关键信息的听力活动、英文试讲、10分钟。",
           "audio": "audio/natural/materials/d0188298b103efa4.m4a"
         }
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d3-l2-practice-1",
+          "type": "short",
+          "minutes": 6,
+          "prompt": "第一次听只答：Who is described and what is she like? 第二次听填表：strict/organized and clear各对应哪条材料证据或效果？",
+          "answer": "Mrs Chen；strict and serious，但多数学生appreciate her。strict→迟到学生在她课上准时；organized and clear→解释实验清楚，my work is improving。不能把听力第二遍仍设成同一个泛问。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l2-practice-2",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "Do all students dislike Mrs Chen? 给一句材料依据。原稿must of us应怎样处理？",
+          "answer": "No. Some do not like her, but most appreciate her。原稿must of us为语义不通处，教学规范示范应为most of us；不把错词背进课堂。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l2-practice-3",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "设计一个听后双人任务，学生必须用两条证据描述老师，并报告一处不同意见。",
+          "answer": "A描述strict的一处证据；B描述教学清楚的一处证据；共同判断严格与受欢迎是否矛盾。产出可为两句有证据的评价，不能只问Do you like teachers?。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d3-l2-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "Mrs Chen两遍听分别找什么？给两条证据。",
+          "answer": "先整体人物/态度，后特点—证据—效果；准时、实验解释清楚/进步等。",
+          "withinLessonId": "d3-l2"
+        },
+        {
+          "id": "d3-l2-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "Mrs Chen两遍听分别找什么？给两条证据。",
+          "answer": "先整体人物/态度，后特点—证据—效果；准时、实验解释清楚/进步等。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l2-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "Mrs Chen两遍听分别找什么？给两条证据。",
+          "answer": "先整体人物/态度，后特点—证据—效果；准时、实验解释清楚/进步等。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l2-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "Mrs Chen两遍听分别找什么？给两条证据。",
+          "answer": "先整体人物/态度，后特点—证据—效果；准时、实验解释清楚/进步等。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l3",
       "day": 3,
-      "title": "口语课：英美词汇差异，练旅游信息沟通",
-      "minutes": 50,
+      "title": "口语40分钟：英美词汇与旅行信息差",
+      "minutes": 40,
       "core": "像给旅客两本词典：英国用underground，美国用subway，意思相近；口语课要把这些词拿去问路和安排交通。",
       "importance": "★核心考点：教学实施35分，尤其互动提问4、情境创设6、内容与节奏7。",
       "exam": "第16页题卡要求设计口语课、朗读材料、板书。所给材料实际是说明段落，原卡写“朗读对话”，训练时如实朗读所给段落，再设计口语对话，不凭空声称原文就是对话。",
@@ -1904,8 +2720,8 @@
           "body": "London: A: “Could you tell me how to get to the museum?” B: “You can take the underground.” A: “Why?” B: “It is a quick way to get there.” New York: A: “How can I get to the library?” B: “You can take the subway. It is cheaper than a cab.” 路线与价格比较是原创练习情境里的建议，不是原文关于具体城市线路的事实。配对：petrol/motorway偏英式；subway/cab偏美式。报告只要城市、合适表达、理由齐全即可。"
         },
         {
-          "heading": "口语评价和50分钟安排",
-          "body": "读输入、配词8分钟；听说示范并练句8分钟；两个角色卡每个8分钟共16分钟；脱稿报告6分钟；回听并按“任务完成、至少一条理由、语句可理解”反馈6分钟；把一个薄弱对话重录6分钟。教师具体反馈：“You used ‘subway’ for New York. Good. Add one reason for your suggestion.” 不凭一段文字判断真实口音。"
+          "heading": "本节40分钟 实做顺序",
+          "body": "4分钟快速读第16页→6分钟配对五组英美词→8分钟设计伦敦/纽约两张信息卡→两轮3分钟角色交流与2分钟报告共8分钟→8分钟演示口语课核心教学→6分钟回听评价与闭卷提取。两轮换角色和城市，不能只反复朗读同一对话。"
         }
       ],
       "englishPractice": [
@@ -1981,13 +2797,86 @@
           "text": "British and American English are different in many ways. The first and most obvious way is in the vocabulary. There\nare hundreds of different words which are not used on the other side of the Atlantic, or which are used with a different\nmeaning. Some of these words are well known-Americans drive automobiles down freeways and fill up with gas; the\nBritish drive cars along motorways and fill up with petrol. As a tourist, you will need to use the underground in London\nor the subway in New York, or maybe you will prefer to get around the town by taxi (British) or cab (American)",
           "audio": "audio/natural/materials/1d279dfb3c96c1f2.m4a"
         }
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d3-l3-practice-1",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "配对英国词与美国词：car, motorway, petrol, underground, taxi。",
+          "answer": "automobile, freeway, gas, subway, cab（按材料配对；现实用法可能交叉，不说成另一地区绝不会使用）。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l3-practice-2",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "A要在London乘地铁去博物馆；B掌握underground与购票信息。换到New York再用subway/cab。设计两句问答且给出信息差。",
+          "answer": "A: How can I get to the museum? B: You can take the underground. 再加入确有必要询问的一条信息，如站点或票务；不得捏造实际路线，可在角色卡写课堂虚构站名。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l3-practice-3",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "口语活动结束怎样检查产出？说出两条可观察标准并用英语给一次具体反馈。",
+          "answer": "是否取得所需交通信息、词汇在场景中用对、回应对方。可反馈You used underground for London. Now ask one follow-up question。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d3-l3-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "说三组英美词并做一个追问。",
+          "answer": "如underground/subway、petrol/gas、taxi/cab；追问取得具体信息。",
+          "withinLessonId": "d3-l3"
+        },
+        {
+          "id": "d3-l3-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "说三组英美词并做一个追问。",
+          "answer": "如underground/subway、petrol/gas、taxi/cab；追问取得具体信息。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l3-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "说三组英美词并做一个追问。",
+          "answer": "如underground/subway、petrol/gas、taxi/cab；追问取得具体信息。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l3-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "说三组英美词并做一个追问。",
+          "answer": "如underground/subway、petrol/gas、taxi/cab；追问取得具体信息。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l4",
       "day": 3,
-      "title": "功能语言：把第46页语法对话改成可用的请求活动",
-      "minutes": 50,
+      "title": "功能表达35分钟：请求、许可与得体拒绝",
+      "minutes": 35,
       "core": "功能语言像工具箱：May I、Can I、Could you 不是背三个孤立句子，而是根据“谁请求谁、语气多客气、对方答应还是拒绝”选择工具。",
       "importance": "★核心考点：教学设计10分＋教学实施35分；题卡要求对划线部分设计语言运用活动时，必须让学生实际使用。",
       "exam": "第46页语法试讲题给Ken和Wang Ling的对话，要求朗读、板书、针对划线部分设计语言运用活动、英文试讲、10分钟。原PDF提取不保留下划线，必须回看原图确认划线范围。",
@@ -2021,8 +2910,8 @@
           "body": "把“Could you please to shut...”纠正为“Could you please shut...”；把“May I coming...”纠正为“May I come...”。先问“Which verb follows the modal?”，给提示“base form”，让学生重说，不把错误句连续读三遍。可说：“The request is polite. Please use ‘shut’ after ‘could you please’.”"
         },
         {
-          "heading": "50分钟实际练法",
-          "body": "读原对话和标功能8分钟；用对比表解释意义和形式7分钟；做3组卡片对话15分钟；录制5分钟核心教学片段7分钟；回听、检查每次回应是否真实承接5分钟；脱稿再做一个新请求并解释设计8分钟。"
+          "heading": "本节35分钟 实做顺序",
+          "body": "5分钟读Ken与Wang Ling对话→6分钟辨May/Can I与Could you→6分钟先受控配对再改写→8分钟两轮角色任务→5分钟展示并具体纠错→5分钟合上材料区分句式、重说错项。"
         }
       ],
       "englishPractice": [
@@ -2089,13 +2978,86 @@
         "高中英语教师资格证面试练习题(1) 第46页（文件页序）"
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d3-l4-practice-1",
+          "type": "short",
+          "minutes": 3,
+          "prompt": "判断请求谁做事：May I come in? / Could you please shut the door?；哪句是在征求自己行动的许可？",
+          "answer": "May I...为自己的行动征求许可；Could you...请求对方做事。不能只翻译情态动词便结束教学。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l4-practice-2",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "你正检查邮件，朋友要借电脑。用恰当英语暂时拒绝，并给一个替代方案。",
+          "answer": "Sorry, you cannot use it right now. I need to check my email. You can use my MP3 player, if you like。也可给语境合理的其他替代，不粗暴只说No。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l4-practice-3",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "为图书馆两人任务写一组对话：A借词典，B需要词典再用5分钟；最后双方达成安排。",
+          "answer": "A: May I use your dictionary? B: I need it for five more minutes. You can use it after that. A: All right. Thank you。用语恰当、双方均有信息、最后有结果。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d3-l4-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "May I与Could you谁做动作？给得体拒绝。",
+          "answer": "I自己，you对方；说明暂时不能的理由并给替代安排。",
+          "withinLessonId": "d3-l4"
+        },
+        {
+          "id": "d3-l4-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "May I与Could you谁做动作？给得体拒绝。",
+          "answer": "I自己，you对方；说明暂时不能的理由并给替代安排。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l4-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "May I与Could you谁做动作？给得体拒绝。",
+          "answer": "I自己，you对方；说明暂时不能的理由并给替代安排。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l4-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "May I与Could you谁做动作？给得体拒绝。",
+          "answer": "I自己，you对方；说明暂时不能的理由并给替代安排。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l5",
       "day": 3,
-      "title": "听力整课模拟：Mrs Chen 关键信息与证据",
-      "minutes": 40,
+      "title": "全流程55分钟：听力试讲＋结构化＋答辩",
+      "minutes": 55,
       "core": "像排练一次限时广播：先让学生知道听什么，再把声音变成信息，最后能用证据说出人物评价。",
       "importance": "★核心考点：教学实施35分和言语表达15分；真实模拟用来检查节奏、发音、互动和评价是否同时出现。",
       "exam": "仍用第49页完整材料与题卡做一次10分钟模拟。熟材料是为了练教学组织，不是凭第二次熟悉就判断陌生题已稳。",
@@ -2109,8 +3071,8 @@
           "body": "0–1分问“Is a strict teacher always a bad teacher?”；1–2分展示strict/organized，只处理妨碍理解词；2–4分给主旨选项后朗读全文、核对；4–6分给三格表后再读关键句、核对事实；6–8分学生用“Although..., ...because...”报告；8–9分复述两种答案和评价；9–10分总结听力策略与作业。无生试讲真实等待2秒后承接可接受答案，不能假装已经真实观察到学生进步。"
         },
         {
-          "heading": "40分钟安排与回看答案",
-          "body": "20分钟备课＋10分钟连续录制＋10分钟回看。检查表答案：主旨B；almost sixty；strict/serious；on time；organized/clear；improving；不是all学生都喜欢。回看给自己三条记录：漏了什么要求；哪句听不懂；评价是否明确。每项选最影响得分的一处改正。"
+          "heading": "本节55分钟 实做顺序",
+          "body": "20分钟备课→规定问题5分钟（学生觉得严格等于不关爱/学生不敢口答）→Mrs Chen听力试讲10分钟→答辩5分钟→回听及定点重讲10分钟→闭卷说三个听力任务与一处证据5分钟。全流程中不暂停查稿。"
         }
       ],
       "englishPractice": [
@@ -2186,48 +3148,91 @@
           "text": "题卡：朗读段落；适当板书；设计理解关键信息的听力活动；英文试讲；10分钟。材料全文：\nI'd guess that Mrs. Chen is almost sixty. She's very strict - we don't dare to say a word unless she asks us to. She is\nalso very serious and doesn't smile much. When she asks you to do something, you do it immediately. There are a few\nstudents in our class who keep coming to class late but they are always on time for Mrs. Chen's lessons. Some of our\nclass don't like her, but most of us really appreciate her because her teaching is so well organized and clear. And a few\nstudents even admit liking her! During scientific experiments, she explains exactly what is happening and as a result my\nwork is improving.\n校对：most of us代替原提取must of us。",
           "audio": "audio/natural/materials/bda7dddb3fdfb2b3.m4a"
         }
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d3-l5-practice-1",
+          "type": "performance",
+          "minutes": 55,
+          "prompt": "完成55分钟真实流程。试讲必须有不同层次的两次听取目标、表格答案、听后有证据的输出与板书。",
+          "answer": "第一遍人物与整体态度；第二遍特点/行为证据/教学效果；听后两句评价。板书Character—Evidence—Effect。答辩Explain why the two listening tasks are different。",
+          "criteria": "完整录制5＋10＋5环节；未完成就记录卡点并重讲，不用模板解释代替实际任务。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d3-l5-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "闭卷说听前、两遍听取、听后与表格证据。",
+          "answer": "预测；先整体后细节；用表格支持两句评价。",
+          "withinLessonId": "d3-l5"
+        },
+        {
+          "id": "d3-l5-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "闭卷说听前、两遍听取、听后与表格证据。",
+          "answer": "预测；先整体后细节；用表格支持两句评价。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l5-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "闭卷说听前、两遍听取、听后与表格证据。",
+          "answer": "预测；先整体后细节；用表格支持两句评价。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l5-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "闭卷说听前、两遍听取、听后与表格证据。",
+          "answer": "预测；先整体后细节；用表格支持两句评价。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d3-l6",
       "day": 3,
-      "title": "结构化与答辩：用“先处理—再沟通—后反思”说清楚",
-      "minutes": 50,
+      "title": "结构化45分钟：六题实答＋旧题复现＋三问答辩",
+      "minutes": 45,
       "core": "结构化像处理一件突发快递：先保住最紧急的件（学生安全和课堂秩序），再查原因、联系相关人，最后复盘改进。答辩则要解释你为什么这样设计。",
       "importance": "★核心考点：思维品质15分、职业认知5分、心理素质5分；同时影响言语表达15分。",
       "exam": "结构化通常回答规定问题，答辩围绕试讲追问。不能把培训模板当官方固定答案；考官看你是否抓住问题、顺序清楚、关爱学生并提出可执行措施。",
       "details": [
         {
-          "heading": "结构化练习",
-          "body": "姜姜结构化资料中的课堂突发题：“课堂上一同学站起来直接走，说对你的课不感兴趣，你怎么办？”可按：冷静请其先回座保证课堂→课后沟通了解原因→反思并调整教学。不要编造惩罚。"
+          "heading": "0—12分钟 六题口答",
+          "body": "按下面六题，每题30秒思考＋约90秒回答。先独立答，再看处理要点。身体不适优先安全与求助；其他情境不把师德口号替代具体做法。"
         },
         {
-          "heading": "答辩练习",
-          "body": "考官可能问“Why did you choose group discussion?” 先说目标，再说学生如何做，最后说你如何评价：It gives students a chance to use the target language and learn from each other."
+          "heading": "12—21分钟 三处高影响问题",
+          "body": "选三题，每题3分钟查“优先顺序、具体行动、跟进”中缺哪项，补一句可执行的话。练习检查表不等同官方分值。"
         },
         {
-          "heading": "发音策略",
-          "body": "不会的词不要硬读快；答题可用熟词准确表达。结构化中文回答要求条理，试讲英语要求清楚，二者不是同一套语言。"
+          "heading": "21—29分钟 重答与旧题回收",
+          "body": "重答最差两题各2分钟；再闭卷复答昨日家长沟通与同事建议各2分钟，比较不同题的特有动作。"
         },
         {
-          "heading": "复盘",
-          "body": "录音后只检查三点：有没有直接回应题目、有没有可执行动作、有没有事后跟进。每题60—90秒，答辩约40秒。"
+          "heading": "29—37分钟 答辩三问",
+          "body": "Why did you use an information table? / How did you create a reason to speak? / How would you evaluate the pair work? 各先答再改，参考分别指向清楚抓信息、角色信息差、信息完成与得体回应。"
         },
         {
-          "heading": "结构化原题与完整示范",
-          "body": "原资料列课堂质疑、不想听课想离开等情境。本节改编题：“学生说内容都会了，要离开教室，你怎么办？” 示范：“我会先平静回应，请他留在课堂并安排一个有挑战的问题，避免冲突和影响全班。课后与他交流，了解是内容过易、表达需要还是其他困难；必要时通过实际任务判断掌握情况。若确已掌握，就提供提升任务；若仍有薄弱点，给予针对性帮助。我也会反思分层任务和课堂关注是否充分，并持续观察改进效果。” 不把尊重质疑解释为只能课后才允许提问。"
-        },
-        {
-          "heading": "四道原创迁移题及答案要点",
-          "body": "①学生说听不清音频：检查设备/音量，重给听力任务，必要时朗读或重复关键部分，课后排查。②两名学生一强一弱，小组只有强者发言：给角色和轮换时限、先个人准备、为弱者给句型，再要求两人都表达。③学生说strict等于bad：先接纳观点，请其找most appreciate和organized/clear证据，再比较。④学生读错词引起同伴笑：及时制止嘲笑、保护尊严，示范和重读，建立尊重规则。以上为训练改编，不声称是官方原题。"
-        },
-        {
-          "heading": "答辩问答：可直接读后脱稿",
-          "body": "Q: Why do you ask students to listen twice? A: “The first listening helps them get the main idea. The second helps them identify key details. Each listening has a clear task.” Q: How do you support weaker speakers? A: “I give them useful expressions and time to prepare. Then I ask each student to take a turn.” Q: What would you improve? A: “I would make my instructions shorter and check understanding before the activity.”"
-        },
-        {
-          "heading": "50分钟安排，包含延迟提取",
-          "body": "从上一节录音选2处问题重说6分钟；5道结构化每题思考30秒＋回答90秒共10分钟；逐题按当下/原因/措施核对并各重说一句10分钟；3道英语答辩每题40秒并对照答案8分钟；闭卷重说听力流程与功能句8分钟；最后只整理5项错词错句8分钟。"
+          "heading": "37—45分钟 当晚复测",
+          "body": "不看稿说Mrs Chen两条证据、五组英美词中任意三组、May I/Could you的动作承担者；再读错词并独立重说。次日从这些问题开始。"
         }
       ],
       "englishPractice": [
@@ -2291,18 +3296,119 @@
       "answer": "选B。先处理当下秩序，再了解学生，最后改进教学，体现学生观和思维条理。",
       "answerExplanation": "A可能扩大冲突，C和D没有兼顾课堂整体及后续教育。",
       "sources": [
-        "姜姜结构化考前8页纸【背诵版】 第5页（文件页序）",
-        "口语课PWP（解析版） 第2页（文件页序）",
-        "高中英语教师资格证面试练习题(1) 第49页（文件页序）"
+        "姜姜结构化考前8页纸【讲义版】（教育实践/沟通主题）",
+        "backup_诉冬时 结构化问题模板（分类与处理框架）"
       ],
-      "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "sourceNote": "以下是依据本次资料情境与处理框架改编的练习题，参考要点由课程整理，不是官方标准答案或本次考场原题。",
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d3-l6-practice-1",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "课堂上学生突然身体不适，其他学生围观，你怎么办？",
+          "answer": "先保障现场安全，及时联系校医等专业人员并按学校应急流程求助；组织其他学生保持秩序、安排照看与必要协助；及时联系相关负责人和监护人，说明已知事实；事后了解和改进预案。不能先训斥，也不越过能力作诊断或操作。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l6-practice-2",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生用手机拍同学并起哄，影响上课，你怎么办？",
+          "answer": "先停止拍摄传播和起哄，保护被拍学生；按校规稳妥处理设备与课堂，避免当众翻看私人信息；课后核实、沟通并教育尊重隐私和网络责任；必要时联动班主任/家长，持续关注关系修复。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l6-practice-3",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "家长认为小组活动让孩子一直“陪跑”，你怎么办？",
+          "answer": "先听具体经历，核对角色分配与可见产出；承认活动可能存在的问题；设置轮换角色、个人准备与个人评价，给孩子适当支架；约定观察期后用真实表现沟通。不能只解释小组学习的好处。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l6-practice-4",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "你与同事对一节课的教法意见不同，你怎么办？",
+          "answer": "围绕共同教学目标讨论具体证据，不把分歧变成人际对立；比较学生产出、难点与时间条件；可各试一段或共同观察后调整；尊重同事并反馈结果。不能机械服从或坚持自己一定正确。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l6-practice-5",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学校让你组织一次英语角，你如何安排？",
+          "answer": "先明确对象、语言目标和需求，确定时间地点、人员分工与可行资源；设计含个人准备、交流、展示的活动和照顾不同水平的支架；实施时关注安全、参与与秩序；用产出和反馈评价并改进。没有必要每项都写成大型比赛。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d3-l6-practice-6",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "有教师认为“严格就是让学生怕我”，你怎么看？",
+          "answer": "严格可体现在明确规则、适切要求和一致执行，不能等同恐惧或羞辱；结合Mrs Chen材料区分严格、清晰教学与被欣赏的证据，但不能用材料证明任何严厉方式都合理；自身要兼顾尊重、支持和清楚反馈。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        }
+      ],
+      "structuredQuestionCount": 6,
+      "section": "结构化与答辩",
+      "retrievalSchedule": [
+        {
+          "id": "d3-l6-review-10m",
+          "stage": "10m",
+          "date": "2026-12-03",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "身体不适题先做什么？英语角组织如何检查效果？",
+          "answer": "先安全与专业求助；活动效果看学生产出、参与和反馈。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l6-review-evening",
+          "stage": "evening",
+          "date": "2026-12-03",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "身体不适题先做什么？英语角组织如何检查效果？",
+          "answer": "先安全与专业求助；活动效果看学生产出、参与和反馈。",
+          "withinLessonId": "d3-l6"
+        },
+        {
+          "id": "d3-l6-review-next",
+          "stage": "next-day",
+          "date": "2026-12-04",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "身体不适题先做什么？英语角组织如何检查效果？",
+          "answer": "先安全与专业求助；活动效果看学生产出、参与和反馈。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d3-l6-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "身体不适题先做什么？英语角组织如何检查效果？",
+          "answer": "先安全与专业求助；活动效果看学生产出、参与和反馈。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d4-l1",
       "day": 4,
-      "title": "写作课：GOOD NEWS 的体裁与信息转化",
-      "minutes": 30,
+      "title": "写作入门25分钟：读懂GOOD NEWS并回忆昨日",
+      "minutes": 25,
       "core": "写作课像把公告的零件组装成可读的通知：先识别读者、目的和信息，再把表格/要点转成完整句子，最后检查格式和语言。",
       "importance": "★核心考点：教学设计10分、教学实施35分、教学评价10分。",
       "exam": "第39页题卡要求朗读、板书、针对体裁与结构特征设计写作练习、全英、10分钟。只翻译四行信息不能落实写作教学。",
@@ -2332,8 +3438,8 @@
           "body": "GOOD NEWS!\nEvent: Swimming Competitions\nPlace: the Red Lake\nTime: 11:30 am every Saturday\nParticipants: Children under 12\n题卡：朗读、适当板书、针对体裁与结构设计写作练习、全英、10分钟。本通知的participants是12岁以下儿童，即使考高中，也不可擅自把原卡年龄改成高中生；高中学生在学习写通知。"
         },
         {
-          "heading": "30分钟安排与两道即时题",
-          "body": "跨日闭卷6分钟→核对4分钟→读GOOD NEWS并找体裁、读者和4W信息5分钟→把四项信息写为两句5分钟→点读示范并脱稿口述5分钟→闭卷回答“under 12是否包含12岁”及“every Saturday前是否加on”5分钟。答案：under 12不包含12岁；此表达用every Saturday，不在every前另加on。"
+          "heading": "本节25分钟 实做顺序",
+          "body": "先用5分钟闭卷说昨日听力两轮目标、口语信息差、May I/Could you区别→8分钟读GOOD NEWS并标四要素→7分钟完成对象与频率辨析和一条通知句→5分钟把体裁、读者和结构说清。"
         }
       ],
       "englishPractice": [
@@ -2401,13 +3507,89 @@
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
       "materialsIncluded": true,
-      "sourceExcerpt": "GOOD NEWS! Event: Swimming Competitions / Place: the Red Lake / Time: 11:30 am every Saturday / Participants: Children under 12"
+      "sourceExcerpt": "GOOD NEWS! Event: Swimming Competitions / Place: the Red Lake / Time: 11:30 am every Saturday / Participants: Children under 12",
+      "practiceTasks": [
+        {
+          "id": "d4-l1-practice-1",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "根据第39页：活动、地点、时间、对象各是什么？12岁的学生是否属于under 12？every Saturday是一次活动还是反复安排？",
+          "answer": "Swimming Competitions；the Red Lake；11:30 am every Saturday；Children under 12。under 12不包含已满12岁；every Saturday表示每周六，而不是仅本周六。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l1-practice-2",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "把信息写成一条读者能执行的通知，再提出一个材料没有给、不能擅自编成事实的信息。",
+          "answer": "Swimming competitions will be held at the Red Lake at 11:30 a.m. every Saturday. Children under 12 can take part. 材料没给报名方式、费用、安全安排等；课堂可明确设定为改编任务信息，不冒充原题。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l1-practice-3",
+          "type": "short",
+          "minutes": 2,
+          "prompt": "every Saturday前是否加on？用完整一句通知说明。",
+          "answer": "不加on。The competitions take place at 11:30 a.m. every Saturday。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d4-l1-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "GOOD NEWS四要素、under12和every Saturday各是什么意思？",
+          "answer": "活动/地点/时间/对象；不含已满12岁；每周六。",
+          "withinLessonId": "d4-l1"
+        },
+        {
+          "id": "d4-l1-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "GOOD NEWS四要素、under12和every Saturday各是什么意思？",
+          "answer": "活动/地点/时间/对象；不含已满12岁；每周六。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l1-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "GOOD NEWS四要素、under12和every Saturday各是什么意思？",
+          "answer": "活动/地点/时间/对象；不含已满12岁；每周六。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l1-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "GOOD NEWS四要素、under12和every Saturday各是什么意思？",
+          "answer": "活动/地点/时间/对象；不含已满12岁；每周六。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。",
+      "excerptAudioLines": [
+        "GOOD NEWS! Swimming Competitions at the Red Lake. Eleven thirty a.m. every Saturday. Participants: Children under twelve."
+      ]
     },
     {
       "id": "d4-l2",
       "day": 4,
-      "title": "写作课：把真实写作活动做成 PWP",
-      "minutes": 60,
+      "title": "写作40分钟：PWP、通知成稿与修改",
+      "minutes": 40,
       "core": "PWP像写信的流水线：Pre-writing先搭内容和结构，While-writing完成初稿，Post-writing用清单和同伴反馈把成品修好。",
       "importance": "★核心考点：教学实施35分（环节节奏7、内容10、评价10）＋教学设计10分。",
       "exam": "第1—3页写作课参考展示了朗读、讨论、格式、draft、self-editing、peer-editing、展示评价。高中题卡要把这些动作压缩成10分钟试讲中的可演示片段。",
@@ -2441,8 +3623,8 @@
           "body": "四项信息全对：1分；可读通知标题和结构：1分；语法清楚：1分；写一个具体修改：1分。这是本训练自查表，不是官方分数。示范反馈：“You included the place and the readers. Please add ‘at 11:30 am every Saturday’.” 学生立刻补一句，再读修改稿。"
         },
         {
-          "heading": "60分钟足量实操",
-          "body": "体裁结构与原卡核对8分钟→做写作/找错/查漏三题12分钟→设计有答案的PWP教案10分钟→10分钟连续试讲10分钟→回看按四项清单找问题10分钟→重讲自评互评片段5分钟→闭卷说两条修改理由5分钟。读懂了不等于做完，必须有写出的通知和录音。"
+          "heading": "本节40分钟 实做顺序",
+          "body": "8分钟分析范文和列提纲→8分钟独立写45—65词通知→6分钟用内容/结构/语言三项检查并修改→10分钟试讲核心环节→5分钟回听查任务是否真实→3分钟闭卷回忆评价表。此轮侧重写作过程，不重复做20分钟备课。"
         }
       ],
       "englishPractice": [
@@ -2511,13 +3693,86 @@
         "高中英语教师资格证面试练习题(1) 第39页（文件页序）"
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d4-l2-practice-1",
+          "type": "short",
+          "minutes": 8,
+          "prompt": "为本校英语角写45—65词通知，课堂改编条件：周五16:30、school library、高中学生；含活动和参与指令。",
+          "answer": "课程改编范例：Good news! Our English Corner will take place in the school library at 4:30 p.m. this Friday. All senior high school students are welcome. We will share school stories and practise asking follow-up questions in pairs. Please bring one question you would like to discuss. 以信息齐、顺序清、表达正确评价，不强求与范例逐字相同。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l2-practice-2",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "同伴作文信息齐全，但没有清楚的参与指令；给一句反馈并让其立即修改。",
+          "answer": "You have included the time and place. Now add one sentence telling students what to bring or do. 修改可为Please bring one question to discuss。不能只圈语法错误或只说Good。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l2-practice-3",
+          "type": "oral",
+          "minutes": 3,
+          "prompt": "用一句话区分Pre-writing、While-writing、Post-writing的产出。",
+          "answer": "写前得到读者/体裁/提纲；写中形成草稿；写后依据标准检查并修改。10分钟试讲可展示关键过程和部分写作，不能虚构全班已完成长作文。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d4-l2-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "写作PWP各产出什么？给一条可执行互评。",
+          "answer": "提纲→草稿→修改；指出具体内容或语言问题并即时改。",
+          "withinLessonId": "d4-l2"
+        },
+        {
+          "id": "d4-l2-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "写作PWP各产出什么？给一条可执行互评。",
+          "answer": "提纲→草稿→修改；指出具体内容或语言问题并即时改。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l2-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "写作PWP各产出什么？给一条可执行互评。",
+          "answer": "提纲→草稿→修改；指出具体内容或语言问题并即时改。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l2-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "写作PWP各产出什么？给一条可执行互评。",
+          "answer": "提纲→草稿→修改；指出具体内容或语言问题并即时改。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d4-l3",
       "day": 4,
-      "title": "语篇课：用 British coffee culture 教段落关系",
-      "minutes": 60,
+      "title": "语篇45分钟：coffee文章的组织与作用",
+      "minutes": 45,
       "core": "语篇教学像看城市交通图：词是街道，句子是路段，段落之间的连接才告诉你文章从刻板印象走到现实、再走到历史和趋势。",
       "importance": "★核心考点：教学实施35分、思维品质15分、教学设计10分。",
       "exam": "第3页题卡要求语篇教学、全英、板书。考官期待你处理文章组织和信息关系，不是把课上成词汇翻译课。",
@@ -2547,8 +3802,8 @@
           "body": "任务一：给三个意义段各写不超过6词的小标题。参考：Stereotype and a different fact / Everyday signs of coffee love / Events and development of coffee culture。任务二：用“Instead of... / We have moved from...to...”写一个你熟悉的生活变化，两句即可。原创示范：“Instead of buying printed tickets, many travellers use digital tickets. We have moved from paper tickets to mobile tickets.” 它是语言迁移例句，不是对所有地区的统计。"
         },
         {
-          "heading": "60分钟练习",
-          "body": "完整阅读和圈转折/发展线索10分钟；独立回答三题8分钟；核对证据并做箭头板书7分钟；写两个迁移任务8分钟；录制10分钟语篇课10分钟；回听纠正“只讲词”的片段7分钟；闭卷按箭头重说2分钟并练发音10分钟。主线一旦清楚，删多余词义，不删学生证据任务。"
+          "heading": "本节45分钟 实做顺序",
+          "body": "8分钟读三段并标功能→7分钟把证据与观点配对→8分钟画组织板书并设计三个问题→10分钟全英演示→7分钟回听纠错→5分钟隔一段时间闭卷复述。原文三段可归纳四个功能节点，不硬说有四个段落。"
         }
       ],
       "englishPractice": [
@@ -2623,13 +3878,90 @@
           "audio": "audio/natural/materials/fe3393d1736bc554.m4a"
         }
       ],
-      "sourceExcerpt": "…70 million cups of coffee consumed in the UK each day tell a different story. / …third wave coffee movement."
+      "sourceExcerpt": "…70 million cups of coffee consumed in the UK each day tell a different story. / …third wave coffee movement.",
+      "practiceTasks": [
+        {
+          "id": "d4-l3-practice-1",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "第一段先写传统印象，再写70 million cups，有什么作用？第二段有哪些观察支持coffee lovers？",
+          "answer": "构成对照，挑战“英国人只喝茶”的刻板印象并引出变化。第二段通勤者喝espresso、街上咖啡店等细节支持习惯改变。数字是材料表述，不作为2026实时统计。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l3-practice-2",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "为三段画一个结构图，并给两道关注组织的英语问题。",
+          "answer": "功能节点可为Stereotype vs fact→current habits→development/causes→third wave，后两点同在第三段。问题：How does the first paragraph challenge the stereotype? / How does the last paragraph explain the development? 要学生引用段内证据。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l3-practice-3",
+          "type": "oral",
+          "minutes": 4,
+          "prompt": "如果学生只逐词翻译coffee、addicts和chain stores，下一步如何把注意力转回语篇？",
+          "answer": "让学生把三段与功能标题配对，再解释一处contrast或cause关系；最后用两句概括发展脉络。词义解释只为完成该关系判断服务。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d4-l3-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "coffee三段怎样展开，为什么不只讲词？",
+          "answer": "对照传统印象与事实→当前习惯→发展原因/第三波；解释组织作用。",
+          "withinLessonId": "d4-l3"
+        },
+        {
+          "id": "d4-l3-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "coffee三段怎样展开，为什么不只讲词？",
+          "answer": "对照传统印象与事实→当前习惯→发展原因/第三波；解释组织作用。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l3-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "coffee三段怎样展开，为什么不只讲词？",
+          "answer": "对照传统印象与事实→当前习惯→发展原因/第三波；解释组织作用。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l3-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "coffee三段怎样展开，为什么不只讲词？",
+          "answer": "对照传统印象与事实→当前习惯→发展原因/第三波；解释组织作用。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。",
+      "excerptAudioLines": [
+        "Seventy million cups of coffee consumed in the UK each day tell a different story.",
+        "third wave coffee movement"
+      ]
     },
     {
       "id": "d4-l4",
       "day": 4,
-      "title": "语音课：连读与语调都要让学生听见、说出",
-      "minutes": 60,
+      "title": "语音50分钟：连读、语调与迁移",
+      "minutes": 50,
       "core": "语音课像排练台词：连读让词之间自然接上，语调让听者听出态度。教师必须示范—辨认—模仿—迁移，而不是只给规则名称。",
       "importance": "★核心考点：教学实施35分中的内容准确10、互动提问4、板书8；言语表达15分。",
       "exam": "第2页 My father 要讲连读；第35页对话要求根据括号提示设计通过语调表达态度的活动。两类题都要求板书、互动和英文试讲。",
@@ -2663,8 +3995,8 @@
           "body": "教师先把“Yes?”读成升调、有变化的音高，再读成平淡、低能量的回应；学生配“interested / not interested”，说明听见的线索。然后角色A介绍假期，B必须用两次不同回应；再交换角色。可接受：“Really? That sounds exciting!”（兴趣）和“Mm.”（结合语境和低平调表达兴趣较低）。不是把“Mm”这个词本身永久判为冷淡。"
         },
         {
-          "heading": "纠错与60分钟分配",
-          "body": "热身听/读原对话5分钟→自录兴趣/冷淡两版5分钟→听辨题与模型答案5分钟→连读定位和练习10分钟→20分钟备课一节语调课20分钟→10分钟试讲10分钟→按“是否有对比示范/学生辨认/模仿/迁移”四项回看5分钟。若不会读fantastic /fænˈtæstɪk/、Egypt /ˈiːdʒɪpt/、intonation，先慢练再进完整句。"
+          "heading": "本节50分钟 实做顺序",
+          "body": "8分钟定位heard a tune/told us/one of并示范→7分钟听辨规则→10分钟读第35页语调对话并录兴趣/冷淡两版→10分钟设计学生辨认与角色任务→10分钟试讲语音核心段→5分钟回听、闭卷标边界。机器示范不代替你要教的具体语调对比。"
         }
       ],
       "englishPractice": [
@@ -2733,13 +4065,91 @@
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
       "materialsIncluded": true,
-      "sourceExcerpt": "heard a tune / told us / one of；Yes? (showing interest) 与 Yes? (totally uninterested)"
+      "sourceExcerpt": "heard a tune / told us / one of；Yes? (showing interest) 与 Yes? (totally uninterested)",
+      "practiceTasks": [
+        {
+          "id": "d4-l4-practice-1",
+          "type": "short",
+          "minutes": 4,
+          "prompt": "heard a tune / told us / local dances：哪两组符合辅音末尾接元音开头？说明实际音，而非只看字母。",
+          "answer": "heard的/d/接a的/ə/；told的/d/接us的/ʌ/。local dances词界不属于本条规则。one of也可用/n/接元音。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l4-practice-2",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "把Yes?各读成表示兴趣和完全不感兴趣两版，再用一句话说明学生该注意什么。",
+          "answer": "对比音高变化、重音和能量并结合上下文判断态度；不是把所有升调绝对等同于兴趣。需录两版并回听，文字答案不能证明已示范正确。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l4-practice-3",
+          "type": "oral",
+          "minutes": 5,
+          "prompt": "给学生一个可检验的语音迁移任务，不能只重复教师原短语。",
+          "answer": "用新短句heard an answer / told a story先圈辅音—元音词界再读；语调则换一次假期介绍，让B两次回应表达不同态度，并解释听到的线索。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d4-l4-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "说heard a/told us的音界，并读兴趣与冷淡两版Yes?。",
+          "answer": "/d/接元音；态度需结合音高、能量和语境，通过录音验证。",
+          "withinLessonId": "d4-l4"
+        },
+        {
+          "id": "d4-l4-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "说heard a/told us的音界，并读兴趣与冷淡两版Yes?。",
+          "answer": "/d/接元音；态度需结合音高、能量和语境，通过录音验证。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l4-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "说heard a/told us的音界，并读兴趣与冷淡两版Yes?。",
+          "answer": "/d/接元音；态度需结合音高、能量和语境，通过录音验证。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l4-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "说heard a/told us的音界，并读兴趣与冷淡两版Yes?。",
+          "answer": "/d/接元音；态度需结合音高、能量和语境，通过录音验证。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。",
+      "excerptAudioLines": [
+        "heard a tune",
+        "told us",
+        "one of"
+      ]
     },
     {
       "id": "d4-l5",
       "day": 4,
-      "title": "综合模拟：20分钟备课＋10分钟高中英语试讲",
-      "minutes": 60,
+      "title": "完整45分钟：写作题卡彩排与五维检查",
+      "minutes": 45,
       "core": "综合模拟像正式彩排：先用20分钟读题卡和搭课，再用10分钟连续完成教学，最后按评分维度复盘。目标是稳定完成，不是把逐字稿背到一字不差。",
       "importance": "★核心考点：教学实施35分、教学设计10分、言语表达15分、教学评价10分；覆盖全程。",
       "exam": "本节固定用第39页GOOD NEWS模拟，避免再花时间选材料；第35页语调作为答辩迁移问题。题卡要求必须逐条可见。",
@@ -2773,8 +4183,8 @@
           "body": "通知参考：Swimming competitions will be held at the Red Lake at 11:30 am every Saturday. Children under 12 are welcome to take part. 0–1分情境读者；1–3分圈四项信息、体裁结构；3–4分把要点改句示范；4–6分给写作任务并模拟巡视；6–8分选一份缺时间稿评价、补写；8–9分同伴四项清单；9–10分总结和改稿作业。备课时准备一个缺时间和一个介词错的稿，教学中不说“学生一定会犯这个错”。"
         },
         {
-          "heading": "60分钟可执行循环",
-          "body": "20分钟备课→10分钟完整录制→10分钟回看（任务落实、语言、板书、评价）→10分钟修改两处并重说→5分钟英语答辩→5分钟写下次日复测项。答辩Q: Why did you use a checklist? 模型：“It helps students check the key information and improve their drafts. They can see what to change.” Q: How would you teach intonation instead? 模型：“I would model different tones, ask students to notice the attitude, and let them practise in a dialogue.”"
+          "heading": "本节45分钟 实做顺序",
+          "body": "固定第39页GOOD NEWS：20分钟独立备课→5分钟规定问题→10分钟试讲→5分钟答辩→5分钟立即写出两处最影响理解的问题。规定问题练“学生怕互评/只按语法错数评分”，答辩解释评价标准与弱生支架。"
         }
       ],
       "englishPractice": [
@@ -2843,40 +4253,91 @@
         "听力课PWP(解析版） 第1页（文件页序）"
       ],
       "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d4-l5-practice-1",
+          "type": "performance",
+          "minutes": 45,
+          "prompt": "连续完成45分钟。回看核对朗读、板书、体裁结构、写作练习、评价修改五项，记录证据时刻。",
+          "answer": "合格证据是录音里出现了对应动作和具体任务；仅说“我会评价”不算已展示评价。每个错项写改正后的一句话或板书，并在明天复测。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d4-l5-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "写作模拟漏了过程评价，补哪一个具体动作？",
+          "answer": "给可见检查表，学生提出一优点一改进并实际修改。",
+          "withinLessonId": "d4-l5"
+        },
+        {
+          "id": "d4-l5-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "写作模拟漏了过程评价，补哪一个具体动作？",
+          "answer": "给可见检查表，学生提出一优点一改进并实际修改。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l5-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "写作模拟漏了过程评价，补哪一个具体动作？",
+          "answer": "给可见检查表，学生提出一优点一改进并实际修改。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l5-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "写作模拟漏了过程评价，补哪一个具体动作？",
+          "answer": "给可见检查表，学生提出一优点一改进并实际修改。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d4-l6",
       "day": 4,
-      "title": "考前回收：错词、题卡、评分动作一次提取",
-      "minutes": 30,
+      "title": "结构化35分钟：六题实答＋两题重答＋晚间复习",
+      "minutes": 35,
       "core": "最后回收像整理登机行李：只带最常用的课堂英语、流程和错误清单，不再把整套资料重新搬一遍。",
       "importance": "★核心考点：把前几节的核心动作稳定下来；☆次要知识：拓展术语和过长模板不再增加。",
       "exam": "用抽取练习检查你能否在陌生题卡上完成：看要求、定核心、列任务、板书、评价。官方分值用于分配精力，不代表固定环节分数。",
       "details": [
         {
-          "heading": "三分钟题卡法",
-          "body": "圈内容、动作、语言、时长四类词；用一句话写“今天教什么”；写三个学生产出；画箭头板书；留一分钟检查。"
+          "heading": "0—12分钟 六题口答",
+          "body": "每题30秒思考＋约90秒回答，练写作互评、隐私与沟通、设备故障、活动组织、具体评价和关爱差异。不给自己加新的长篇万能稿。"
         },
         {
-          "heading": "错词清单",
-          "body": "只保留今天仍读不稳且会影响课堂的5个词：例如appreciate、organized、mandolin、intonation、stereotype。每词听—跟读—脱稿说句子。"
+          "heading": "12—22分钟 只改两题",
+          "body": "最差两题各用5分钟：听录音→定位缺失动作→用一段60—90秒重答。具体检查是否保护学生、是否回应对方关切、是否有可观察的后续。"
         },
         {
-          "heading": "高频指令",
-          "body": "优先复习look at、work in pairs、find evidence、use one detail、check your answer、report your idea。短句准确比长模板稳。"
+          "heading": "22—27分钟 答辩两问",
+          "body": "How does the checklist help students revise? / How do you know students can use the pronunciation skill? 用本次草稿修改或新语境朗读举证，不说“所有学生一定会了”。"
         },
         {
-          "heading": "明日安排",
-          "body": "12月5日做闭卷流程、两题结构化、一次10分钟模拟和早睡；不在最后一晚扩充新课型。"
+          "heading": "27—32分钟 当晚混合提取",
+          "body": "不看稿说通知四要素、coffee组织作用、两组连读边界与两种态度语调。每项答不出只补该项，不再通读整套。"
         },
         {
-          "heading": "闭卷题与答案：只看任务先回答",
-          "body": "①GOOD NEWS四项信息是什么？答案：swimming competitions / Red Lake /11:30 am every Saturday / children under 12。②coffee文章为什么不只教单词？答案：题卡要语篇，必须展示对比与发展逻辑。③intonation课必须出现哪四个学生动作？答案：听辨态度→模仿→情境表达→同伴判断；教师先有对比示范。④说两句具体评价：例如“Your notice includes the place. Please add the time.”、“Your rising tone shows interest. Now try a less interested response.”"
-        },
-        {
-          "heading": "30分钟实际回收",
-          "body": "不看稿答四题8分钟；查漏补缺4分钟；从今日错词中选5个，各听—跟—句中说共8分钟；抽原GOOD NEWS卡，3分钟写四类要求和三个任务；用2分钟说流程，再用5分钟把错句重录。今天能答出的不再连续重读十遍，明早再提取。"
+          "heading": "32—35分钟 明日抽查定位",
+          "body": "写最多3项明日模拟前需复测的问题；把证件、路线未定项单列，不熬夜补新资料。"
         }
       ],
       "englishPractice": [
@@ -2940,12 +4401,113 @@
       "answer": "选B。它直接检查流程、发音、审题和任务设计，是有限时间内最可迁移的练习。",
       "answerExplanation": "A、C、D不能稳定转化为考场动作。",
       "sources": [
-        "高中英语教师资格证面试练习题(1) 第39页（文件页序）",
-        "高中英语教师资格证面试练习题(1) 第35页（文件页序）",
-        "听力课PWP(解析版） 第1页（文件页序）"
+        "姜姜结构化考前8页纸【讲义版】（教育实践/沟通主题）",
+        "backup_诉冬时 结构化问题模板（分类与处理框架）"
       ],
-      "sourceNote": "机构整理资料用作练习；未据此认定为官方题库。引用页码指PDF文件页序。",
-      "materialsIncluded": true
+      "sourceNote": "以下是依据本次资料情境与处理框架改编的练习题，参考要点由课程整理，不是官方标准答案或本次考场原题。",
+      "materialsIncluded": true,
+      "practiceTasks": [
+        {
+          "id": "d4-l6-practice-1",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生作文被同伴公开嘲笑，从此不肯写，你怎么办？",
+          "answer": "立即制止嘲笑，保护学生尊严并表达支持；私下倾听、核实和与相关学生沟通；重新示范基于标准、具体友善的反馈，允许先小范围展示并提供支架；关注其后续表达与关系修复。不能强迫当众再读证明勇敢。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l6-practice-2",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "家长要求在群里公布全班成绩排名，你如何回应？",
+          "answer": "理解其了解学习情况的需求；说明将通过适当、尊重学生权益的渠道提供自己孩子的具体表现和改进建议；避免公开传播其他学生个人信息；主动安排个别沟通并跟进学习支持。不擅自编造法律条款编号。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l6-practice-3",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "上课投影突然坏了，你怎么办？",
+          "answer": "先保持镇定并判断是否能短时恢复；用已备的板书、口头材料或纸质任务继续核心目标，避免全班长时间空等；课后检修并完善替代方案。不能因无投影就取消学生任务。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l6-practice-4",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "让你组织英语朗读展示，怎么兼顾发音困难的学生？",
+          "answer": "先了解水平并设置人人可达的基础目标；提供短材料、示范、分层练习与自愿展示方式；评价清晰度、进步与意义表达，不只比口音；鼓励同伴支持和后续练习。不能把困难学生一律排除。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l6-practice-5",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "学生互评作文只圈错词，怎么办？",
+          "answer": "先检查教师是否给过清楚标准与示范；用一篇短文示范内容、组织、语言三维反馈；要求先写一条有依据的优点，再给一条可执行改进；学生立即修改并核对。不能把问题简单归咎于学生不认真。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d4-l6-practice-6",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "怎样在日常英语课做一名有仁爱之心的老师？",
+          "answer": "用具体行动回答：了解差异、提供适切支架、耐心反馈、平等对待并保护表达信心；同时坚持真实要求和成长标准；举一例并说明如何看后续效果。仁爱不等于降低所有要求或只表扬。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        }
+      ],
+      "structuredQuestionCount": 6,
+      "section": "结构化与答辩",
+      "retrievalSchedule": [
+        {
+          "id": "d4-l6-review-10m",
+          "stage": "10m",
+          "date": "2026-12-04",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "学生作文被嘲笑，第一步与后续分别什么？",
+          "answer": "先制止、保护尊严；私下了解，示范友善具体反馈并跟进。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l6-review-evening",
+          "stage": "evening",
+          "date": "2026-12-04",
+          "when": "当天最后一节的混合回忆中择一抽查",
+          "minutes": 2,
+          "prompt": "学生作文被嘲笑，第一步与后续分别什么？",
+          "answer": "先制止、保护尊严；私下了解，示范友善具体反馈并跟进。",
+          "withinLessonId": "d4-l6"
+        },
+        {
+          "id": "d4-l6-review-next",
+          "stage": "next-day",
+          "date": "2026-12-05",
+          "when": "次日第一节先闭卷提取；错项看短段后立即重答",
+          "minutes": 2,
+          "prompt": "学生作文被嘲笑，第一步与后续分别什么？",
+          "answer": "先制止、保护尊严；私下了解，示范友善具体反馈并跟进。",
+          "withinLessonId": "d5-l1"
+        },
+        {
+          "id": "d4-l6-review-final",
+          "stage": "pre-exam",
+          "date": "2026-12-05",
+          "when": "考前最终混合提取；因考试临近，分别间隔2天/1天，不冒称已满3天",
+          "minutes": 2,
+          "prompt": "学生作文被嘲笑，第一步与后续分别什么？",
+          "answer": "先制止、保护尊严；私下了解，示范友善具体反馈并跟进。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l1",
@@ -3002,7 +4564,32 @@
       "answer": "B把有限时间用在真实缺口上。顺利回答的内容通过模拟再次使用即可。",
       "sources": [
         "五日前四天课程；间隔提取安排"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d5-l1-practice-1",
+          "type": "oral",
+          "minutes": 20,
+          "prompt": "用12分钟闭卷答原卡12题，给八种课型各说一个可检验的学生产出；余8分钟只补三处错项。",
+          "answer": "阅读：证据支持判断；词汇：语境恰当用词；语法：规则支持独立表达；听力：从声音完成信息表；口语：交换信息并回应；写作：有结构的草稿与修改；语篇：解释组织/段间关系；语音：可辨认、可迁移的读音或语调。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d5-l1-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "八课型各说一个学生可交出的结果。",
+          "answer": "按本卡八类答案检查是否具体，不能只说培养能力。",
+          "withinLessonId": "d5-l1"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l2",
@@ -3083,7 +4670,32 @@
       "answer": "B。that he reported修饰news，reported缺宾语，由关系代词that承担；不能仅见抽象名词＋that就判同位语。",
       "sources": [
         "d063 PDF第36页；模拟辨别句为课程配套练习"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d5-l2-practice-1",
+          "type": "performance",
+          "minutes": 40,
+          "prompt": "按第36页及本卡要求完成20分钟备课→规定问题5分钟→试讲10分钟→答辩5分钟。先独立完成，再看解析。",
+          "answer": "根据本卡现有“模拟后核对/参考/答辩”检查具体内容；不以读完解析冒充完成模拟。录音、板书与一项学生独立任务是本轮证据。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d5-l2-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "The news that he reported...中that做什么？",
+          "answer": "指news并作reported宾语，为定语从句；不同于本卡解释decision内容。",
+          "withinLessonId": "d5-l2"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l3",
@@ -3164,7 +4776,32 @@
       "answer": "B将范文结构转为新文本输出，并让学生依据标准修改。",
       "sources": [
         "d063 PDF第48页；课程编写常州示范与评价表"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d5-l3-practice-1",
+          "type": "performance",
+          "minutes": 40,
+          "prompt": "按第48页及本卡要求完成20分钟备课→规定问题5分钟→试讲10分钟→答辩5分钟。先独立完成，再看解析。",
+          "answer": "根据本卡现有“模拟后核对/参考/答辩”检查具体内容；不以读完解析冒充完成模拟。录音、板书与一项学生独立任务是本轮证据。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d5-l3-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "仿写不是替换地名，你要保留和迁移什么？",
+          "answer": "迁移组织、表达和针对读者的信息选择，并独立写修改。",
+          "withinLessonId": "d5-l3"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l4",
@@ -3245,7 +4882,32 @@
       "answer": "B保留what they were doing这个意义单位；具体自然停顿可有差异，重点是不要任意拆词组。",
       "sources": [
         "d063 PDF第19页；课程配套迁移句"
-      ]
+      ],
+      "practiceTasks": [
+        {
+          "id": "d5-l4-practice-1",
+          "type": "performance",
+          "minutes": 40,
+          "prompt": "按第19页及本卡要求完成20分钟备课→规定问题5分钟→试讲10分钟→答辩5分钟。先独立完成，再看解析。",
+          "answer": "根据本卡现有“模拟后核对/参考/答辩”检查具体内容；不以读完解析冒充完成模拟。录音、板书与一项学生独立任务是本轮证据。",
+          "criteria": "先独立作答，再核对依据；答案能落到具体材料。",
+          "includedInLesson": true
+        }
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d5-l4-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "为什么不能what/they/were/doing逐词停？",
+          "answer": "破坏意义单位；相关词应连贯，边界根据意思与节奏。",
+          "withinLessonId": "d5-l4"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l5",
@@ -3316,36 +4978,61 @@
       "answer": "C包含表现、影响与可实施改进；不夸大结果，也不是泛泛表态。",
       "sources": [
         "官方教学评价维度；三轮模拟表现"
-      ]
+      ],
+      "retrievalSchedule": [
+        {
+          "id": "d5-l5-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "指出三轮模拟各一处已实际改正的问题。",
+          "answer": "须能说改前、改后和录音/板书依据，不能空泛说更熟练了。",
+          "withinLessonId": "d5-l5"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "practiceTasks": [
+        {
+          "id": "d5-l5-practice-1",
+          "type": "performance",
+          "minutes": 60,
+          "prompt": "三轮每轮20分钟：回听5分钟，定位两处高影响问题5分钟，重讲最差2分钟并核对5分钟，再用新例句验证5分钟。",
+          "answer": "每轮留下改前→改后→证据共两项，三轮合计六项。例如删重复主语并解释who的作用、把空泛互评改为明确检查表、把逐词停顿改成意义边界。",
+          "criteria": "能播放或复述改正后的片段，不只在清单写“加强语法/更自信”。",
+          "includedInLesson": true
+        }
+      ],
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     },
     {
       "id": "d5-l6",
       "day": 5,
-      "title": "考前收拢 四十分钟后停止新增",
+      "title": "结构化与收拢40分钟：四题复答＋三问答辩",
       "minutes": 40,
       "core": "考前最后一段像起飞前收妥行李：确认关键动作能完成，然后让自己有精力赴考。继续塞新材料会挤掉已学内容的稳定提取。",
       "importance": "☆收拢任务：保证现场可执行与到场准备。不会凭此承诺通过。",
       "exam": "以本人准考证和考点通知为准；听清考官指令，不把培训经验当本地硬规则。",
       "details": [
         {
-          "heading": "前15分钟 最后提取",
-          "body": "闭卷说10条已练课堂句：预测、主旨、细节、证据、搭档、词义、比较、纠错、总结、作业。再说结构化顺序：当下处理→事实原因→具体措施→跟进。错哪条只重练哪条。"
+          "heading": "0—8分钟 四道旧题复答",
+          "body": "下面四题每题约30秒想＋90秒答，完全不看答案。今天三轮模拟另已练6道规定问题，本块检查常见处理原则能否稳定取回。"
         },
         {
-          "heading": "随后10分钟 一个小段",
-          "body": "从今天最差2分钟里挑一段再讲一次。可以换用更熟悉、意思准确的课堂措辞；题卡要求朗读的原文不随意改写。若脑中一片空白，用当前任务回到主线：Let us look at this example；再组织学生观察。"
+          "heading": "8—16分钟 两处定点修正",
+          "body": "只改两题各4分钟，补齐安全/尊重/具体行动/跟进中遗漏部分，再独立说一遍。若已稳定，用更简短措辞说清同样行动，不继续加长。"
         },
         {
-          "heading": "最后15分钟 到场准备",
-          "body": "核准考证地点、12月6日进入候考室时间、交通与出发时间；准备有效实体身份证件和准考证。把需存放的电子设备按考点要求处理。网上课程与点读仅备考使用，考试不依赖设备。安排充足睡眠，不新增长稿。"
+          "heading": "16—22分钟 三问英语答辩",
+          "body": "Why did you choose this activity? / How would you support students who struggle? / What would you improve? 每问2分钟先答30—60秒，再根据刚才三轮教学各补一个真实例子。"
         },
         {
-          "heading": "现场卡顿的简短处理",
-          "body": "口误：Let me correct that，然后给正确句继续。没听清追问：Could you please repeat the question?。答辩发现不足：说明具体改进，不连续道歉。学生假设不能都“完美回答”，要展示一次有意义提示或反馈。"
+          "heading": "22—30分钟 最后提取",
+          "body": "混合说四条指令、八课型各一项产出、今天仍错的三个词；遇到陌生词用熟悉且准确的表达替换。只查现有错项，不开启新课。"
         },
         {
-          "heading": "学习记录",
-          "body": "网站自动保存本设备的课程答题、完成状态和收藏；换设备先导出记录，再在另设备联网打开同一网址导入。离线不等于自动云同步。首次离线准备完成后再断网；任意英语TTS依赖设备离线音色，课程示范音频可缓存。"
+          "heading": "30—40分钟 出发准备与收拢",
+          "body": "核对有效实体身份证件、准考证、考点、进入候考室时间、交通与提前量；把必要物品放好，结束新增学习。12月6日早晨至多轻声复述已熟开场，不为“满3天”额外安排新复习。"
         }
       ],
       "englishPractice": [
@@ -3392,8 +5079,64 @@
       "correctAnswer": "B",
       "answer": "B是局部补救。此时继续扩大课程会挤掉已经需要完成的开口与休息。",
       "sources": [
-        "江苏考前提醒；本课程收拢安排"
-      ]
+        "姜姜结构化考前8页纸【讲义版】（教育实践/沟通主题）",
+        "backup_诉冬时 结构化问题模板（分类与处理框架）"
+      ],
+      "practiceTasks": [
+        {
+          "id": "d5-l6-practice-1",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "复答：学生说英语没用并起哄。先处理什么，课后做什么？",
+          "answer": "先稳定课堂并保护尊严、恢复当前任务；课后核实原因，给实际使用情境与适切支持，约定并观察参与改变。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d5-l6-practice-2",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "复答：学生身体不适。你的第一步是什么？",
+          "answer": "安全与及时专业求助优先；组织秩序、按校方流程联系有关人员与监护人，不能先做原因分析或超越能力施救。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d5-l6-practice-3",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "复答：家长质疑小组活动无效。怎样证明不是空话？",
+          "answer": "承认并核对具体问题，给个人角色、个人产出与评价证据，约定观察期并反馈；不是只背理念。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        },
+        {
+          "id": "d5-l6-practice-4",
+          "type": "oral",
+          "minutes": 2,
+          "prompt": "复答：同事说你只有讲解、没有学生任务。怎样落实改进？",
+          "answer": "回看实例，删重复解释，设计明确产出与评价的独立任务，邀请再次观察比较；不止表态虚心接受。",
+          "criteria": "先处理本题最紧迫问题；尊重学生与沟通对象；给具体行动及可观察跟进；60—90秒说清，不以口号填时间。",
+          "includedInLesson": true
+        }
+      ],
+      "structuredQuestionCount": 4,
+      "section": "结构化与答辩",
+      "sourceNote": "以下是依据本次资料情境与处理框架改编的练习题，参考要点由课程整理，不是官方标准答案或本次考场原题。",
+      "retrievalSchedule": [
+        {
+          "id": "d5-l6-review-10m",
+          "stage": "10m",
+          "date": "2026-12-05",
+          "when": "学习关键点约10分钟后，在本节后段或下一卡先闭卷抽查",
+          "minutes": 2,
+          "prompt": "先闭卷说出发必带物品、候考时间和一个稳定的开场。",
+          "answer": "实体有效身份证件、准考证、本人候考时段/地点；开场清楚简短，不新增词。",
+          "withinLessonId": "d5-l6"
+        }
+      ],
+      "reviewBudgetNote": "复测从上述问题中抽取本轮错项和代表题；同一块最多2—4题，已计入卡内复习分钟，不把每张卡的全部复测机械叠加。",
+      "taskBudgetNote": "以下实做题、复测和英语跟读均包含在本节标注时长内，不另叠加。"
     }
   ],
   "sources": [
@@ -3443,5 +5186,204 @@
     "板书是否支持重点，内容不过满；实际试讲能否在10分钟内完成。",
     "答辩是否解释本节的真实设计，并提出一项可实施改进。"
   ],
-  "courseVersion": "hset-curated-course-20261201-v2"
+  "courseVersion": "hset-curated-course-20261201-v2",
+  "archivedDays": [
+    {
+      "id": "day1",
+      "date": "2026-12-01",
+      "title": "从零入门 讲成一节阅读课",
+      "totalMinutes": 240,
+      "blocks": [
+        {
+          "title": "先看题卡 教对内容",
+          "minutes": 20,
+          "task": "看见一篇文章，先看“基本要求”。这张题卡主要教连读，不是把故事当阅读课讲完。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l1"
+          ]
+        },
+        {
+          "title": "把12句课堂英语练到能用",
+          "minutes": 35,
+          "task": "课堂英语是你组织活动的工具，像交通指示牌：让学生知道去哪里、做什么、交什么结果。短而准确的指令比长篇欢迎词有用。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l2"
+          ]
+        },
+        {
+          "title": "阅读课 读懂 卧虎藏龙 的教学主线",
+          "minutes": 60,
+          "task": "这两处分别承载作者评价和动作描写。阅读教学要让学生据此解释观点，并会在语境中使用词汇。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l3"
+          ]
+        },
+        {
+          "title": "两轮试讲 让阅读课真的讲得出来",
+          "minutes": 70,
+          "task": "教案是路线图，开口试讲才是走路。先走一遍才能发现卡词、绕路和漏站；一直抄地图不会自动会走。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l4"
+          ]
+        },
+        {
+          "title": "结构化 四种情境用具体行动回答",
+          "minutes": 35,
+          "task": "结构化像值班老师现场处理事：先处理眼前最需要做的事，再了解原因，再改进跟进。每题矛盾不同，不能拿同一段大道理到处套。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l5"
+          ]
+        },
+        {
+          "title": "当天闭卷回忆 明天只复习卡点",
+          "minutes": 20,
+          "task": "复习像查消防通道：要亲自走一下，才知道哪处堵住。看稿觉得熟，不能证明合上后说得出。",
+          "doneCriteria": "完成学习卡中的具体练习，提交互动题并核对解析；口头／试讲任务按卡内要求完成。",
+          "lessonIds": [
+            "d1-l6"
+          ]
+        }
+      ],
+      "review": "今天末次闭卷回忆；12月2日、4日、5日会安排复现。",
+      "shortTitle": "4小时 · 6节",
+      "archived": true,
+      "archiveNote": "12月1日原学习日，保留基础卡；不计入12月2日至5日剩余16小时。"
+    }
+  ],
+  "foundationLessonIds": [
+    "d1-l1",
+    "d1-l2",
+    "d1-l3",
+    "d1-l4",
+    "d1-l5",
+    "d1-l6"
+  ],
+  "scheduleRevision": "remaining-20261202-four-days-v1",
+  "coverageMap": [
+    {
+      "type": "阅读",
+      "date": "2026-12-02",
+      "lessonIds": [
+        "d2-l1",
+        "d2-l5"
+      ],
+      "output": "主旨/态度/证据问答＋影评阅读试讲"
+    },
+    {
+      "type": "语法",
+      "date": "2026-12-02",
+      "lessonIds": [
+        "d2-l2",
+        "d2-l3"
+      ],
+      "output": "定语从句观察、规则、纠错和社团介绍；12/5同位语从句迁移"
+    },
+    {
+      "type": "词汇",
+      "date": "2026-12-02",
+      "lessonIds": [
+        "d2-l4",
+        "d2-l5"
+      ],
+      "output": "四词语境推断、搭配与有理由的推荐"
+    },
+    {
+      "type": "听力",
+      "date": "2026-12-03",
+      "lessonIds": [
+        "d3-l2",
+        "d3-l5"
+      ],
+      "output": "不同层次两次听取任务＋特点/证据/效果表＋听后评价"
+    },
+    {
+      "type": "口语",
+      "date": "2026-12-03",
+      "lessonIds": [
+        "d3-l3",
+        "d3-l4"
+      ],
+      "output": "旅行信息差与许可/请求角色任务，交换角色并报告"
+    },
+    {
+      "type": "写作",
+      "date": "2026-12-04",
+      "lessonIds": [
+        "d4-l1",
+        "d4-l2",
+        "d4-l5"
+      ],
+      "output": "通知提纲、草稿、检查表和修改；12/5城市仿写迁移"
+    },
+    {
+      "type": "语篇",
+      "date": "2026-12-04",
+      "lessonIds": [
+        "d4-l3"
+      ],
+      "output": "coffee文章组织与段落作用结构图及证据问题"
+    },
+    {
+      "type": "语音",
+      "date": "2026-12-04",
+      "lessonIds": [
+        "d4-l4"
+      ],
+      "output": "连读/语调对比、辨认、模仿与新句；12/5意群停顿迁移"
+    }
+  ],
+  "structuredPlan": [
+    {
+      "dayId": "day2",
+      "date": "2026-12-02",
+      "lessonId": "d2-l6",
+      "minutes": 55,
+      "questionCount": 6,
+      "includes": "独立口答、按行动核对、重答与英语答辩；不是只看答案"
+    },
+    {
+      "dayId": "day3",
+      "date": "2026-12-03",
+      "lessonId": "d3-l6",
+      "minutes": 45,
+      "questionCount": 6,
+      "includes": "独立口答、按行动核对、重答与英语答辩；不是只看答案"
+    },
+    {
+      "dayId": "day4",
+      "date": "2026-12-04",
+      "lessonId": "d4-l6",
+      "minutes": 35,
+      "questionCount": 6,
+      "includes": "独立口答、按行动核对、重答与英语答辩；不是只看答案"
+    },
+    {
+      "dayId": "day5",
+      "date": "2026-12-05",
+      "lessonId": "d5-l6",
+      "minutes": 40,
+      "questionCount": 4,
+      "includes": "独立口答、按行动核对、重答与英语答辩；不是只看答案"
+    }
+  ],
+  "planningStart": "2026-12-02",
+  "examDate": "2026-12-06",
+  "examUserTime": "07:30",
+  "githubReferences": [
+    {
+      "title": "教资面试准备 · 结构化题型",
+      "url": "https://github.com/zj962455-hub/teacher_Qualification_Certificate/blob/HEAD/04-%E9%9D%A2%E8%AF%95%E5%87%86%E5%A4%87.md",
+      "description": "个人备考笔记，可补充应急应变、人际沟通等题型。评分看教育考试院的面试大纲。"
+    },
+    {
+      "title": "试讲镜",
+      "url": "https://github.com/AgentQu/shijiang-ai-coach",
+      "description": "开源试讲复盘项目，可借鉴它的练习方式。回听一段录音，记下要改的原话和时间点，再重讲一次。"
+    }
+  ]
 }

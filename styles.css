@@ -11,3 +11,17 @@
 .practice-switch{display:inline-flex;margin-bottom:18px}
 .practice-switch button{font-size:14px;padding:10px 14px}
 .practice-switch #doc-count{font-size:12px}
+
+.reader-sentence{min-width:0;overflow-wrap:anywhere}
+.text-line.speakable{display:flex;align-items:flex-start;gap:12px}
+.reader-play{flex:0 0 auto;min-width:38px;min-height:36px;padding:4px 8px;color:var(--teal);font-size:12px;line-height:1}
+.pagination select{color:var(--teal);border:1px solid var(--line);border-radius:6px;background:var(--card);padding:5px}
+.page-end{margin-top:16px;justify-content:flex-end}
+.lesson-audio-row{display:flex;gap:12px;align-items:flex-start}
+.lesson-audio-row button{flex:none}
+.english-practice-text{font:19px/1.55 Georgia,serif;color:var(--teal);overflow-wrap:anywhere}
+.course-coverage{font-size:13px;color:var(--teal);font-weight:600}
+.lesson-exercises .exercise-item,.lesson-retrieval details{border-top:1px solid var(--line);padding:12px 0}
+.lesson-exercises summary,.lesson-retrieval summary{color:var(--teal);cursor:pointer;font-size:13px}
+.document h2{scroll-margin-top:70px}
+.structured-shortcut{margin:12px 0 18px}

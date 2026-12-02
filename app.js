@@ -9,6 +9,10 @@
   const days = Array.isArray(study.days) ? study.days : [];
   const phrases = Array.isArray(study.phrases) ? study.phrases : [];
   const lessons = Array.isArray(study.lessons) ? study.lessons : [];
+  const reader = window.READER_DATA?.documents || {};
+  const readerAudio = window.READER_AUDIO || {};
+  const wordAudio = window.READER_WORD_AUDIO || {};
+  const courseAudio = window.READER_COURSE_AUDIO || {};
   const key = 'high-english-interview-study-v1';
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (_) { saved = {}; }
@@ -16,8 +20,10 @@
   const rateWasDefault = saved.audioSpeedVersion !== 2 && savedRate === 0.8;
   const courseMigrated = !!study.courseVersion && Object.keys(saved).length > 0 && saved.courseVersion !== study.courseVersion;
   if (courseMigrated) { saved.completed = {}; saved.lessonAnswered = {}; saved.lessonResponses = {}; saved.lesson = 0; }
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date());
+  const todayIndex = days.findIndex(day => day.date >= today);
   const state = {
-    view: 'route', day: Number.isInteger(saved.day) ? saved.day : 0,
+    view: 'route', day: todayIndex >= 0 ? todayIndex : Math.max(0, days.length - 1),
     documentId: typeof saved.documentId === 'string' ? saved.documentId : '',
     pages: saved.pages && typeof saved.pages === 'object' ? saved.pages : {},
     completed: saved.completed && typeof saved.completed === 'object' ? saved.completed : {},
@@ -38,11 +44,7 @@
   const searchIndex = new Map(documents.map(doc => [doc.id,
     [doc.title, doc.group, doc.note, doc.priority, ...(doc.aliases || []), ...(doc.pages || []).map(page => page.text || '')].join(' ').toLowerCase()
   ]));
-  const practicePages = new Map(documents.map(doc => [doc.id, (doc.pages || []).map((page, index) => ({
-    number: index + 1,
-    scanned: page.method === 'ocr',
-    lines: practiceLines(doc, page.text)
-  })).filter(page => page.lines.length)]));
+  const practicePages = new Map(documents.map(doc => [doc.id, reader[doc.id] || []]));
   const practiceDocuments = documents.filter(doc => practicePages.get(doc.id).length);
   const presets = [
     { name: '备课', minutes: 20, hint: '看清题本基本要求，确定目标、重难点、教学流程与板书。计时只模拟备课时间。' },
@@ -83,12 +85,14 @@
   }
   let offlineText = '首次联网打开后，可保存课程、英文跟读文字和示范音频离线使用。';
   let materialDownloadText = '';
+  let readerDownloadText = '';
+  let readerDownloadBusy = false;
   let materialBytes = 0;
   let materialDownloadBusy = false;
   function renderOfflineCard() {
     const card = el('div', { class: 'offline-card card' });
     card.append(el('h3', { text: '离线学习与学习记录' }), el('p', { class: 'offline-status', role: 'status', text: offlineText }));
-    card.append(el('p', { class: 'small muted', text: '课程和记录保存在这台设备。换设备先联网打开同一网址，再导入学习记录；完全离线时不会自动跨设备同步。任意单词点读需设备自带离线英语音色；已附的示范音频不依赖系统语音。' }));
+    card.append(el('p', { class: 'small muted', text: '课程和记录保存在这台设备。换设备先联网打开同一网址，再导入学习记录；完全离线时不会自动跨设备同步。点过的英文音频会自动保存，也可一次保存全部跟读音频。' }));
     const saveMaterials = button(materialDownloadBusy ? '正在保存原件…' : `保存全部原件与扫描图${materialBytes ? `（约${(materialBytes/1048576).toFixed(1)} MB）` : ''}`, async () => {
       if (!('serviceWorker' in navigator)) { updateOfflineText('此浏览器不支持离线安装；请使用当前版本 Safari、Chrome 或 Edge。'); return; }
       if (!navigator.onLine) { updateOfflineText('保存全部原件需要联网；已缓存的课程仍可继续。'); return; }
@@ -97,8 +101,19 @@
       if (!worker) { updateOfflineText('离线课程还在准备，请稍后重试。'); return; }
       materialDownloadBusy = true; renderRoute(); worker.postMessage({type:'CACHE_MATERIALS'});
     });
+    const saveReader = button(readerDownloadBusy ? '正在保存跟读音频…' : '保存全部英语跟读音频', async () => {
+      if (!navigator.onLine || !navigator.serviceWorker?.controller) {
+        updateOfflineText('请联网打开网站，等离线课程准备好后再保存跟读音频。');
+        return;
+      }
+      readerDownloadBusy = true;
+      renderRoute();
+      navigator.serviceWorker.controller.postMessage({type:'CACHE_READER'});
+    });
+    saveReader.disabled = readerDownloadBusy;
     saveMaterials.disabled = materialDownloadBusy;
-    card.append(el('div', { class: 'inline-actions' }, [saveMaterials, button('导出学习记录', exportProgress)]));
+    card.append(el('div', { class: 'inline-actions' }, [saveReader, saveMaterials, button('导出学习记录', exportProgress)]));
+    card.append(el('p', { class: 'small muted reader-download-status', role: 'status', text: readerDownloadText }));
     card.append(el('p', { class: 'small muted material-download-status', role: 'status', text: materialDownloadText || '原件体积较大，可选保存；不保存也能离线学习课程、读题和练英语音频。浏览器清理数据会移除离线副本。' }));
     return card;
   }
@@ -109,7 +124,12 @@
     if (!('serviceWorker' in navigator) || !window.isSecureContext) { updateOfflineText('当前打开方式不支持离线安装；公开 HTTPS 网站首次联网打开后才能保存离线课程。'); return; }
     navigator.serviceWorker.addEventListener('message', event => {
       const data = event.data || {};
-      if (data.type === 'CORE_READY') updateOfflineText('课程、英文跟读文字与示范音频已保存，可离线打开。');
+      if (data.type === 'CORE_READY') updateOfflineText('课程、英文资料文字和课程示范音频已保存，可离线打开。');
+      if (data.type === 'READER_PROGRESS' || data.type === 'READER_DONE') {
+        readerDownloadText = `跟读音频已保存 ${data.done}/${data.total} 段${data.failed ? `，${data.failed} 段可重试` : ''}`;
+        $$('.reader-download-status').forEach(node => { node.textContent = readerDownloadText; });
+        if (data.type === 'READER_DONE') { readerDownloadBusy = false; renderRoute(); }
+      }
       if (data.type === 'MATERIAL_PROGRESS' || data.type === 'MATERIAL_DONE') {
         materialDownloadText = `原件保存：${data.done}/${data.total}，${(data.bytes/1048576).toFixed(1)}/${(data.totalBytes/1048576).toFixed(1)} MB${data.failed ? `；${data.failed}项未成功，可联网重试` : ''}`;
         $$('.material-download-status').forEach(node => { node.textContent = materialDownloadText; });
@@ -149,7 +169,15 @@
     if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`);
   }
   function totalMinutes() { return days.reduce((sum, day) => sum + (day.blocks || []).reduce((n, block) => n + Number(block.minutes || 0), 0), 0); }
-  function doneMinutes() { return days.reduce((sum, day, di) => sum + (day.blocks || []).reduce((n, block, bi) => n + (state.completed[`${di}-${bi}`] ? Number(block.minutes || 0) : 0), 0), 0); }
+  function taskKey(day, block, index, optional = false) {
+    return block.id || `${optional ? 'optional-' : ''}${day.id || days.indexOf(day)}-${index}`;
+  }
+  function taskDone(day, block, index) {
+    return state.completed[taskKey(day, block, index)] ?? !!(block.lessonIds?.length && block.lessonIds.every(id => state.lessonAnswered[id]));
+  }
+  function doneMinutes() { return days.reduce((sum, day) => sum + (day.blocks || []).reduce((n, block, bi) => n + (taskDone(day, block, bi) ? Number(block.minutes || 0) : 0), 0), 0); }
+  const dayLessonIds = day => (day?.blocks || []).flatMap(block => block.lessonIds || []);
+  const lessonOrder = [...new Set(days.flatMap(dayLessonIds))];
   function routeProgress() {
     const total = totalMinutes(); const done = doneMinutes();
     return { total, done, percent: total ? Math.min(100, Math.round(done / total * 100)) : 0 };
@@ -169,12 +197,15 @@
   function openLesson(reference) {
     const index = lessons.findIndex(item => item.id === reference || item.title === reference);
     if (index < 0) return;
+    const day = days.findIndex(item => dayLessonIds(item).includes(lessons[index].id));
+    if (day >= 0 && day !== state.day) { state.day = day; renderRoute(); }
+    stopSpeech(false);
     state.lesson = index; persist(); setView('coach');
     $('#view-coach').scrollIntoView({ block: 'start' });
   }
   function startSelectedDay() {
     const day = days[state.day];
-    const references = (day?.blocks || []).flatMap(block => block.lessonIds || []);
+    const references = dayLessonIds(day);
     const reference = references.find(ref => !state.lessonAnswered[ref]) || references[0];
     if (reference) openLesson(reference); else setView('coach');
   }
@@ -182,14 +213,13 @@
     const host = clear($('#view-route')); const overview = study.overview || {};
     const progress = routeProgress();
     host.append(el('div', { class: 'hero' }, [
-      el('div', {}, [el('span', { class: 'eyebrow', text: overview.kicker || '12 月 1 日 — 12 月 5 日' }), el('h1', { text: overview.title || '今日课程' }), el('p', { text: overview.subtitle || '按顺序完成今天的小节。每节先看讲解，再作答和开口练习。' }), button('开始今天第一节 →', startSelectedDay, 'primary-button')]),
+      el('div', {}, [el('span', { class: 'eyebrow', text: overview.kicker || '12 月 2 日 — 12 月 5 日' }), el('h1', { text: overview.title || '今日课程' }), el('p', { text: overview.subtitle || '按顺序完成今天的小节。每节先看讲解，再作答和开口练习。' }), button('开始今日课程 →', startSelectedDay, 'primary-button')]),
       el('div', { class: 'hero-stats' }, [el('div', { class: 'stat' }, [el('strong', { text: String(days.length || 5) }), el('span', { text: '天 · 冲刺窗口' })]), el('div', { class: 'stat' }, [el('strong', { text: String(progress.total ? progress.total / 60 : 20) }), el('span', { text: '小时 · 总预算' })]), el('div', { class: 'stat' }, [el('strong', { text: `${progress.percent}%` }), el('span', { text: '计划任务已完成' })])])
     ]));
     if (courseMigrated) host.append(el('p', { class: 'small muted', text: '课程已整合，旧资料收藏和页码保留；课程完成状态从新课程开始。' }));
     if (overview.notice) host.append(el('div', { class: 'notice', text: overview.notice }));
     if (overview.examTime) host.append(el('p', { class: 'small muted', text: `你的考试安排：${overview.examTime}` }));
-    host.append(renderOfflineCard());
-    host.append(el('div', { class: 'section-line' }, [el('h2', { text: '按顺序学，不用自己选资料' }), el('span', { class: 'muted small', text: `已完成 ${progress.done} / ${progress.total || 1200} 分钟任务` })]));
+    host.append(el('div', { class: 'section-line' }, [el('h2', { text: '每天 4 小时学习安排' }), el('span', { class: 'muted small', text: `已完成 ${progress.done} / ${progress.total} 分钟任务` })]));
     host.append(el('div', { class: 'progress-track' }, [el('div', { class: 'progress-fill', style: `width:${progress.percent}%` })]));
     const tabs = el('div', { class: 'day-tabs', style: 'margin-top:20px' });
     days.forEach((day, index) => tabs.append(button('', () => { state.day = index; persist(); renderRoute(); }, `day-tab${state.day === index ? ' active' : ''}`)));
@@ -201,10 +231,16 @@
     if (!day) dayCard.append(el('p', { class: 'empty-state', text: '学习路线尚未载入。请确认 study-data.js 与本页面在同一文件夹中。' }));
     else {
       dayCard.append(el('span', { class: 'eyebrow', text: day.date || `第 ${state.day + 1} 天` }), el('h2', { text: day.title || '今日任务' }));
+      if (day.coverage?.length) dayCard.append(el('p', { class: 'course-coverage', text: day.coverage.join(' · ') }));
+      const structured = study.structuredPlan?.find(item => item.dayId === day.id);
+      if (structured) dayCard.append(el('div', {class:'structured-shortcut'}, [
+        button(`结构化专项 · ${structured.minutes} 分钟 →`, () => openLesson(structured.lessonId))
+      ]));
       if (day.goal || day.description) dayCard.append(el('p', { text: day.goal || day.description }));
       (day.blocks || []).forEach((block, bi) => {
-        const taskKey = `${state.day}-${bi}`;
-        const checkbox = el('input', { type: 'checkbox', checked: state.completed[taskKey], 'aria-label': `标记完成：${block.title}`, onChange: event => { state.completed[taskKey] = event.target.checked; persist(); renderRoute(); } });
+        const key = taskKey(day, block, bi);
+        const done = taskDone(day, block, bi);
+        const checkbox = el('input', { type: 'checkbox', checked: done, 'aria-label': `标记完成：${block.title}`, onChange: event => { state.completed[key] = event.target.checked; persist(); renderRoute(); } });
         const content = el('div', {}, [el('h3', { text: block.title }), el('p', { text: block.task || block.description || '' })]);
         if (block.doneCriteria) content.append(el('p', { class: 'criterion', text: `做到这一步：${block.doneCriteria}` }));
         if (Array.isArray(block.lessonIds) && block.lessonIds.length) {
@@ -216,16 +252,16 @@
         }
         const references = block.docIds || block.materials || block.references || [];
         if (Array.isArray(references) && references.length) content.append(el('div', { class: 'inline-actions', style: 'margin-top:10px' }, references.map(ref => button(typeof ref === 'object' ? ref.title : ref, () => openMatchingDocument(typeof ref === 'object' ? ref.id || ref.title : ref)))));
-        dayCard.append(el('div', { class: `task-item${state.completed[taskKey] ? ' done' : ''}` }, [checkbox, content, el('span', { class: 'minutes', text: `${block.minutes} 分钟` })]));
+        dayCard.append(el('div', { class: `task-item${done ? ' done' : ''}` }, [checkbox, content, el('span', { class: 'minutes', text: `${block.minutes} 分钟` })]));
       });
       if (day.review) dayCard.append(el('p', { class: 'review-note', text: `间隔复习：${day.review}` }));
       if (Array.isArray(day.optionalBlocks) && day.optionalBlocks.length) {
         dayCard.append(el('h3', { class: 'optional-title', text: '有余力再做 · 不计入必做计划' }));
         day.optionalBlocks.forEach((block, bi) => {
-          const taskKey = `optional-${state.day}-${bi}`;
-          const checkbox = el('input', { type: 'checkbox', checked: state.completed[taskKey], 'aria-label': `可选任务：${block.title}`, onChange: event => { state.completed[taskKey] = event.target.checked; persist(); renderRoute(); } });
+          const key = taskKey(day, block, bi, true);
+          const checkbox = el('input', { type: 'checkbox', checked: state.completed[key], 'aria-label': `可选任务：${block.title}`, onChange: event => { state.completed[key] = event.target.checked; persist(); renderRoute(); } });
           const content = el('div', {}, [el('h3', { text: block.title }), el('p', { text: block.task || '' }), block.doneCriteria ? el('p', { class: 'criterion', text: `做到这一步：${block.doneCriteria}` }) : null]);
-          dayCard.append(el('div', { class: `task-item${state.completed[taskKey] ? ' done' : ''}` }, [checkbox, content, el('span', { class: 'minutes', text: `可选 ${block.minutes} 分钟` })]));
+          dayCard.append(el('div', { class: `task-item${state.completed[key] ? ' done' : ''}` }, [checkbox, content, el('span', { class: 'minutes', text: `可选 ${block.minutes} 分钟` })]));
         });
       }
       if (day.fallback || day.fastRoute) dayCard.append(el('div', { class: 'notice', text: day.fallback || day.fastRoute }));
@@ -250,9 +286,16 @@
     if (notes.length) aside.append(el('div', { class: 'card aside-card' }, [el('h3', { text: '这几天的取舍' }), el('ul', {}, notes.map(note => el('li', { text: typeof note === 'string' ? note : note.text || note.title || '' })))]));
     if (!aside.children.length) aside.append(el('div', { class: 'card aside-card' }, [el('h3', { text: '学习顺序' }), el('p', { text: '先练能直接开口的课堂语言，再用题本完成独立备课和试讲。文件库用来定位和查漏，不必从第一页顺读到最后。' })]));
     grid.append(aside); host.append(grid);
+    host.append(renderOfflineCard());
     const spacedReview = overview.spacedReview || [];
     if (spacedReview.length) host.append(el('div', { class: 'card sources-card' }, [el('h3', { text: '按间隔复习，但每次先闭卷提取' }), el('ul', { class: 'timer-checks' }, (Array.isArray(spacedReview) ? spacedReview : [spacedReview]).map(text => el('li', { text })))]));
     if (Array.isArray(study.materialRoutes) && study.materialRoutes.length) host.append(el('div', { class: 'material-routes' }, study.materialRoutes.map(route => el('div', { class: 'card aside-card' }, [el('h3', { text: route.title }), el('p', { text: route.text })]))));
+    if (study.githubReferences?.length) {
+      const references = study.githubReferences.map(item => el('li', {}, [
+        item.description + ' ', el('a', {href: item.url, target: '_blank', rel: 'noopener noreferrer', text: item.title})
+      ]));
+      host.append(el('section', {class: 'card sources-card'}, [el('h3', {text: 'GitHub 备考参考'}), el('ul', {class: 'timer-checks'}, references)]));
+    }
     const sources = study.sources || [];
     if (sources.length) {
       const list = el('div', { class: 'source-links' });
@@ -280,7 +323,7 @@
     results.sort((a, b) => (priorityOrder[a.priority] ?? 3) - (priorityOrder[b.priority] ?? 3));
     results.forEach(doc => {
       const labels = [doc.priority, doc.group, `${practicePages.get(doc.id).length} 页含英文`].filter(Boolean);
-      list.append(el('button', { class: `file-item${state.documentId === doc.id ? ' active' : ''}`, onClick: () => selectDocument(doc.id) }, [el('strong', { text: doc.title }), el('small', { text: labels.join(' · ') })]));
+      list.append(el('button', { class: `file-item${state.documentId === doc.id ? ' active' : ''}`, onClick: () => { selectDocument(doc.id); $('#document-title').scrollIntoView({block:'start'}); } }, [el('strong', { text: doc.title }), el('small', { text: labels.join(' · ') })]));
     });
     if (!results.length) list.append(el('p', { class: 'empty-state', text: '没有找到匹配的英文跟读资料。试试其他关键词，或清空搜索。' }));
   }
@@ -290,32 +333,6 @@
   }
   function spokenText(text, language = state.language) {
     return englishText(text);
-  }
-  function readingChunks(text) {
-    const rawLines = String(text || '').replace(/\r\n?/g, '\n').split('\n');
-    const combined = [];
-    rawLines.forEach(raw => {
-      const line = raw.trimEnd();
-      const previous = combined[combined.length - 1];
-      const latinShare = value => ((value.match(/[A-Za-z]/g) || []).length / Math.max(value.replace(/\s/g, '').length, 1));
-      if (previous && line.trim() && latinShare(previous) > .75 && latinShare(line) > .75 && /[A-Za-z,]$/.test(previous) && /^[a-z]/.test(line.trim()) && !/^\s*(?:\d+[.)、]|[-•])/.test(line)) combined[combined.length - 1] = `${previous} ${line.trim()}`;
-      else combined.push(line);
-    });
-    return combined.flatMap(line => line && !/[\u3400-\u9fff]/.test(line) ? line.split(/(?<=[.!?])\s+(?=[A-Z][a-z])/u) : [line]);
-  }
-  function practiceLines(doc, text) {
-    // These Chinese interview materials include only a few English examples and acronyms.
-    if (doc.group === '已读乱回（文字版）' || ['d023', 'd064'].includes(doc.id)) return [];
-    if (doc.group === '姜姜' || ['d027', 'd062'].includes(doc.id)) {
-      const examples = String(text || '').match(/\b(?:This is a butterfly\.?|castle|AI|VR|AR|APP|PPT|KPI|NBA|PVC)\b\.?/g) || [];
-      return [...new Set(examples)];
-    }
-    return readingChunks(text).flatMap(line => {
-      const parts = line.split(/\p{Script=Han}+/u);
-      if (doc.id === 'd033') parts.splice(1);
-      return parts.map(part => part.normalize('NFKC').replace(/\uFFFE/g, '-').trim())
-        .filter(part => /\b[A-Za-z]{2,}\b/.test(part) || (/^[A-Za-z][.!?]?$/.test(part) && parts.length === 1));
-    });
   }
   function addWordSpans(node, text) {
     const regex = /[A-Za-z]+(?:[’'\-][A-Za-z]+)*/g; let cursor = 0;
@@ -329,6 +346,24 @@
     if (!practicePages.get(id)?.length) return;
     stopSpeech(false); state.documentId = id; state.selection = null; persist(); renderFileList(); renderPage();
   }
+  function recordingFor(selection) {
+    if (selection.word) {
+      const key = selection.text.toLowerCase();
+      const word = wordAudio[key] || wordAudio[key.replace(/’/g, "'")];
+      if (word) return {audio: word[0], range: word.slice(1)};
+    }
+    const entry = readerAudio[selection.documentId]?.[selection.page];
+    if (!entry) return null;
+    const page = practicePages.get(selection.documentId)?.find(item => item.number === selection.page);
+    const index = page?.lines.indexOf(selection.text) ?? -1;
+    const range = entry.ranges?.[index];
+    return range ? {audio: entry.url, range} : null;
+  }
+  function readSelection(selection, row) {
+    const recording = recordingFor(selection);
+    if (recording) playRecording(recording.audio, {range: recording.range, row, fallback: () => speak(selection.text, row)});
+    else speak(selection.text, row);
+  }
   function renderPage() {
     const doc = selectedDocument(); if (!doc) return;
     state.documentId = doc.id;
@@ -337,23 +372,30 @@
     const pages = practicePages.get(doc.id);
     $('#document-title').textContent = doc.title;
     $('#document-group').textContent = [doc.priority, doc.group].filter(Boolean).join(' · ');
-    $('#document-meta').textContent = `${pages.length} 页含英文 · ${documentExtent(doc)}`;
-    $('#page-input').value = current; $('#page-input').max = doc.pages.length; $('#page-total').textContent = doc.pages.length;
+    $('#document-meta').textContent = `${pages.length} 页英文 · ${documentExtent(doc)}`;
+    const options = clear($('#page-input'));
+    pages.forEach(item => options.append(el('option', {value: item.number, text: `第 ${item.number} 页`})));
+    options.value = String(current);
+    $('#page-total').textContent = doc.pages.length;
     $('#page-unit').textContent = doc.pagination !== 'rendered' && /^(doc|docx)$/i.test(doc.kind) ? '段' : '页';
     $('#prev-page').disabled = current === pages[0].number; $('#next-page').disabled = current === pages.at(-1).number;
+    $('#next-page-end').hidden = $('#next-page').disabled;
     $('#ocr-warning').hidden = !page.scanned;
     $('#ocr-warning').textContent = page.scanned ? '本页为扫描识别文字，个别字词或音标可能有误。' : '';
     $('#selected-panel').hidden = true;
     const body = clear($('#page-body')); body.classList.toggle('word-mode', state.mode === 'word');
     page.lines.forEach(text => {
-      const row = el('div', { class: 'text-line speakable', lang: 'en', tabindex: 0, role: 'button', 'aria-label': `点读：${text}` });
-      addWordSpans(row, text);
+      const row = el('div', { class: 'text-line speakable', lang: 'en' });
+      const sentence = el('div', {class: 'reader-sentence', tabindex: 0, role: 'button', 'aria-label': `点读 ${text}`});
+      addWordSpans(sentence, text);
       const activate = word => {
         const value = state.mode === 'word' && word ? word.dataset.word : text;
-        setSelection(value, { context: text, documentId: doc.id, title: doc.title, page: current, language: state.language }); speak(value, row);
+        setSelection(value, { context: text, documentId: doc.id, title: doc.title, page: current, word: value !== text, language: state.language });
+        readSelection(state.selection, row);
       };
-      row.addEventListener('click', event => activate(event.target.closest('[data-word]')));
-      row.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); activate(); } });
+      sentence.addEventListener('click', event => activate(event.target.closest('[data-word]')));
+      sentence.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); activate(); } });
+      row.append(el('button', {class: 'reader-play quiet-button', type: 'button', text: '▶', 'aria-label': `播放 ${text}`, onClick: () => activate()}), sentence);
       body.append(row);
     });
     updateMarkedPage();
@@ -366,6 +408,7 @@
     if (!page) return;
     state.pages[doc.id] = page.number;
     stopSpeech(false); state.selection = null; persist(); renderPage();
+    $('#prev-page').scrollIntoView({block: 'center'});
   }
   function updateMarkedPage() {
     const doc = selectedDocument(); if (!doc) return;
@@ -387,7 +430,6 @@
     if (!exists) state.favorites.push({ ...selection, created: new Date().toISOString() });
     persist(); updateFavoriteButton();
   }
-  let availableVoices = [];
   function languageVoices(language) {
     if (!('speechSynthesis' in window)) return [];
     return window.speechSynthesis.getVoices().filter(voice => /^en(?:[-_]|$)/i.test(voice.lang));
@@ -395,17 +437,6 @@
   function preferredVoice(voices, language, selected = '', explicit = false) {
     if (explicit && voices.some(voice => voice.voiceURI === selected)) return voices.find(voice => voice.voiceURI === selected);
     return voices.find(voice => /^Samantha$/i.test(voice.name)) || voices.find(voice => /^Daniel$/i.test(voice.name)) || voices.find(voice => /Google.*English|English.*Google|Natural|Premium|Enhanced/i.test(voice.name)) || voices.find(voice => /^en-US$/i.test(voice.lang)) || voices[0];
-  }
-  function loadVoices() {
-    const select = clear($('#voice-select'));
-    if (!('speechSynthesis' in window)) { select.append(el('option', { text: '此浏览器暂不支持朗读', value: '' })); status('此浏览器没有可用的朗读接口。请用 Safari 或 Chrome 打开此文件夹中的 index.html。', true); return; }
-    const language = 'en'; const label = '英语';
-    select.setAttribute('aria-label', `${label}声音`);
-    availableVoices = languageVoices(language);
-    if (!availableVoices.length) select.append(el('option', { text: `系统默认${label}声音`, value: '' }));
-    availableVoices.forEach(voice => select.append(el('option', { value: voice.voiceURI, text: `${voice.name} · ${voice.lang}` })));
-    const chosen = preferredVoice(availableVoices, language, state.voiceByLanguage[language], state.voiceChoiceByLanguage[language]);
-    if (chosen) { select.value = chosen.voiceURI; state.voiceByLanguage[language] = chosen.voiceURI; }
   }
   function unhighlight() { $$('.text-line.reading').forEach(node => node.classList.remove('reading')); state.activeLine = null; }
   function stopSpeech(showStatus = true) {
@@ -449,8 +480,17 @@
   }
   function speakPage() {
     const doc = selectedDocument(); if (!doc) return;
+    const recording = readerAudio[doc.id]?.[pageNumber(doc)];
+    if (recording) {
+      playRecording(recording.url, { fallback: speakPageWithSystemVoice });
+      return;
+    }
+    speakPageWithSystemVoice();
+  }
+  function speakPageWithSystemVoice() {
+    const doc = selectedDocument(); if (!doc) return;
     const rows = $$('#page-body .text-line.speakable');
-    const queue = rows.map(row => ({ text: spokenText(row.textContent), row })).filter(item => item.text);
+    const queue = rows.map(row => ({ text: spokenText(row.querySelector('.reader-sentence').textContent), row })).filter(item => item.text);
     if (!queue.length) return;
     stopSpeech(false); state.readingPage = true; const token = state.speechToken; let index = 0;
     const next = () => {
@@ -461,22 +501,41 @@
       speak(item.text, item.row, next, true);
     }; next();
   }
-  function playPhrase(phrase) {
-    const audioPath = safeLocalPath(phrase.audio);
-    if (!audioPath) { speak(phrase.en); return; }
+  function playRecording(path, {range, row, fallback} = {}) {
+    const audioPath = safeLocalPath(path);
+    if (!audioPath) { fallback?.(); return; }
     stopSpeech(false); const token = state.speechToken;
-    const audio = new Audio(audioPath); state.audio = audio; audio.playbackRate = state.rate;
+    const fragment = range ? `#t=${range[0]},${range[1]}` : '';
+    const audio = new Audio(audioPath + fragment);
+    state.audio = audio; audio.playbackRate = state.rate;
     audio.preload = 'auto';
-    let failed = false;
-    const fallback = () => {
-      if (failed || token !== state.speechToken) return; failed = true;
-      if (state.audio === audio) state.audio = null;
-      audio.pause(); status('本地音频暂未能播放，正在尝试系统英语朗读。'); speak(phrase.en);
+    const fail = () => {
+      if (state.audio !== audio || token !== state.speechToken) return;
+      stopSpeech(false);
+      status('音频暂未打开，正在尝试系统英语音色。');
+      fallback?.();
     };
-    audio.onplaying = () => { if (token === state.speechToken) status(`正在播放本地英语示范 · ${state.rate} 倍速`); };
-    audio.onended = () => { if (token !== state.speechToken) return; state.audio = null; $('#speech-pause').textContent = '暂停'; $('#global-pause').textContent = '暂停'; status('本地示范音频已播放结束。现在跟读，再看中文独立说一遍。'); };
-    audio.onerror = fallback;
-    status('正在载入本地英语示范音频…'); audio.play().catch(fallback);
+    const finish = () => {
+      if (state.audio !== audio) return;
+      stopSpeech(false);
+      status('播放结束，可以跟读一遍。');
+    };
+    audio.onplaying = () => {
+      if (token !== state.speechToken) return;
+      if (row) row.classList.add('reading');
+      status(`正在播放英语示范 · ${state.rate} 倍速`);
+    };
+    audio.onended = finish;
+    if (range) {
+      audio.onloadedmetadata = () => { if (audio.currentTime < range[0]) audio.currentTime = range[0]; };
+      audio.ontimeupdate = () => { if (audio.currentTime >= range[1] - 0.045) finish(); };
+      audio.onpause = () => { if (audio.currentTime >= range[1] - 0.045) finish(); };
+    }
+    audio.onerror = fail;
+    status('正在载入英语示范音频…'); audio.play().catch(fail);
+  }
+  function playPhrase(phrase) {
+    playRecording(phrase.audio, {fallback: () => speak(phrase.en)});
   }
   function renderPractice() {
     const host = clear($('#practice-phrases'));
@@ -493,7 +552,7 @@
         const english = el('p', { class: 'en', text: phrase.en, tabindex: 0, role: 'button', 'aria-label': `点读：${phrase.en}`, onClick: play });
         english.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); play(); } });
         card.append(english);
-        const saveButton = button(state.favorites.some(item => item.text.toLowerCase() === phrase.en.toLowerCase()) ? '✓ 已收藏' : '加入收藏', () => { addFavorite({ text: phrase.en, title: '课堂英语' }); saveButton.textContent = '✓ 已收藏'; renderFavorites(favoritesHost); });
+        const saveButton = button(state.favorites.some(item => item.text.toLowerCase() === phrase.en.toLowerCase()) ? '✓ 已收藏' : '加入收藏', () => { addFavorite({ text: phrase.en, audio: phrase.audio, title: '课堂英语' }); saveButton.textContent = '✓ 已收藏'; renderFavorites(favoritesHost); });
         card.append(el('div', { class: 'phrase-actions' }, [button('▶ 听一句', play), saveButton])); phraseGrid.append(card);
         if (phrase.audio) card.append(el('p', { class: 'audio-note', text: '已附本地英语示范音频 · 语速沿用资料点读设置' }));
       });
@@ -528,7 +587,7 @@
     const card = el('div', { class: 'card', style: 'padding:7px 24px' });
     if (!favorites.length) card.append(el('p', { class: 'empty-state', text: '还没有收藏。点读时选中一句或一个词，再点「收藏」。' }));
     favorites.forEach(item => {
-      const actions = el('div', { class: 'inline-actions' }, [button('▶ 听', () => speak(item.text)), button('移除', () => { state.favorites.splice(state.favorites.indexOf(item), 1); persist(); renderFavorites(host); }, 'quiet-button danger-button')]);
+      const actions = el('div', { class: 'inline-actions' }, [button('▶ 听', () => item.audio ? playPhrase({en: item.text, audio: item.audio}) : readSelection(item)), button('移除', () => { state.favorites.splice(state.favorites.indexOf(item), 1); persist(); renderFavorites(host); }, 'quiet-button danger-button')]);
       if (practicePages.get(item.documentId)?.length) actions.prepend(button('回原文', () => { state.pages[item.documentId] = item.page || 1; openMatchingDocument(item.documentId); }));
       card.append(el('div', { class: 'favorite-item' }, [el('div', {}, [el('strong', { text: item.text }), el('small', { text: [item.title, item.page ? `第 ${item.page} 页` : ''].filter(Boolean).join(' · ') })]), actions]));
     }); host.append(card);
@@ -591,19 +650,42 @@
     });
     return block;
   }
+  function renderLessonExercises(lesson) {
+    const block = el('section', { class: 'lesson-block lesson-exercises' }, [el('h3', {text: '本节实做与口答'})]);
+    lesson.practiceTasks.forEach((task, index) => {
+      block.append(el('div', {class: 'exercise-item'}, [
+        el('strong', {text: `第 ${index + 1} 题 · ${task.minutes} 分钟`}),
+        el('p', {text: task.prompt}),
+        el('details', {}, [el('summary', {text: '练完后核对要点'}), el('p', {text: task.answer}), el('p', {class: 'muted small', text: task.criteria})])
+      ]));
+    });
+    return block;
+  }
   function renderCoach() {
     const host = clear($('#view-coach'));
-    host.append(heading('先理解，再动手回答', '学习课程', '课程已按五天安排好。一次只展示一节；先作答，提交后核对要点，再点击下一节。中文说明用来理解，英语示范用于开口训练。'));
+    host.append(heading('', '学习课程', '先练习并提交答案，再点下一节。'));
     const lesson = lessons[state.lesson];
     if (!lesson) { host.append(el('div', { class: 'card empty-state', text: '课程内容尚未载入，请刷新页面。' })); return; }
     const lessonKey = lesson.id || String(state.lesson);
     const response = state.lessonResponses[lessonKey] || {};
     const answered = state.lessonAnswered[lessonKey] === true;
-    const hasNext = state.lesson < lessons.length - 1;
+    const orderPosition = lessonOrder.indexOf(lesson.id);
+    const nextId = lessonOrder[orderPosition + 1];
+    const prevId = lessonOrder[orderPosition - 1];
+    const hasNext = !!nextId;
     const card = el('article', { class: 'card coach-card' });
-    card.append(el('div', { class: 'lesson-count', text: `第 ${state.lesson + 1} / ${lessons.length} 小节` }), el('h2', { text: lesson.title }));
+    const lessonDay = days.find(day => dayLessonIds(day).includes(lesson.id));
+    const todayLessons = dayLessonIds(lessonDay);
+    card.append(el('div', { class: 'lesson-count', text: lessonDay ? `${lessonDay.date.slice(5)} · 第 ${todayLessons.indexOf(lesson.id) + 1} / ${todayLessons.length} 节 · ${lesson.minutes} 分钟` : '基础课程' }), el('h2', { text: lesson.title }));
     card.append(el('p', { class: 'lesson-goal', text: `本节你将学会：${lesson.takeaway || lesson.goal || lesson.summary || String(lesson.core || '理解一个知识点，并独立完成本节问题。').split(/[。！？]/u)[0]}` }));
-    if (lesson.sourceExcerpt) card.append(el('div', {class:'source-excerpt'}, [el('span', {class:'eyebrow',text:'先看这段材料'}), el('p', {text:lesson.sourceExcerpt})]));
+    if (lesson.sourceExcerpt) {
+      const excerpt = el('div', {class:'source-excerpt'}, [
+        el('span', {class:'eyebrow',text:'先看这段材料'}), el('p', {text:lesson.sourceExcerpt})
+      ]);
+      const recording = courseAudio[lesson.id];
+      if (recording) excerpt.append(button('▶ 听材料中的英语', () => playRecording(recording.url)));
+      card.append(excerpt);
+    }
     card.append(lessonBlock('【本节核心概念】', lesson.core || ''), lessonBlock('【重要等级评定】', lesson.importance || ''), lessonBlock('【考试怎么考】', lesson.exam || ''), lessonBlock('【详细知识拆解】', lesson.details || []));
     if (lesson.sources || lesson.source) card.append(el('p', { class: 'small muted', text: `材料依据：${Array.isArray(lesson.sources) ? lesson.sources.join('；') : lesson.source || lesson.sources}` }));
     if (Array.isArray(lesson.englishPractice) && lesson.englishPractice.length) {
@@ -611,11 +693,14 @@
       for (const [value,label] of [[.65,'0.65 慢速'],[.8,'0.8 跟读'],[1,'1.0 正常'],[1.1,'1.1 稍快']]) speed.append(el('option', {value,text:label}));
       speed.value = String(state.rate); speed.addEventListener('change', () => { state.rate = Number(speed.value); $('#rate-select').value = speed.value; persist(); stopSpeech(false); });
       const practice = el('section', { class: 'lesson-english' }, [el('div', {class:'section-line'}, [el('h3', { text: '本节英语开口练习' }), el('label', {class:'small'}, ['语速 ',speed])])]);
-      lesson.englishPractice.forEach(item => practice.append(el('div', { class: 'lesson-english-item' }, [button(item.en, () => item.audio ? playPhrase(item) : speak(item.en), 'english-practice-button'), item.zh ? el('p', { text: item.zh }) : null, item.tip ? el('p', { class: 'small muted', text: item.tip }) : null])));
+      lesson.englishPractice.forEach(item => practice.append(el('div', { class: 'lesson-english-item' }, [
+        el('div', {class:'lesson-audio-row'}, [button('▶ 听一句', () => playPhrase(item), 'quiet-button'), el('span', {class:'english-practice-text', lang: 'en', text:item.en})]),
+        item.zh ? el('p', { text: item.zh }) : null, item.tip ? el('p', { class: 'small muted', text: item.tip }) : null
+      ])));
       card.append(practice);
     }
     if (Array.isArray(lesson.materials) && lesson.materials.length) {
-      const materials = el('details', {class:'lesson-materials'}, [el('summary', {text:'本节原文对照（讲解已在上方）'})]);
+      const materials = el('section', {class:'lesson-materials'});
       lesson.materials.forEach(item => {
         const block = lessonBlock(item.title || '原文', item.text || item.body || '');
         if (item.audio) block.prepend(button('听这段英语原文', () => playPhrase({en:item.text || item.body || '',audio:item.audio}), 'quiet-button'));
@@ -623,12 +708,21 @@
       });
       card.append(materials);
     }
+    if (lesson.practiceTasks?.length) card.append(renderLessonExercises(lesson));
+    if (lesson.retrievalSchedule?.length) {
+      const reviews = lesson.retrievalSchedule.map(item => el('details', {}, [
+        el('summary', {text: `${item.date.slice(5)} · ${item.when}`}),
+        el('p', {text: item.prompt}),
+        el('details', {}, [el('summary', {text: '回忆后核对'}), el('p', {text: item.answer})])
+      ]));
+      card.append(el('section', {class:'lesson-block lesson-retrieval'}, [el('h3', {text:'间隔复习'}), ...reviews]));
+    }
     const quiz = el('div', { class: 'quiz' });
     const answer = el('div', { class: 'answer' }, [el('h3', { text: '核对要点' }), el('p', { text: lesson.answer || lesson.explanation || '' })]);
     answer.hidden = !answered;
     const next = button(hasNext ? '下一节 →' : '本组课程已完成', () => {
       if (!state.lessonAnswered[lessonKey] || !hasNext) return;
-      state.lesson++; persist(); renderCoach(); $('#view-coach').scrollIntoView({ block: 'start' });
+      openLesson(nextId);
     }, 'primary-button');
     next.disabled = !answered || !hasNext;
     const feedback = el('p', { class: 'quiz-feedback', role: 'status', text: answered ? '本节已作答，可以核对要点后继续。' : '' });
@@ -661,22 +755,20 @@
       const correct = lesson.correctAnswer === undefined ? null : selectedChoice === String(lesson.correctAnswer);
       state.lessonAnswered[lessonKey] = true;
       state.lessonResponses[lessonKey] = { ...(state.lessonResponses[lessonKey] || {}), choice: selectedChoice, draft: draft.value, correct, submittedAt: new Date().toISOString() };
-      for (let di = 0; di < days.length; di++) {
-        (days[di].blocks || []).forEach((block, bi) => {
-          if (Array.isArray(block.lessonIds) && block.lessonIds.length && block.lessonIds.every(id => state.lessonAnswered[id] === true)) state.completed[`${di}-${bi}`] = true;
-        });
-      }
+      days.forEach(day => (day.blocks || []).forEach((block, index) => {
+        if (block.lessonIds?.length && block.lessonIds.includes(lessonKey) && block.lessonIds.every(id => state.lessonAnswered[id])) state.completed[taskKey(day, block, index)] = true;
+      }));
       persist(); renderRoute(); answer.hidden = false; next.disabled = !hasNext;
       feedback.textContent = correct === true ? '选对了。再核对理由，下一节已解锁。' : correct === false ? '这一题需要修正。先看要点，再决定是否继续。' : '已记录本节回答。核对要点后，下一节已解锁。';
       submit.textContent = '重新核对答案';
     }, 'primary-button');
     quiz.append(draft, submit, feedback, answer); card.append(quiz);
-    const prev = button('← 回顾上一节', () => { state.lesson--; persist(); renderCoach(); $('#view-coach').scrollIntoView({ block: 'start' }); }); prev.disabled = state.lesson <= 0;
+    const prev = button('← 回顾上一节', () => openLesson(prevId)); prev.disabled = !prevId;
     card.append(el('div', { class: 'lesson-navigation' }, [prev, el('span', { class: 'muted', text: answered ? '点击后再继续，不会自动跳节。' : '作答后解锁下一节。' }), next]));
     host.append(card);
     host.append(el('p', { class: 'small muted', style: 'text-align:center;margin-top:20px', text: '回答、所学位置与收藏保存在当前设备；换设备可在英语跟读页导出、导入学习记录。' }));
   }
-  $$('.nav-item').forEach(node => node.addEventListener('click', () => setView(node.dataset.view)));
+  $$('.nav-item').forEach(node => node.addEventListener('click', () => node.dataset.view === 'coach' ? startSelectedDay() : setView(node.dataset.view)));
   $('#practice-documents-tab').addEventListener('click', () => setView('practice'));
   $('#practice-phrases-tab').addEventListener('click', () => setView('practice-phrases'));
   $('.brand').addEventListener('click', event => { event.preventDefault(); setView('route'); });
@@ -686,19 +778,12 @@
   $('#priority-filter').addEventListener('change', renderFileList);
   [...new Set(practiceDocuments.map(doc => doc.group).filter(Boolean))].forEach(group => $('#group-filter').append(el('option', { value: group, text: group })));
   $('#prev-page').addEventListener('click', () => movePage(-1)); $('#next-page').addEventListener('click', () => movePage(1));
+  $('#next-page-end').addEventListener('click', () => movePage(1));
   $('#page-input').addEventListener('change', event => movePage(event.target.value, true));
   $('#mark-page').addEventListener('click', () => { const doc = selectedDocument(); if (!doc) return; const id = `${doc.id}-${pageNumber(doc)}`; state.practiced[id] = !state.practiced[id]; persist(); updateMarkedPage(); });
   function setMode(mode) { state.mode = mode; $('#sentence-mode').classList.toggle('selected', mode === 'sentence'); $('#word-mode').classList.toggle('selected', mode === 'word'); $('#sentence-mode').setAttribute('aria-pressed', String(mode === 'sentence')); $('#word-mode').setAttribute('aria-pressed', String(mode === 'word')); $('#page-body').classList.toggle('word-mode', mode === 'word'); status(mode === 'word' ? '已切换单词点读：点击英文单词听音。' : '已切换整句点读：点击英文句子听音。'); }
   $('#sentence-mode').addEventListener('click', () => setMode('sentence')); $('#word-mode').addEventListener('click', () => setMode('word'));
-  state.language = 'en';
-  $('#language-select').value = 'en';
-  $('#word-mode').disabled = false;
-  $('#language-select').addEventListener('change', event => {
-    stopSpeech(false); state.language = 'en'; state.mode = 'sentence'; state.selection = null;
-    $('#language-select').value = 'en'; $('#word-mode').disabled = false; loadVoices(); renderPage(); setMode('sentence'); persist();
-  });
   $('#rate-select').value = String(state.rate); $('#rate-select').addEventListener('change', event => { state.rate = Number(event.target.value); persist(); stopSpeech(false); status('语速已更新，点击句子重新听。'); });
-  $('#voice-select').addEventListener('change', event => { state.voiceByLanguage[state.language] = event.target.value; state.voiceChoiceByLanguage[state.language] = true; persist(); stopSpeech(false); status('声音已更新，点击句子试听。'); });
   $('#speech-stop').addEventListener('click', () => stopSpeech());
   function togglePause() {
     if (state.audio) {
@@ -715,9 +800,8 @@
   $('#global-pause').addEventListener('click', togglePause);
   $('#global-stop').addEventListener('click', () => stopSpeech());
   $('#page-speak').addEventListener('click', speakPage);
-  $('#selection-repeat').addEventListener('click', () => { if (state.selection) speak(state.selection.text); });
+  $('#selection-repeat').addEventListener('click', () => { if (state.selection) readSelection(state.selection); });
   $('#selection-save').addEventListener('click', () => addFavorite(state.selection));
-  if ('speechSynthesis' in window) window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
   window.addEventListener('hashchange', () => setView(location.hash.slice(1)));
   window.addEventListener('beforeunload', () => { persist(); if ('speechSynthesis' in window) window.speechSynthesis.cancel(); });
   renderRoute(); renderFileList(); renderTimer(); renderCoach();
@@ -727,5 +811,6 @@
     if (!previous && /高中英语教师资格证面试练习题/.test(first.title) && !state.pages[first.id]) state.pages[first.id] = 2;
     selectDocument(first.id);
   }
-  loadVoices(); setMode('sentence'); setView(location.hash.slice(1) || 'route'); initializeOffline();
+  if (location.hash === '#coach' && !lessonOrder.includes(lessons[state.lesson]?.id)) startSelectedDay();
+  setMode('sentence'); setView(location.hash.slice(1) || 'route'); initializeOffline();
 })();
