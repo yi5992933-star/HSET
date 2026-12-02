@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'hset-offline-9d84e09b6095';
+const VERSION = 'hset-offline-20261202-reader';
 const CORE = `${VERSION}-core`;
 const MATERIALS = 'hset-offline-materials-v1';
 const CORE_ASSETS = ['./', './index.html', './styles.css', './app.js', './source-data.js', './study-data.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './offline-materials.json', './offline-core.json'];
