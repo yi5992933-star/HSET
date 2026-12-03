@@ -20,6 +20,7 @@
         <button class="nav-item" data-view="coach"><span>02</span>学习课程</button>
         <button class="nav-item" data-view="practice"><span>03</span>英语跟读</button>
         <button class="nav-item" data-view="timer"><span>04</span>模拟计时</button>
+        <button class="nav-item" data-view="grammar"><span>05</span>语法术语自测</button>
       </nav>
       <div class="sidebar-bottom"><span class="status-dot"></span>本机学习版<small>进度与收藏保存在此浏览器</small></div>
     </aside>
@@ -38,7 +39,7 @@
         <div class="reader-layout">
           <aside class="library card"><label class="search-field"><span>⌕</span><input id="file-search" type="search" placeholder="搜索文件名、课型或原文" aria-label="搜索资料"></label><select id="group-filter" aria-label="资料分组"><option value="">全部分组</option></select><select id="priority-filter" aria-label="备考优先级"><option value="">全部优先级</option><option value="先练">先练 · 主线资料</option><option value="查漏">查漏 · 定点补充</option><option value="备查">备查 · 用到再看</option></select><div class="library-status" id="library-status"></div><div id="file-list" class="file-list"></div></aside>
           <article class="document card">
-            <div class="document-heading"><div><span id="document-group" class="eyebrow"></span><h2 id="document-title">选择一份资料开始</h2></div></div>
+            <div class="document-heading"><div><span id="document-group" class="eyebrow"></span><h2 id="document-title">选择一份资料开始</h2></div><a id="document-grammar-quiz" href="#grammar" hidden>语法术语自测 →</a></div>
             <div id="document-meta" class="muted small"></div>
             <div class="speech-toolbar">
               <div class="segmented" aria-label="点读方式"><button id="sentence-mode" class="selected" aria-pressed="true">整句</button><button id="word-mode" aria-pressed="false">单词</button></div>
@@ -58,12 +59,14 @@
         <div id="practice-phrases" hidden></div>
       </section>
       <section class="view" id="view-timer" aria-label="模拟计时" hidden></section>
+      <section class="view" id="view-grammar" aria-label="语法术语自测" hidden></section>
       <section class="view" id="view-coach" aria-label="学习课程" hidden></section>
       <footer>先听清，再跟读，最后脱稿说出来。<span>按你的节奏，一次一小节。</span></footer>
     </main>
   </div>
   <script src="source-data.js"></script>
   <script src="study-data.js"></script>
+  <script src="grammar-data.js"></script>
   <script src="reader-data.js"></script>
   <script src="audio/reader/index.js"></script>
   <script src="audio/reader/words.js"></script>

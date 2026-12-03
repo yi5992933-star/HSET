@@ -13,6 +13,7 @@
   const readerAudio = window.READER_AUDIO || {};
   const wordAudio = window.READER_WORD_AUDIO || {};
   const courseAudio = window.READER_COURSE_AUDIO || {};
+  const grammar = window.GRAMMAR_DATA || { items: [] };
   const key = 'high-english-interview-study-v1';
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (_) { saved = {}; }
@@ -32,6 +33,9 @@
     lesson: Number.isInteger(saved.lesson) ? saved.lesson : 0,
     lessonAnswered: saved.lessonAnswered && typeof saved.lessonAnswered === 'object' ? saved.lessonAnswered : {},
     lessonResponses: saved.lessonResponses && typeof saved.lessonResponses === 'object' ? saved.lessonResponses : {},
+    grammarIndex: Number.isInteger(saved.grammarIndex) ? saved.grammarIndex : 0,
+    grammarGroup: typeof saved.grammarGroup === 'string' ? saved.grammarGroup : '',
+    grammarResults: saved.grammarResults && typeof saved.grammarResults === 'object' ? saved.grammarResults : {},
     rate: !rateWasDefault && [0.65, 0.8, 1, 1.1].includes(savedRate) ? savedRate : 1,
     language: 'en',
     voiceByLanguage: { en: typeof saved.voiceByLanguage?.en === 'string' ? saved.voiceByLanguage.en : typeof saved.voice === 'string' ? saved.voice : '', zh: typeof saved.voiceByLanguage?.zh === 'string' ? saved.voiceByLanguage.zh : '' },
@@ -72,7 +76,7 @@
   }
   function clear(node) { node.replaceChildren(); return node; }
   function persist() {
-    try { localStorage.setItem(key, JSON.stringify({ courseVersion: study.courseVersion, day: state.day, documentId: state.documentId, pages: state.pages, completed: state.completed, practiced: state.practiced, favorites: state.favorites, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses, rate: state.rate, audioSpeedVersion: 2, language: 'en', voiceByLanguage: state.voiceByLanguage, voiceChoiceByLanguage: state.voiceChoiceByLanguage })); }
+    try { localStorage.setItem(key, JSON.stringify({ courseVersion: study.courseVersion, day: state.day, documentId: state.documentId, pages: state.pages, completed: state.completed, practiced: state.practiced, favorites: state.favorites, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses, grammarIndex: state.grammarIndex, grammarGroup: state.grammarGroup, grammarResults: state.grammarResults, rate: state.rate, audioSpeedVersion: 2, language: 'en', voiceByLanguage: state.voiceByLanguage, voiceChoiceByLanguage: state.voiceChoiceByLanguage })); }
     catch (_) { /* Reading remains available if the browser blocks storage. */ }
   }
   function safeLocalPath(value) {
@@ -147,13 +151,13 @@
   }
   function setView(name) {
     if (name === 'reader') name = 'practice';
-    if (!['route', 'practice', 'practice-phrases', 'timer', 'coach'].includes(name)) name = 'route';
+    if (!['route', 'practice', 'practice-phrases', 'timer', 'grammar', 'coach'].includes(name)) name = 'route';
     const showPhrases = name === 'practice-phrases';
     const view = showPhrases ? 'practice' : name;
     state.view = view;
     $$('.view').forEach(node => { node.hidden = node.id !== `view-${view}`; });
     $$('.nav-item').forEach(node => { node.classList.toggle('active', node.dataset.view === view); node.setAttribute('aria-current', node.dataset.view === view ? 'page' : 'false'); });
-    const titles = { route: '每天学什么已经排好，按顺序完成即可', practice: '资料正文与课堂英语可以直接点读', timer: '练习完整流程，也练习独立完成', coach: '一次只学一节，答完再往下走' };
+    const titles = { route: '每天学什么已经排好，按顺序完成即可', practice: '资料正文与课堂英语可以直接点读', timer: '练习完整流程，也练习独立完成', grammar: '看例句，说出语法术语的英文名', coach: '一次只学一节，答完再往下走' };
     $('#view-kicker').textContent = titles[view];
     if (view === 'practice') {
       $('#practice-documents').hidden = showPhrases;
@@ -165,6 +169,7 @@
       if (showPhrases) renderPractice();
     }
     if (name === 'timer') updateTimer();
+    if (name === 'grammar') renderGrammar();
     if (name === 'coach') renderCoach();
     if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`);
   }
@@ -371,6 +376,7 @@
     const current = page.number;
     const pages = practicePages.get(doc.id);
     $('#document-title').textContent = doc.title;
+    $('#document-grammar-quiz').hidden = doc.id !== grammar.source;
     $('#document-group').textContent = [doc.priority, doc.group].filter(Boolean).join(' · ');
     $('#document-meta').textContent = `${pages.length} 页英文 · ${documentExtent(doc)}`;
     const options = clear($('#page-input'));
@@ -439,8 +445,10 @@
     return voices.find(voice => /^Samantha$/i.test(voice.name)) || voices.find(voice => /^Daniel$/i.test(voice.name)) || voices.find(voice => /Google.*English|English.*Google|Natural|Premium|Enhanced/i.test(voice.name)) || voices.find(voice => /^en-US$/i.test(voice.lang)) || voices[0];
   }
   function unhighlight() { $$('.text-line.reading').forEach(node => node.classList.remove('reading')); state.activeLine = null; }
+  let clipEndTimer;
   function stopSpeech(showStatus = true) {
     state.speechToken++; state.readingPage = false;
+    clearTimeout(clipEndTimer);
     if (state.audio) { state.audio.pause(); state.audio.currentTime = 0; state.audio = null; }
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     unhighlight(); $('#speech-pause').textContent = '暂停'; $('#global-pause').textContent = '暂停'; if (showStatus) status('已停止。点击句子或单词可重新朗读。');
@@ -505,31 +513,47 @@
     const audioPath = safeLocalPath(path);
     if (!audioPath) { fallback?.(); return; }
     stopSpeech(false); const token = state.speechToken;
-    const fragment = range ? `#t=${range[0]},${range[1]}` : '';
+    // Each indexed excerpt ends with 220 ms of silence. Stop within that padding
+    // so a delayed media-fragment cutoff does not reach the next excerpt's speech.
+    const clipEnd = range ? Math.max(range[0], range[1] - 0.18) : null;
+    const fragment = range ? `#t=${range[0]},${clipEnd.toFixed(4)}` : '';
     const audio = new Audio(audioPath + fragment);
     state.audio = audio; audio.playbackRate = state.rate;
     audio.preload = 'auto';
+    const active = () => token === state.speechToken && state.audio === audio;
     const fail = () => {
-      if (state.audio !== audio || token !== state.speechToken) return;
+      if (!active()) return;
       stopSpeech(false);
       status('音频暂未打开，正在尝试系统英语音色。');
       fallback?.();
     };
     const finish = () => {
-      if (state.audio !== audio) return;
+      if (!active()) return;
       stopSpeech(false);
       status('播放结束，可以跟读一遍。');
     };
+    const stopAtClipEnd = () => {
+      if (!active() || audio.paused) return;
+      const remaining = clipEnd - audio.currentTime;
+      if (remaining <= 0.01) { finish(); return; }
+      clearTimeout(clipEndTimer);
+      clipEndTimer = setTimeout(stopAtClipEnd, Math.max(12, remaining / audio.playbackRate * 1000));
+    };
     audio.onplaying = () => {
-      if (token !== state.speechToken) return;
+      if (!active()) return;
       if (row) row.classList.add('reading');
       status(`正在播放英语示范 · ${state.rate} 倍速`);
+      if (range) stopAtClipEnd();
     };
     audio.onended = finish;
     if (range) {
       audio.onloadedmetadata = () => { if (audio.currentTime < range[0]) audio.currentTime = range[0]; };
-      audio.ontimeupdate = () => { if (audio.currentTime >= range[1] - 0.045) finish(); };
-      audio.onpause = () => { if (audio.currentTime >= range[1] - 0.045) finish(); };
+      audio.ontimeupdate = stopAtClipEnd;
+      audio.onpause = () => {
+        if (!active()) return;
+        clearTimeout(clipEndTimer);
+        if (audio.currentTime >= clipEnd) finish();
+      };
     }
     audio.onerror = fail;
     status('正在载入英语示范音频…'); audio.play().catch(fail);
@@ -561,6 +585,105 @@
     phraseSearch.addEventListener('input', renderPhrases);
     const favoritesHost = el('div', { class: 'favorites-section' }); host.append(favoritesHost); renderPhrases(); renderFavorites(favoritesHost);
   }
+  function normalizedTerm(text) {
+    return text.toLowerCase().normalize('NFKC')
+      .replace(/[^a-z0-9]+/g, ' ').trim()
+      .replace(/^(?:a |an |the )/, '')
+      .replace(/\b(nouns|pronouns|numerals|adjectives|verbs|adverbs|articles|particles|words|forms|moods|questions|sentences|phrases|clauses|sounds|vowels|consonants|marks|syllables|tenses)\b/g, plural => plural.slice(0, -1))
+      .replace(/ /g, '');
+  }
+  function mergeGrammarResults(results) {
+    grammar.items.forEach(item => {
+      const result = results?.[item.id];
+      if (result === 'correct' || result === 'review' || result === 'seen') state.grammarResults[item.id] = result;
+    });
+  }
+  function renderGrammar() {
+    const host = clear($('#view-grammar'));
+    host.append(heading('语法、标点与语音', '语法术语自测', '看例句、词或符号，先说出英文术语。可输入作答，也可揭晓答案自行核对。'));
+    const groups = [...new Set(grammar.items.map(item => item.group))];
+    const groupSelect = el('select', { 'aria-label': '题型范围' }, [
+      el('option', { value: '', text: `全部题型 · ${grammar.items.length} 题` }),
+      ...groups.map(group => el('option', { value: group, text: group })),
+      el('option', { value: 'review', text: '待复习' })
+    ]);
+    groupSelect.value = state.grammarGroup;
+    const questions = grammar.items.filter(item => state.grammarGroup === 'review'
+      ? ['review', 'seen'].includes(state.grammarResults[item.id])
+      : !state.grammarGroup || item.group === state.grammarGroup);
+    const currentIndex = Math.max(0, questions.indexOf(grammar.items[state.grammarIndex]));
+    const question = questions[currentIndex];
+    const progress = el('p', { class: 'small muted', role: 'status' });
+    const updateProgress = () => {
+      const answered = grammar.items.filter(item => state.grammarResults[item.id]);
+      const correct = answered.filter(item => state.grammarResults[item.id] === 'correct').length;
+      progress.textContent = `已核对 ${answered.length} / ${grammar.items.length} · 已掌握 ${correct} · 待复习 ${answered.length - correct}`;
+    };
+    updateProgress();
+    groupSelect.addEventListener('change', () => {
+      state.grammarGroup = groupSelect.value;
+      state.grammarIndex = -1;
+      persist(); renderGrammar();
+    });
+    const card = el('article', { class: 'card coach-card grammar-card' }, [
+      el('div', { class: 'grammar-tools' }, [el('label', {}, ['题型范围 ', groupSelect]), progress])
+    ]);
+    host.append(card);
+    if (!question) {
+      card.append(el('p', { text: state.grammarGroup === 'review' ? '当前没有待复习的题。' : '题库尚未载入，请刷新页面。' }));
+      return;
+    }
+    state.grammarIndex = grammar.items.indexOf(question);
+    const counter = el('p', { class: 'small muted', tabindex: '-1', text: `${question.group} · 第 ${currentIndex + 1} / ${questions.length} 题` });
+    const example = el('p', { class: 'grammar-example', lang: 'en' }, question.example.split('**')
+      .map((part, index) => index % 2 ? el('strong', { text: part }) : part));
+    const input = el('input', { type: 'text', placeholder: '输入英文术语', 'aria-label': '英文术语答案', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', lang: 'en' });
+    const form = el('form', { class: 'grammar-form' }, [input, el('button', { type: 'submit', class: 'primary-button', text: '检查答案' })]);
+    const feedback = el('p', { class: 'small muted', role: 'status' });
+    const answer = el('div', { class: 'grammar-answer' }, [
+      el('p', { class: 'small muted', text: '参考答案' }),
+      el('strong', { lang: 'en', text: question.answer }),
+      question.aliases?.length ? el('p', { class: 'small muted', lang: 'en', text: question.aliases.join(' · ') }) : null,
+      question.note ? el('p', { class: 'small', text: question.note }) : null,
+      el('div', { class: 'inline-actions' }, [
+        button('我答对了', () => reveal('correct'), 'primary-button'),
+        button('标为待复习', () => reveal('review'))
+      ])
+    ]);
+    answer.hidden = true;
+    const move = target => {
+      state.grammarIndex = grammar.items.indexOf(target);
+      persist(); renderGrammar();
+      $('#view-grammar [tabindex="-1"]')?.focus();
+    };
+    const prev = button('← 上一题', () => move(questions[currentIndex - 1]));
+    const following = questions[currentIndex + 1];
+    const next = button(following ? '下一题 →' : '本组最后一题', () => move(following));
+    prev.disabled = currentIndex === 0;
+    next.disabled = !following || !state.grammarResults[question.id];
+    function reveal(result, feedbackText) {
+      if (result || !state.grammarResults[question.id]) state.grammarResults[question.id] = result || 'seen';
+      answer.hidden = false;
+      next.disabled = !following;
+      feedback.textContent = feedbackText || ({
+        correct: '已标为掌握。',
+        review: '已加入待复习。',
+        seen: '请核对自己刚才说出的术语。'
+      })[state.grammarResults[question.id]];
+      updateProgress(); persist();
+    }
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const term = normalizedTerm(input.value);
+      if (!term) { feedback.textContent = '请先输入英文术语。'; input.focus(); return; }
+      const accepted = [question.answer, ...(question.aliases || [])].flatMap(value => [value, ...value.split('/')]).map(normalizedTerm);
+      const correct = accepted.includes(term);
+      reveal(correct ? 'correct' : 'review', correct ? '答对了。' : '请核对术语或拼写。这题已加入待复习。');
+    });
+    const showAnswer = button('核对口答 / 看答案', () => reveal());
+    card.append(counter, example, el('p', { class: 'grammar-prompt', text: question.prompt }), form, showAnswer, feedback, answer,
+      el('div', { class: 'grammar-navigation inline-actions' }, [prev, next]));
+  }
   function renderFavorites(host) {
     clear(host);
     const exportButton = button('导出学习记录', exportProgress);
@@ -572,6 +695,7 @@
         if (data.format !== 'high-english-study-progress-v1' || !Array.isArray(data.favorites)) throw new Error('format');
         data.favorites.filter(item => item && typeof item.text === 'string' && item.text.length <= 10000).forEach(addFavorite);
         if (data.practiced && typeof data.practiced === 'object') Object.assign(state.practiced, data.practiced);
+        mergeGrammarResults(data.grammarResults);
         const sameCourse = !study.courseVersion || data.courseVersion === study.courseVersion;
         if (sameCourse) {
           if (data.completed && typeof data.completed === 'object') Object.assign(state.completed, data.completed);
@@ -593,7 +717,7 @@
     }); host.append(card);
   }
   function exportProgress() {
-    const data = { format: 'high-english-study-progress-v1', courseVersion: study.courseVersion, exported: new Date().toISOString(), favorites: state.favorites, completed: state.completed, practiced: state.practiced, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses };
+    const data = { format: 'high-english-study-progress-v1', courseVersion: study.courseVersion, exported: new Date().toISOString(), favorites: state.favorites, completed: state.completed, practiced: state.practiced, lesson: state.lesson, lessonAnswered: state.lessonAnswered, lessonResponses: state.lessonResponses, grammarResults: state.grammarResults };
     const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
     const link = el('a', { href: url, download: '高英教资-学习记录.json' }); link.click(); setTimeout(() => URL.revokeObjectURL(url), 5000);
   }

@@ -1,10 +1,10 @@
 'use strict';
-const VERSION = 'hset-offline-20261202-study2';
+const VERSION = 'hset-offline-20261203-grammar';
 const CORE = `${VERSION}-core`;
 const MATERIALS = 'hset-offline-materials-v1';
-const READER_AUDIO = `${VERSION}-audio`;
+const READER_AUDIO = 'hset-offline-20261202-study2-audio';
 const COURSE_AUDIO = 'hset-offline-course-audio-v1';
-const CORE_ASSETS = ['./', './index.html', './styles.css', './app.js', './source-data.js', './study-data.js', './reader-data.js', './audio/reader/index.js', './audio/reader/words.js', './audio/reader/course.js', './audio/reader/files.json', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './offline-materials.json', './offline-core.json'];
+const CORE_ASSETS = ['./', './index.html', './styles.css', './app.js', './source-data.js', './study-data.js', './reader-data.js', './grammar-data.js', './audio/reader/index.js', './audio/reader/words.js', './audio/reader/course.js', './audio/reader/files.json', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './offline-materials.json', './offline-core.json'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CORE);
   const refresh = path => new Request(new URL(path, self.registration.scope), { cache: 'reload' });
